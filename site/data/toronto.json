@@ -7,7 +7,7 @@
     "per_capita_lpd": 200,
     "per_capita_lpd_source": "Toronto Water 2023 Annual Report",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2026-12-02T01:34:33.566084+00:00",
+    "generated_utc": "2026-12-03T06:33:04.184603+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -116,9 +116,9 @@
       "station_name": "Humber River at Raymore Drive",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
-      "level_m": 2.16,
-      "discharge_cms": 0.817,
-      "timestamp": "2026-12-01T19:40:00-05:00",
+      "level_m": 2.133,
+      "discharge_cms": 0.673,
+      "timestamp": "2026-12-03T00:40:00-05:00",
       "status": "ok"
     },
     "don_river": {
@@ -126,9 +126,9 @@
       "station_name": "Don River at Todmorden",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
-      "level_m": 2.332,
-      "discharge_cms": 6.07,
-      "timestamp": "2026-12-01T20:10:00-05:00",
+      "level_m": 2.275,
+      "discharge_cms": 4.12,
+      "timestamp": "2026-12-03T01:15:00-05:00",
       "status": "ok"
     },
     "credit_river": {
@@ -136,9 +136,9 @@
       "station_name": "Credit River at Streetsville",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
-      "level_m": 2.19,
-      "discharge_cms": 0.592,
-      "timestamp": "2026-12-01T20:20:00-05:00",
+      "level_m": 2.177,
+      "discharge_cms": 0.499,
+      "timestamp": "2026-12-03T01:20:00-05:00",
       "status": "ok"
     }
   }
