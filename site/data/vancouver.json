@@ -7,7 +7,7 @@
     "per_capita_lpd": 490,
     "per_capita_lpd_source": "Metro Vancouver 2023 Annual Water Report",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-06T06:26:00.023187+00:00",
+    "generated_utc": "2026-12-06T20:00:02.901127+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -126,9 +126,9 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.274,
-      "discharge_cms": 11.6,
-      "timestamp": "2026-12-05T21:40:00-08:00",
+      "level_m": 1.237,
+      "discharge_cms": 10.5,
+      "timestamp": "2026-12-06T11:10:00-08:00",
       "status": "ok"
     },
     "seymour": {
@@ -136,9 +136,9 @@
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.08,
-      "discharge_cms": 6.6,
-      "timestamp": "2026-12-05T21:35:00-08:00",
+      "level_m": 1.05,
+      "discharge_cms": 5.84,
+      "timestamp": "2026-12-06T11:05:00-08:00",
       "status": "ok"
     },
     "coquitlam": {
@@ -146,9 +146,9 @@
       "station_name": "Coquitlam River near Port Coquitlam",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.795,
-      "discharge_cms": 3.14,
-      "timestamp": "2026-12-05T21:35:00-08:00",
+      "level_m": 1.782,
+      "discharge_cms": 2.91,
+      "timestamp": "2026-12-06T11:00:00-08:00",
       "status": "ok"
     }
   },
