@@ -7,7 +7,7 @@
     "per_capita_lpd": 230,
     "per_capita_lpd_source": "City of Ottawa 2023 Drinking Water Quality Report",
     "dashboard": "waterwatch.criticalto.ca/ottawa",
-    "generated_utc": "2026-12-15T09:42:02.960153+00:00",
+    "generated_utc": "2026-12-15T13:33:34.251197+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -111,9 +111,9 @@
       "station_name": "Ottawa River at Ottawa (Britannia)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02KF005_hourly_hydrometric.csv",
-      "level_m": 58.074,
-      "discharge_cms": 894.0,
-      "timestamp": "2026-12-15T03:35:00-05:00",
+      "level_m": 58.071,
+      "discharge_cms": 890.0,
+      "timestamp": "2026-12-15T07:35:00-05:00",
       "status": "ok"
     },
     "rideau_river": {
@@ -121,9 +121,9 @@
       "station_name": "Rideau River at Ottawa",
       "role": "secondary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02LA004_hourly_hydrometric.csv",
-      "level_m": 3.382,
-      "discharge_cms": 74.2,
-      "timestamp": "2026-12-15T03:40:00-05:00",
+      "level_m": 3.419,
+      "discharge_cms": 79.3,
+      "timestamp": "2026-12-15T07:40:00-05:00",
       "status": "ok"
     }
   }
