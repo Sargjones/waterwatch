@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WaterWatch — Metro Vancouver</title>
-<meta name="description" content="Live water supply intelligence for Metro Vancouver. Reservoir levels, restriction stage, watershed inflow, and conservation guidance. Stage 3 restrictions in effect.">
+<meta name="description" content="Live water supply intelligence for Metro Vancouver. Reservoir levels, restriction stage, watershed inflow, and conservation guidance. Watering restriction stage, reservoir levels and watershed inflows for Metro Vancouver.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -487,7 +487,7 @@
   </nav>
 </header>
 
-<div class="alert-banner">
+<div class="alert-banner" id="alert-banner">
   <span class="alert-stage">STAGE 3</span>
   <span class="alert-text">
     Water restrictions now in effect across Metro Vancouver — June 8 to October 15, 2026.
@@ -508,22 +508,22 @@
     <div class="metric">
       <span class="metric-label">Restriction stage</span>
       <span class="metric-value danger" id="m-stage">3</span>
-      <span class="metric-sub">of 4 — most severe outside Stage 4</span>
+      <span class="metric-sub" id="m-stage-sub">of 4</span>
     </div>
     <div class="metric">
       <span class="metric-label">Snowpack % of normal</span>
       <span class="metric-value danger" id="m-snowpack">53%</span>
-      <span class="metric-sub">South Coast — one of lowest on record</span>
+      <span class="metric-sub" id="m-snow-sub">South Coast, April 1, 2026</span>
     </div>
     <div class="metric">
-      <span class="metric-label">Days until restrictions lift</span>
+      <span class="metric-label" id="m-days-label">Days until restrictions lift</span>
       <span class="metric-value amber" id="m-days">128</span>
-      <span class="metric-sub">October 15, 2026 (weather permitting)</span>
+      <span class="metric-sub" id="m-days-sub">October 15</span>
     </div>
     <div class="metric">
       <span class="metric-label">Avg reservoir vs target</span>
       <span class="metric-value amber" id="m-reservoirs">68%</span>
-      <span class="metric-sub">Capilano / Seymour / Coquitlam combined</span>
+      <span class="metric-sub" id="m-res-sub">Capilano / Seymour / Coquitlam combined</span>
     </div>
   </div>
 
@@ -578,8 +578,8 @@
   })();
   </script>
 
-  <p class="section-label">Stage 3 — what's allowed right now</p>
-  <div class="restrictions-card">
+  <p class="section-label" id="rules-label">What's allowed right now</p>
+  <div class="restrictions-card" id="rules-card">
     <div class="rules-grid" id="rules-grid"><!-- populated by JS --></div>
     <div class="tunnel-note" id="tunnel-note" style="display:none"></div>
   </div>
@@ -589,7 +589,7 @@
   <div class="countdown-row">
     <div class="countdown-card">
       <span class="countdown-number" id="days-big">128</span>
-      <div class="countdown-label">days until Stage 3<br>restrictions lift<br><span style="opacity:0.6">Oct 15, 2026</span></div>
+      <div class="countdown-label" id="days-label">days until restrictions lift</div>
     </div>
     <div class="snowpack-card">
       <div style="font-size:12px; font-weight:500; color:var(--ink); margin-bottom:0.25rem;">Why this year is worse</div>
@@ -645,7 +645,7 @@
       <div class="tip">
         <div class="tip-impact medium">Medium impact</div>
         <div class="tip-title">Skip the car wash until October</div>
-        <div class="tip-detail">Home car washing is prohibited under Stage 3. Commercial car washes recycle water and use far less per wash. If safety requires it, use a bucket, not a hose.</div>
+        <div class="tip-detail">Home car washing is prohibited under Stage 3, as it was in summer 2026. Commercial car washes recycle water and use far less per wash. If safety requires it, use a bucket, not a hose.</div>
       </div>
     </div>
   </div>
@@ -779,15 +779,37 @@ async function init() {
       'Data: ' + gen.toLocaleDateString('en-CA', {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'});
 
     // Metrics
-    document.getElementById('m-stage').textContent = data.restriction.stage;
-    document.getElementById('m-snowpack').textContent = data.snowpack.pct_of_normal + '%';
-    document.getElementById('m-days').textContent = data.restriction.days_remaining;
-    document.getElementById('days-big').textContent = data.restriction.days_remaining;
+    const R = data.restriction, $ = id => document.getElementById(id);
+    const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', {month:'long', day:'numeric', year:'numeric'});
+    $('m-snowpack').textContent = data.snowpack.pct_of_normal + '%';
+    if (data.snowpack.last_updated) $('m-snow-sub').textContent = 'South Coast, as of ' + fmt(data.snowpack.last_updated);
+    if (data.reservoirs && data.reservoirs.last_updated) $('m-res-sub').textContent = 'Combined, as of ' + fmt(data.reservoirs.last_updated);
+    if (R.stage === 0) {
+      // Off season: no restrictions in force
+      $('alert-banner').style.display = 'none';
+      $('m-stage').textContent = 'None'; $('m-stage').className = 'metric-value';
+      $('m-stage-sub').textContent = 'Restrictions run May 1 to October 15';
+      $('m-days-label').textContent = 'Days until next season';
+      $('m-days').textContent = R.days_to_season; $('m-days').className = 'metric-value';
+      $('m-days-sub').textContent = 'Season starts ' + fmt(R.next_season_start);
+      $('days-big').textContent = R.days_to_season;
+      $('days-label').textContent = 'days until the 2027 restriction season begins';
+      $('rules-label').textContent = 'Restrictions';
+      $('rules-card').innerHTML = '<div style="padding:0.5rem 0">No watering restrictions are in force. Seasonal restrictions ended October 15. ' +
+        'In 2026 the region went straight to Stage 2 on May 1, moved to Stage 3 on June 8 during tunnel work, back to Stage 2 on July 16, and to Stage 1 on September 1.</div>';
+    } else {
+      $('m-stage').textContent = R.stage;
+      $('m-days').textContent = R.days_remaining;
+      $('days-big').textContent = R.days_remaining;
+      $('m-days-sub').textContent = fmt(R.end_date);
+      $('rules-label').textContent = R.stage_label + ' — what\'s allowed right now';
+      if (R.needs_verification) $('m-stage-sub').textContent = 'of 4 · last confirmed ' + fmt(R.last_verified);
+    }
 
     // Sections
     renderReservoirs(data.reservoirs);
     renderStations(data.watershed_inflow);
-    renderRules();
+    if (data.restriction.stage === 3) renderRules();
     renderTunnelNote(data.restriction);
 
   } catch(e) {
