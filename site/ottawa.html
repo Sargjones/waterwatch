@@ -168,18 +168,7 @@
   </div>
 
   <p class="section-label">River Flow — Real-Time Stations</p>
-  <div class="stations-grid" style="grid-template-columns:repeat(3,1fr)">
-    <div class="station-card">
-      <div class="stn-head">
-        <div><div class="stn-name">Ottawa River at Arnprior (upstream)</div><div class="stn-id">02KF004</div></div>
-        <span class="river-badge badge-ottawa">Upstream</span>
-      </div>
-      <div class="stn-metrics">
-        <div><div class="m-label">Discharge</div><div class="m-value" id="flow-ottawa_upstream">—</div><div class="m-unit">m³/s</div></div>
-        <div><div class="m-label">Level</div><div class="m-value" id="level-ottawa_upstream">—</div><div class="m-unit">m</div></div>
-      </div>
-      <div class="station-trend" id="trend-ottawa_upstream"></div>
-    </div>
+  <div class="stations-grid" style="grid-template-columns:repeat(2,1fr)">
     <div class="station-card">
       <div class="stn-head">
         <div><div class="stn-name">Ottawa River at Ottawa (Britannia)</div><div class="stn-id">02KF005</div></div>
@@ -282,7 +271,7 @@
 </footer>
 
 <script>
-const KEYS = ['ottawa_upstream','ottawa_river','rideau_river'];
+const KEYS = ['ottawa_river','rideau_river'];
 const COLOURS = { ottawa_upstream:'#1a3a0a', ottawa_river:'#2a5a1a', rideau_river:'#4a7a2a' };
 let chart=null, scale='linear';
 
@@ -313,7 +302,7 @@ function setScale(s){scale=s;['linear','log'].forEach(x=>document.getElementById
 function initMap(){
   const map=L.map('map').setView([45.40,-75.72],11);
   L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
-  [{coords:[45.4300,-76.3500],id:'02KF004',name:'Ottawa R. at Arnprior',colour:'#1a3a0a'},{coords:[45.3900,-75.7900],id:'02KF005',name:'Ottawa R. at Britannia',colour:'#2a5a1a'},{coords:[45.4100,-75.6800],id:'02LA004',name:'Rideau River at Ottawa',colour:'#4a7a2a'}].forEach(s=>{
+  [{coords:[45.3900,-75.7900],id:'02KF005',name:'Ottawa R. at Britannia',colour:'#2a5a1a'},{coords:[45.4100,-75.6800],id:'02LA004',name:'Rideau River at Ottawa',colour:'#4a7a2a'}].forEach(s=>{
     const icon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;background:${s.colour};border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.3)"></div>`,iconSize:[12,12],iconAnchor:[6,6]});
     L.marker(s.coords,{icon}).addTo(map).bindPopup(`<strong>${s.name}</strong><br><code>${s.id}</code>`);
   });
