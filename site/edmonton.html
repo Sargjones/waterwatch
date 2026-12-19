@@ -192,7 +192,7 @@
     <div class="station-card">
       <div class="station-head">
         <div>
-          <div class="station-name">North Saskatchewan R. at Drayton Valley</div>
+          <div class="station-name">North Saskatchewan R. near Rocky Mountain House</div>
           <div class="station-id">05DC001</div>
         </div>
         <span class="river-badge badge-upstream">Mid-stream</span>
@@ -238,7 +238,7 @@
       <div class="station-head">
         <div>
           <div class="station-name">North Saskatchewan River at Whirlpool Point</div>
-          <div class="station-id">05DA006</div>
+          <div class="station-id">05DA009</div>
         </div>
         <span class="river-badge badge-upstream">Upstream context</span>
       </div>
@@ -278,7 +278,7 @@
   <p class="section-label">Edmonton Water System</p>
   <div class="system-card">
     <div class="system-row">
-      <div class="sys-node nsr">NSR at Whirlpool Pt (05DA006)</div>
+      <div class="sys-node nsr">NSR at Whirlpool Pt (05DA009)</div>
       <span class="sys-arrow">→ ~~~~~ →</span>
       <div class="sys-node risk">NSR at Edmonton (05DF001) · sole intake</div>
       <span class="sys-arrow">→</span>
@@ -434,7 +434,7 @@ function initMap() {
 
   const stations = [
     { coords: [53.5333, -113.5000], id: '05DF001', name: 'NSR at Edmonton',        colour: '#7a5c00' },
-    { coords: [52.0000, -116.5000], id: '05DA006', name: 'NSR at Whirlpool Point', colour: '#b08020' },
+    { coords: [52.0000, -116.5000], id: '05DA009', name: 'NSR at Whirlpool Point', colour: '#b08020' },
   ];
   stations.forEach(s => {
     const icon = L.divIcon({ className: '', html: `<div style="width:12px;height:12px;background:${s.colour};border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,0.3)"></div>`, iconSize:[12,12], iconAnchor:[6,6] });
