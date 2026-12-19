@@ -108,14 +108,26 @@ VANCOUVER = {
     "restriction": {
         "system": "formal",
         "system_url": "https://metrovancouver.org/services/water/water-restrictions",
-        "stage": 3,
-        "stage_label": "Stage 3",
-        "start_date": "2026-06-08",
+        # Metro Vancouver restrictions only apply May 1 - Oct 15. Outside that window the
+        # scraper reports "no seasonal restrictions" automatically (see apply_season()).
+        # In season: update stage + last_verified whenever Metro Vancouver changes stage.
+        "season_start": "05-01",
+        "season_end":   "10-15",
+        "stage": 1,
+        "stage_label": "Stage 1",
+        "start_date": "2026-09-01",
         "end_date": "2026-10-15",
         "fine_cad": 500,
-        "prohibitions": ["lawn watering", "tree/shrub irrigation", "vehicle washing", "pressure washing", "pools/hot tubs"],
-        "permitted": ["vegetable gardens", "hand watering"],
-        "last_verified": "2026-06-08",
+        "prohibitions": ["lawn watering more than one morning per week"],
+        "permitted": ["lawn watering one morning per week", "hand watering", "vegetable gardens"],
+        "last_verified": "2026-12-19",
+        "history_2026": [
+            {"stage": 2, "from": "2026-05-01", "note": "Skipped Stage 1; snowpack 55% of normal"},
+            {"stage": 3, "from": "2026-06-08", "note": "Stanley Park water supply tunnel work"},
+            {"stage": 2, "from": "2026-07-16", "note": "Tunnel reopened"},
+            {"stage": 1, "from": "2026-09-01", "note": "Eased for fall"},
+            {"stage": 0, "from": "2026-10-15", "note": "Seasonal restrictions ended"},
+        ],
     },
     "snowpack": {
         "pct_of_normal": 53,
@@ -129,7 +141,7 @@ VANCOUVER = {
         "infrastructure_risk": "low",
         "single_point_of_failure": None,
         "groundwater_dependency": False,
-        "climate_note": "Low snowpack (53% of normal) driving Stage 3 restrictions; drought risk elevated",
+        "climate_note": "2026 snowpack was 53% of normal on April 1; restrictions ran Stage 2-3 through summer and ended Oct 15",
     },
     "use": {
         "per_capita_lpd": 490,
@@ -1455,6 +1467,56 @@ def fetch_nyc_opendata_wq() -> dict:
     return result
 
 
+
+# ── FRESHNESS GUARDS ──────────────────────────────────────────────────────────
+
+STALE_HOURS = 48          # a station reading older than this is marked "stale"
+VERIFY_DAYS = 14          # in-season restriction info older than this is flagged
+
+def mark_stale(station: dict) -> dict:
+    """Downgrade an 'ok' station whose latest reading is older than STALE_HOURS."""
+    ts = station.get("timestamp")
+    if station.get("status") == "ok" and ts:
+        try:
+            t = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=timezone.utc)
+            age_h = (datetime.now(timezone.utc) - t).total_seconds() / 3600
+            station["age_hours"] = round(age_h, 1)
+            if age_h > STALE_HOURS:
+                station["status"] = "stale"
+        except ValueError:
+            pass
+    return station
+
+def apply_season(restriction: dict) -> dict:
+    """Outside a city's restriction season, report no restrictions; in season, flag unverified data."""
+    r = dict(restriction)
+    today = datetime.now()
+    start, end = r.get("season_start"), r.get("season_end")
+    if start and end:
+        s_dt = datetime.strptime(f"{today.year}-{start}", "%Y-%m-%d")
+        e_dt = datetime.strptime(f"{today.year}-{end}", "%Y-%m-%d")
+        in_season = s_dt <= today <= e_dt
+        r["in_season"] = in_season
+        if not in_season:
+            nxt = s_dt if today < s_dt else s_dt.replace(year=today.year + 1)
+            r.update(stage=0, stage_label="No seasonal restrictions",
+                     prohibitions=[], permitted=["all outdoor water use"],
+                     season_note=f"Restrictions apply {start} to {end}; next season starts {nxt:%Y-%m-%d}",
+                     next_season_start=nxt.strftime("%Y-%m-%d"),
+                     days_to_season=(nxt - today).days)
+    if r.get("end_date") and r.get("stage", 0) > 0:
+        e = datetime.strptime(r["end_date"], "%Y-%m-%d")
+        r["days_remaining"] = max(0, (e - today).days)
+    else:
+        r["days_remaining"] = 0
+    if r.get("last_verified") and r.get("in_season", True) and r.get("stage", 0) > 0:
+        age = (today - datetime.strptime(r["last_verified"], "%Y-%m-%d")).days
+        r["verified_age_days"] = age
+        r["needs_verification"] = age > VERIFY_DAYS
+    return r
+
 # ── PAYLOAD BUILDER ───────────────────────────────────────────────────────────
 
 def build_city_payload(city_key: str, config: dict) -> dict:
@@ -1472,12 +1534,8 @@ def build_city_payload(city_key: str, config: dict) -> dict:
             print(f"    {station['name']} ({station['id']})...")
             station_data[key] = fetch_station(station)
 
-    restriction = dict(config["restriction"])
-    if restriction.get("end_date"):
-        end = datetime.strptime(restriction["end_date"], "%Y-%m-%d")
-        restriction["days_remaining"] = max(0, (end - datetime.now()).days)
-    else:
-        restriction["days_remaining"] = 0
+    station_data = {k: mark_stale(v) for k, v in station_data.items()}
+    restriction = apply_season(config["restriction"])
 
     payload = {
         "meta":             {**config["meta"], "generated_utc": now_utc,
