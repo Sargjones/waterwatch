@@ -75,7 +75,7 @@ VANCOUVER = {
     "stations": {
         "capilano":  {"id": "08GA010", "province": "BC", "name": "Capilano River above Intake",          "role": "primary_source"},
         "seymour":   {"id": "08GA030", "province": "BC", "name": "Seymour River at Seymour Falls",       "role": "primary_source"},
-        "coquitlam": {"id": "08MH141", "province": "BC", "name": "Coquitlam River near Port Coquitlam", "role": "primary_source"},
+        "coquitlam": {"id": "08MH141", "province": "BC", "name": "Coquitlam River above Coquitlam Lake", "role": "primary_source"},
     },
     "source": {
         "type": "surface",
@@ -183,7 +183,6 @@ VICTORIA = {
     },
     "stations": {
         "sooke_river": {"id": "08HA010", "province": "BC", "name": "Sooke River below Millar Creek",         "role": "watershed_inflow"},
-        "sooke_upper": {"id": "08HA059", "province": "BC", "name": "Sooke River upstream of Charters Creek", "role": "upstream_context"},
     },
     "source": {
         "type": "surface",
@@ -369,8 +368,8 @@ EDMONTON = {
         "dashboard": "waterwatch.criticalto.ca/edmonton",
     },
     "stations": {
-        "nsr_upstream": {"id": "05DA006", "province": "AB", "name": "North Saskatchewan R. at Whirlpool Point (headwaters)", "role": "upstream_context"},
-        "nsr_drayton":  {"id": "05DC001", "province": "AB", "name": "North Saskatchewan R. at Drayton Valley",               "role": "upstream_context"},
+        "nsr_upstream": {"id": "05DA009", "province": "AB", "name": "North Saskatchewan R. at Whirlpool Point (headwaters)", "role": "upstream_context"},
+        "nsr_drayton":  {"id": "05DC001", "province": "AB", "name": "North Saskatchewan R. near Rocky Mountain House",       "role": "upstream_context"},
         "nsr_edmonton": {"id": "05DF001", "province": "AB", "name": "North Saskatchewan River at Edmonton (intake)",          "role": "primary_source"},
     },
     "source": {
@@ -651,8 +650,8 @@ WINNIPEG = {
         # 05OG001 confirmed working on HPFX hourly feed
         # 05OJ001 and 05QB004 return 404 on HPFX hourly — use WaterOffice RT web service fallback
         "red_emerson":  {"id": "05OG001", "province": "MB", "name": "Red River at Emerson (US border crossing)", "role": "upstream_context"},
-        "red_river":    {"id": "05OJ001", "province": "MB", "name": "Red River at Winnipeg",                     "role": "primary_context",  "_use_wateroffice": True},
-        "assiniboine":  {"id": "05QB004", "province": "MB", "name": "Assiniboine River at Headingley",           "role": "regional_context", "_use_wateroffice": True},
+        "red_river":    {"id": "05OJ015", "province": "MB", "name": "Red River at James Avenue (level only)",    "role": "primary_context"},
+        "assiniboine":  {"id": "05MJ001", "province": "MB", "name": "Assiniboine River at Headingley",           "role": "regional_context"},
     },
     "source": {
         "type": "surface",
@@ -831,7 +830,6 @@ OTTAWA = {
         "dashboard": "waterwatch.criticalto.ca/ottawa",
     },
     "stations": {
-        "ottawa_upstream": {"id": "02KF004", "province": "ON", "name": "Ottawa River at Arnprior (upstream)",  "role": "upstream_context"},
         "ottawa_river":    {"id": "02KF005", "province": "ON", "name": "Ottawa River at Ottawa (Britannia)",   "role": "primary_source"},
         "rideau_river":    {"id": "02LA004", "province": "ON", "name": "Rideau River at Ottawa",               "role": "secondary_source"},
     },
@@ -1468,6 +1466,26 @@ def fetch_nyc_opendata_wq() -> dict:
 
 
 
+# ── STATION LIST CHECK ────────────────────────────────────────────────────────
+
+STATION_LIST_URL = "https://dd.weather.gc.ca/hydrometric/doc/hydrometric_StationList.csv"
+_REALTIME_IDS = None
+
+def realtime_ids() -> set:
+    """IDs in ECCC's real-time network. Empty set if the list can't be read (then nothing is skipped)."""
+    global _REALTIME_IDS
+    if _REALTIME_IDS is None:
+        try:
+            req = urllib.request.Request(STATION_LIST_URL, headers={"User-Agent": "waterwatch-criticalto/1.0"})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                raw = resp.read().decode("utf-8-sig", errors="replace")
+            _REALTIME_IDS = {r[0].strip() for r in csv.reader(io.StringIO(raw)) if r and len(r[0].strip()) == 7}
+            print(f"  Real-time station list: {len(_REALTIME_IDS)} stations")
+        except Exception as e:
+            print(f"  WARNING: could not read station list ({str(e)[:60]}); skipping ID check")
+            _REALTIME_IDS = set()
+    return _REALTIME_IDS
+
 # ── FRESHNESS GUARDS ──────────────────────────────────────────────────────────
 
 STALE_HOURS = 48          # a station reading older than this is marked "stale"
@@ -1530,8 +1548,14 @@ def build_city_payload(city_key: str, config: dict) -> dict:
             print(f"    {station['name']} ({station['id']}) [USGS]...")
             station_data[key] = fetch_station_usgs(station)
     else:
+        ids = realtime_ids()
         for key, station in config["stations"].items():
             print(f"    {station['name']} ({station['id']})...")
+            if ids and station["id"] not in ids:
+                print(f"      WARNING: {station['id']} is not in ECCC's real-time network; check the ID")
+                station_data[key] = {"station_id": station["id"], "station_name": station["name"],
+                                     "role": station.get("role", "unknown"), "status": "not_in_realtime_network"}
+                continue
             station_data[key] = fetch_station(station)
 
     station_data = {k: mark_stale(v) for k, v in station_data.items()}
