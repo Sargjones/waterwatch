@@ -1,0 +1,661 @@
+{
+  "_about": "Hand-maintained source register for every typed-in figure on WaterWatch city pages. One entry per figure. tier: primary (operator/regulator), reporting (established news or trade press), party (claim by an interested party, attributed), unverified (no source yet; shown in red). Update as_of and url whenever a figure changes.",
+  "toronto": [
+    {
+      "figure": "R.C. Harris WTP rated capacity",
+      "value": "950 ML/day",
+      "source": "City of Toronto, 2024 Drinking Water System Summary Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2025/02/9547-Toronto-Drinking-Water-System-Summary-Report-2024AODA.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "F.J. Horgan WTP rated capacity",
+      "value": "800 ML/day",
+      "source": "City of Toronto, 2025 Drinking Water System Summary Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2026/02/9373-2025-Drinking-Water-System-Summary-Report.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "R.L. Clark WTP rated capacity",
+      "value": "615 ML/day",
+      "source": "City of Toronto, 2024 Drinking Water System Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2025/02/955d-Toronto-Drinking-Water-System-Annual-Report-2024AODA.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Island WTP rated capacity",
+      "value": "440 ML/day",
+      "source": "City of Toronto, 2022 Drinking Water System Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2023/02/9391-2022-Drinking-Water-System-Annual-Report-AODA.pdf",
+      "as_of": "2022",
+      "tier": "primary"
+    },
+    {
+      "figure": "Plant shares of supply, history, areas served",
+      "value": "Harris ~30%, Horgan ~20%",
+      "source": "City of Toronto, Fast Facts about the City's Water Treatment Plants",
+      "url": "https://www.toronto.ca/services-payments/water-environment/tap-water-in-toronto/fast-facts-about-the-citys-water-treatment-plants/",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Water treated per day",
+      "value": "~1,200 ML/day (83% Toronto, 17% York Region)",
+      "source": "City of Toronto, Water Services 2017 Performance Measurement Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2019/05/86a8-WaterServices2017-PMBR-Final-v2-AODA.pdf",
+      "as_of": "2017",
+      "tier": "primary"
+    },
+    {
+      "figure": "Household water use",
+      "value": "630 L/day for a household of three (~210 L/person)",
+      "source": "City of Toronto, MyWaterToronto FAQ",
+      "url": "https://www.toronto.ca/?page_id=22412",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Population served",
+      "value": "~3.6 million (Toronto and southern York Region)",
+      "source": "CTV News Toronto",
+      "url": "https://toronto.ctvnews.ca/toronto-pipes-waste-more-than-15-000-olympic-pools-of-water-per-year-study-1.5470879?cache=yes",
+      "as_of": "c. 2021",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Outdoor watering rules",
+      "value": "No odd/even bylaw; City issues Outdoor Water Use Advisories at peak demand",
+      "source": "City of Toronto Works Committee report",
+      "url": "https://www.toronto.ca/legdocs/2000/agendas/council/cc/cc000704/wks13rpt/cl002.pdf",
+      "as_of": "2000 (policy; current status not yet re-confirmed)",
+      "tier": "primary"
+    },
+    {
+      "figure": "Lake Ontario volume",
+      "value": "~1,640 km³",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/1672371/how-much-water-does-toronto-use-each-day",
+      "as_of": "2014",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Lake Ontario regulation",
+      "value": "IJC Plan 2014",
+      "source": "International Joint Commission",
+      "url": "https://ijc.org/en/loslrb/watershed/water-levels",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Highland Creek WWTP",
+      "value": "219 ML/day; ~489,000 people",
+      "source": "City of Toronto, 2023 Highland Creek Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2024/10/8e8b-2023-THC-Highland-Creek-Annual-Report-AODA.pdf",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Humber WWTP",
+      "value": "473 ML/day; ~685,000 people",
+      "source": "City of Toronto, 2017 Humber Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2019/07/968f-2017-THR-Annual-Report-Final-July-edited.pdf",
+      "as_of": "2017",
+      "tier": "primary"
+    },
+    {
+      "figure": "North Toronto WWTP",
+      "value": "45.5 ML/day; discharges to the Don River",
+      "source": "City of Toronto, 2024 North Toronto Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2025/04/8d9a-2024-TNT-Annual-Report-Final-AODA.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Ashbridges Bay treatment level",
+      "value": "Secondary treatment and nutrient removal",
+      "source": "City of Toronto, 2020 Ashbridges Bay Annual Report",
+      "url": "https://www.toronto.ca/wp-content/uploads/2021/06/9808-2020-TAB-Annual-Report-FINALcorrected.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "River flows (Humber, Don, Credit)",
+      "value": "Live, every 6 hours",
+      "source": "Environment and Climate Change Canada, real-time hydrometric data",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    },
+    {
+      "figure": "Combined sewer overflow risk in older areas",
+      "value": "Moderate",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "Pipe age (many mains pre-1950) as main infrastructure risk",
+      "value": "Low to moderate risk",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "Algae and turbidity events near intakes increasing",
+      "value": "Climate note",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    }
+  ],
+  "vancouver": [
+    {
+      "figure": "Population served",
+      "value": "Over 3 million",
+      "source": "Metro Vancouver, draft Drinking Water Management Plan 2026",
+      "url": "https://metrovancouver.org/services/water/Documents/draft-drinking-water-management-plan-2026.pdf",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Total water use per person",
+      "value": "384 L/person/day (all sectors)",
+      "source": "Daily Hive, reporting Metro Vancouver's Drinking Water Management Plan",
+      "url": "https://dailyhive.com/vancouver/metro-vancouver-decrease-water-use",
+      "as_of": "2023",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Residential water use per person",
+      "value": "About 270 L/person/day",
+      "source": "Metro Vancouver, drinking water conservation",
+      "url": "https://metrovancouver.org/services/water/drinking-water-conservation",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Seymour Capilano Filtration Plant capacity",
+      "value": "Up to 1,800 ML/day; filtration and UV",
+      "source": "Metro Vancouver, water treatment facilities",
+      "url": "https://metrovancouver.org/services/water/water-treatment-facilities",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Coquitlam Water Treatment Plant",
+      "value": "About 380 ML/day treated; ozonation and UV",
+      "source": "Metro Vancouver, water treatment facilities",
+      "url": "https://metrovancouver.org/services/water/water-treatment-facilities",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoridation",
+      "value": "Never added",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/1.6221674",
+      "as_of": "2021",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Snowpack, April 1, 2026",
+      "value": "55% of historical average",
+      "source": "City of Vancouver memo to Mayor and Council",
+      "url": "https://vancouver.ca/files/cov/2026-04-27-eng-memo-stage-2-water-restrictions-activate-may-1-2026.pdf",
+      "as_of": "Apr 1, 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Restriction season",
+      "value": "May 1 to October 15",
+      "source": "Metro Vancouver, water restrictions",
+      "url": "https://metrovancouver.org/services/water/water-restrictions",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Stage 2 from May 1, 2026",
+      "value": "Lawn watering prohibited",
+      "source": "City of Vancouver",
+      "url": "https://vancouver.ca/news-calendar/stage-2-watering-restrictions-april-2026.aspx",
+      "as_of": "Apr 28, 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Stage 3 from June 8, 2026",
+      "value": "Tunnel work and low snowpack",
+      "source": "Metro Vancouver media release",
+      "url": "https://metrovancouver.org/media-room/media-release/984",
+      "as_of": "Jun 1, 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Back to Stage 2 from July 16, 2026",
+      "value": "Tunnel reopened",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/11963773/metro-vancouver-stage-2-water-restrictions/",
+      "as_of": "Jul 2026",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Stage 1 from September 1, 2026",
+      "value": "Lawns one morning per week",
+      "source": "City of Burnaby",
+      "url": "https://www.burnaby.ca/services-and-payments/water-and-sewers/watering-restrictions",
+      "as_of": "Sep 1, 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fine",
+      "value": "Up to $500",
+      "source": "City of Vancouver information bulletin",
+      "url": "https://vancouver.ca/files/cov/2026-04-28-embargoed-until-3-pm-upcoming-information-bulletin-stage-2.pdf",
+      "as_of": "Apr 28, 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Wastewater treatment levels",
+      "value": "Secondary at Annacis, Lulu, NW Langley; primary at Iona Island and Lions Gate",
+      "source": "Metro Vancouver, wastewater treatment plants",
+      "url": "https://metrovancouver.org/services/liquid-waste/wastewater-treatment-plants-and-processes",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Reservoir storage",
+      "value": "Posted weekly May–October only",
+      "source": "Metro Vancouver, reservoir levels and water use",
+      "url": "https://metrovancouver.org/current-conditions/water-reservoir-levels",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Reservoir % of target (Capilano 68, Seymour 65, Coquitlam 72)",
+      "value": "June 1, 2026 snapshot",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "Jun 2026",
+      "tier": "unverified"
+    },
+    {
+      "figure": "River inflows (Capilano, Seymour, Coquitlam)",
+      "value": "Live, every 6 hours",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "nyc": [
+    {
+      "figure": "Population served",
+      "value": "Nearly 10 million (8.58 million in NYC)",
+      "source": "NYC DEP, Water Demand Management Update 2026",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/water-conservation-report2026.pdf",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Average daily demand",
+      "value": "990 million gallons/day (2025)",
+      "source": "NYC DEP, Water Demand Management Update 2026",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/water-conservation-report2026.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Per-person demand",
+      "value": "113 gallons/day (428 L) in 2023",
+      "source": "NYC DEP Water Demand Management Update",
+      "url": "https://a860-gpp.nyc.gov/downloads/p5547v56b?locale=en",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Peak per-person demand",
+      "value": "213 gallons/day in 1979",
+      "source": "NYC DEP, One Water NYC 2018 Water Demand Management Plan",
+      "url": "https://a860-gpp.nyc.gov/downloads/v979v4997?locale=en",
+      "as_of": "2018",
+      "tier": "primary"
+    },
+    {
+      "figure": "Supply shares",
+      "value": "Delaware ~50%, Catskill ~40%, Croton ~10%",
+      "source": "NYC DEP, Delaware Aqueduct shutdown fact sheet",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/whats-new/programs-initiatives/delaware-aqueduct-shutdown-factsheet.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Supply shares in 2023",
+      "value": "Catskill/Delaware 95%, Croton 5%",
+      "source": "NYC DEP, 2023 Drinking Water Supply and Quality Report",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/drinking-water/drinking-water-supply-quality-report/2023-drinking-water-supply-quality-report.pdf",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Total storage",
+      "value": "570 billion gallons; 19 reservoirs and 3 controlled lakes",
+      "source": "NYC DEP, Delaware Aqueduct shutdown fact sheet",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/whats-new/programs-initiatives/delaware-aqueduct-shutdown-factsheet.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Croton system",
+      "value": "10 reservoirs, 3 controlled lakes, ~95 billion gallons",
+      "source": "US EPA (archived)",
+      "url": "https://archive.epa.gov/region02/water/nycshed/web/html/supply.html",
+      "as_of": "Archived",
+      "tier": "primary"
+    },
+    {
+      "figure": "Catskill/Delaware storage",
+      "value": "507.9 billion gallons",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "Catskill/Delaware UV facility",
+      "value": "2,020 million gallons/day max (≈7,650 ML/day)",
+      "source": "NYC DEP, UV Facility Final EIS",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/environmental-reviews/catskill-delaware-ultraviolet-light-disinfection-facility/1introduction.pdf",
+      "as_of": "FEIS",
+      "tier": "primary"
+    },
+    {
+      "figure": "Croton Water Filtration Plant",
+      "value": "290 million gallons/day (≈1,100 ML/day)",
+      "source": "NYC DEP, Croton WTP environmental review",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/environmental-reviews/croton-water-filtration-plant-project/5-01introduction.pdf",
+      "as_of": "FEIS",
+      "tier": "primary"
+    },
+    {
+      "figure": "Filtration avoidance",
+      "value": "Catskill/Delaware water delivered without filtration",
+      "source": "National Academies, Review of the NYC Watershed Protection Program",
+      "url": "https://www.nationalacademies.org/read/25851/chapter/5",
+      "as_of": "2020",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Delaware Aqueduct",
+      "value": "85 miles; about half of NYC's water",
+      "source": "NYC DEP news release",
+      "url": "https://www.nyc.gov/site/dep/news/20-014/dep-final-steel-segment-lowered-delaware-aqueduct-bypass-tunnel",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Delaware Aqueduct leak and repair",
+      "value": "Up to 35 million gallons/day; final connection after 2027",
+      "source": "NYC DEP news release",
+      "url": "https://www.nyc.gov/site/dep/news/25-018/nyc-dep-develop-new-contract-final-connection-delaware-aqueduct-bypass-tunnel-following",
+      "as_of": "May 5, 2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride target",
+      "value": "0.7 mg/L",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "Combined sewers",
+      "value": "About 60% of the city; DEP cites 700 combined sewer outfalls",
+      "source": "NYC DEP, Combined Sewer Overflows",
+      "url": "https://www.nyc.gov/site/dep/water/combined-sewer-overflows.page",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "CSO outfall count (state figure)",
+      "value": "398 CSO outfalls",
+      "source": "NYS DEC",
+      "url": "https://dec.ny.gov/environmental-protection/water/cso/nyc-cso?ref=ioates.com",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Wastewater",
+      "value": "14 WRRFs treat 1.3 billion gallons/day",
+      "source": "NYC DEP, Wastewater Resource Recovery Facilities",
+      "url": "https://www.nyc.gov/site/dep/water/wastewater-treatment-plants.page",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Newtown Creek WRRF",
+      "value": "310 million gallons/day dry-weather capacity; largest",
+      "source": "NYC DEP news release",
+      "url": "https://www.nyc.gov/site/dep/news/23-026/dep-epa-national-grid-celebrate-innovative-project-converts-wastewater-renewable",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Harbor water quality",
+      "value": "Cleaner than at any time in the past 100 years",
+      "source": "NYC DEP, Citywide Open Waters plan summary",
+      "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/citywide-east-river-open-water/citywide-open-waters-recommended-plan-summary.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Groundwater: 68 former Jamaica Water Supply wells, ~2%",
+      "value": "Emergency backup",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "Reservoir levels and stream flows",
+      "value": "Live",
+      "source": "NYC DEP and USGS",
+      "url": "https://www.nyc.gov/site/dep/water/reservoir-levels.page",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "calgary": [
+    {
+      "figure": "Population served",
+      "value": "About 1.7 million (Calgary and nearby communities)",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+      "as_of": "Dec 2026",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Water use per person",
+      "value": "~350 L/day total; ~170 L/day in homes",
+      "source": "City of Calgary, Water Efficiency Plan",
+      "url": "https://www-prd.calgary.ca/water/programs/water-efficiency-strategy.html",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Treatment capacity",
+      "value": "950 ML/day combined (Bearspaw + Glenmore)",
+      "source": "City of Calgary, water treatment tour",
+      "url": "https://www.calgary.ca/uep/water/water-and-wastewater-systems/water-treatment/water-treatment-tour/water-treatment-tour.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride",
+      "value": "Reintroduced June 30, 2025",
+      "source": "City of Calgary",
+      "url": "https://calgary.ca/fluoride",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Bearspaw share of supply",
+      "value": "About 60%",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+      "as_of": "Dec 2026",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Restrictions",
+      "value": "Stage 4 from Nov 4, 2026; lifted December 2026",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+      "as_of": "Dec 2026",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Feeder main replacement",
+      "value": "Parallel steel main, entering service Dec 2026",
+      "source": "City of Calgary, replacement project",
+      "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html?ivpg=2",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Snowpack 2026",
+      "value": "Bow basin above normal",
+      "source": "Alberta Water Supply Outlook, April 2026",
+      "url": "https://rivers.alberta.ca/Contents/WaterSupply/2026/4/epa-water-supply-outlook-report-april-2026-v3.pdf",
+      "as_of": "Apr 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Glenmore Reservoir capacity",
+      "value": "~23,500 dam³",
+      "source": "Alberta Rivers reservoir storage report",
+      "url": "https://rivers.alberta.ca/forecasting/data/reports/Res_storage.pdf",
+      "as_of": "Apr 2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Feeder main history (2004 risk, deferred inspections)",
+      "value": "Story timeline",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "River flows and Glenmore level",
+      "value": "Live",
+      "source": "Environment Canada; Alberta Rivers",
+      "url": "https://rivers.alberta.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "victoria": [
+    {
+      "figure": "Population served",
+      "value": "More than 430,000",
+      "source": "CRD, 2025 Regional Water Supply Strategic Plan",
+      "url": "https://www.crd.ca/node/33102",
+      "as_of": "Dec 2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Water use per person",
+      "value": "~340 L/day total; ~220 residential",
+      "source": "CRD, Water Demand Management",
+      "url": "https://www.crd.ca/node/4926",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Use by sector",
+      "value": "Residential 68%; ICI 22%",
+      "source": "CRD, Water Demand Management",
+      "url": "https://www.crd.ca/node/4926",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Sooke Lake Reservoir",
+      "value": "160,320 dam³ total; 92,700 usable",
+      "source": "CRD, Sooke Lake Reservoir",
+      "url": "https://www.crd.ca/node/4812",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Goldstream reservoirs",
+      "value": "~10 million m³, about two months of supply",
+      "source": "CRD, Regional Water Supply System",
+      "url": "https://crd.bc.ca/service/drinking-water/systems/regional-water-supply-system",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Kapoor Tunnel",
+      "value": "8.8 km, 2.3 m diameter, >300 m deep",
+      "source": "CRD, Kapoor Tunnel Inspection",
+      "url": "https://www.crd.ca/node/4805",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Treatment",
+      "value": "UV, free chlorine, chloramine; unfiltered",
+      "source": "CRD, Regional Water Supply Strategic Plan",
+      "url": "https://www.crd.ca/media/file/regional-water-supply-strategic-plan",
+      "as_of": "2017",
+      "tier": "primary"
+    },
+    {
+      "figure": "Average delivery",
+      "value": "~130 ML/day",
+      "source": "CRD, Regional Water Supply Strategic Plan",
+      "url": "https://www.crd.ca/media/file/regional-water-supply-strategic-plan",
+      "as_of": "2017",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoridation in BC",
+      "value": "Fewer than 4% of British Columbians",
+      "source": "HealthLinkBC File 28",
+      "url": "https://www.healthlinkbc.ca/healthlinkbc-files/water-fluoridation-facts",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "McLoughlin Point WWTP",
+      "value": "Tertiary, 108 ML/day, opened Dec 15, 2020",
+      "source": "CRD, Wastewater Treatment Project",
+      "url": "https://crd.bc.ca/project/wastewater-treatment",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Snowpack, Vancouver Island",
+      "value": "58% of normal",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ]
+}
