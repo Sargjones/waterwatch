@@ -26,8 +26,7 @@
           var src = r.url ? '<a href="' + esc(r.url) + '">' + esc(r.source) + '</a>' : '<span style="color:#8b2020">' + esc(r.source) + '</span>';
           return '<tr><td style="' + td + '">' + esc(r.figure) + '</td><td style="' + td + '">' + esc(r.value) + '</td><td style="' + td + '">' + src +
             '</td><td style="' + td + ';min-width:5em">' + esc(r.as_of) + '</td><td style="' + td + ';color:' + t[1] + ';white-space:nowrap">' + t[0] + '</td></tr>';
-        }).join('') + '</table></div>' +
-        '<p style="font-size:12px;margin:10px 0 0"><a href="register.html?city=' + encodeURIComponent(city) + '">Full claims register for every city</a>, including figures still to be checked.</p>';
+        }).join('') + '</table></div>';
     })
     .catch(function () { box.innerHTML = '<p>Source register could not be loaded.</p>'; });
 })();
