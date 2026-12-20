@@ -512,7 +512,7 @@
     </div>
     <div class="metric">
       <span class="metric-label">Snowpack % of normal</span>
-      <span class="metric-value danger" id="m-snowpack">53%</span>
+      <span class="metric-value danger" id="m-snowpack">55%</span>
       <span class="metric-sub" id="m-snow-sub">South Coast, April 1, 2026</span>
     </div>
     <div class="metric">
@@ -594,16 +594,16 @@
     <div class="snowpack-card">
       <div style="font-size:12px; font-weight:500; color:var(--ink); margin-bottom:0.25rem;">Why this year is worse</div>
       <div style="font-size:11px; color:var(--ink-muted); margin-bottom:0.75rem; line-height:1.5;">
-        BC snowpack at spring peak was 53% of the historical normal — meaning the mountain reservoirs that refill through winter and spring held roughly half the water they should. Once that snowpack melts, there's no top-up until fall rains return.
+        Metro Vancouver's snowpack was 55% of the historical average on April 1, 2026 — meaning the mountain reservoirs that refill through winter and spring held roughly half the water they should. Once that snowpack melts, there's no top-up until fall rains return.
       </div>
       <div class="snowpack-bar-wrap">
         <div class="snowpack-bar-track">
-          <div class="snowpack-bar-fill" style="width:53%"></div>
+          <div class="snowpack-bar-fill" style="width:55%"></div>
           <div class="snowpack-normal-line"></div>
         </div>
         <div class="snowpack-labels">
           <span>0%</span>
-          <span id="snowpack-label">53% of normal (2026)</span>
+          <span id="snowpack-label">55% of normal (April 1, 2026)</span>
           <span>100% normal</span>
         </div>
       </div>
@@ -650,7 +650,10 @@
     </div>
   </div>
 
+  <p class="section-label">Sources</p>
+  <div id="sources" data-city="vancouver"></div>
 </main>
+<script src="sources.js"></script>
 
 </main>
 <footer class="site-footer">
@@ -761,7 +764,7 @@ function renderRules() {
 function renderTunnelNote(restriction) {
   if (restriction.stanley_park_tunnel) {
     const tn=document.getElementById('tunnel-note'); tn.style.display='block'; tn.innerHTML =
-      `<strong>Why Stage 3, not Stage 2?</strong> Stage 3 was triggered by two factors: low snowpack (53% of normal) ` +
+      `<strong>Why Stage 3, not Stage 2?</strong> Stage 3 was triggered by two factors: low snowpack (55% of normal) ` +
       `<em>and</em> construction of the Stanley Park Water Supply Tunnel, which has temporarily reduced pipe capacity ` +
       `from the North Shore reservoirs. Both factors are expected to resolve — snowpack will recover in winter; ` +
       `tunnel construction is a one-time infrastructure improvement.`;
