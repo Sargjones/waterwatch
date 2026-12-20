@@ -7,7 +7,7 @@
     "per_capita_lpd": 330,
     "per_capita_lpd_source": "CRD 2023 Annual Water Report",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2026-12-19T20:58:40.506960+00:00",
+    "generated_utc": "2026-12-20T00:32:21.013102+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -99,20 +99,11 @@
       "station_name": "Sooke River below Millar Creek",
       "role": "watershed_inflow",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08HA010_hourly_hydrometric.csv",
-      "level_m": 3.652,
-      "discharge_cms": 116.0,
-      "timestamp": "2026-12-19T12:15:00-08:00",
-      "status": "ok"
-    },
-    "sooke_upper": {
-      "station_id": "08HA059",
-      "station_name": "Sooke River upstream of Charters Creek",
-      "role": "upstream_context",
-      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08HA059_hourly_hydrometric.csv",
-      "level_m": null,
-      "discharge_cms": null,
-      "timestamp": null,
-      "status": "no_data_wateroffice"
+      "level_m": 3.57,
+      "discharge_cms": 106.0,
+      "timestamp": "2026-12-19T16:15:00-08:00",
+      "status": "ok",
+      "age_hours": 0.3
     }
   }
 }

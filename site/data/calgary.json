@@ -7,7 +7,7 @@
     "per_capita_lpd": 215,
     "per_capita_lpd_source": "City of Calgary 2023 Water Use Report",
     "dashboard": "waterwatch.criticalto.ca/calgary",
-    "generated_utc": "2026-12-07T06:55:39.290186+00:00",
+    "generated_utc": "2026-12-20T00:32:21.106612+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -110,10 +110,11 @@
       "station_name": "Bow River at Calgary",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BH004_hourly_hydrometric.csv",
-      "level_m": 0.9,
-      "discharge_cms": 56.6,
-      "timestamp": "2026-12-06T23:05:00-07:00",
-      "status": "ok"
+      "level_m": 0.8,
+      "discharge_cms": null,
+      "timestamp": "2026-12-19T17:05:00-07:00",
+      "status": "ok",
+      "age_hours": 0.5
     },
     "elbow_glenmore": {
       "station_id": "05BJ001",
@@ -122,21 +123,23 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BJ001_hourly_hydrometric.csv",
       "level_m": 0.426,
       "discharge_cms": 1.14,
-      "timestamp": "2026-12-06T23:05:00-07:00",
-      "status": "ok"
+      "timestamp": "2026-12-19T17:05:00-07:00",
+      "status": "ok",
+      "age_hours": 0.5
     },
     "elbow_bragg": {
       "station_id": "05BJ004",
       "station_name": "Elbow River at Bragg Creek",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BJ004_hourly_hydrometric.csv",
-      "level_m": 0.853,
-      "discharge_cms": 4.01,
-      "timestamp": "2026-12-06T22:25:00-07:00",
-      "status": "ok"
+      "level_m": 0.874,
+      "discharge_cms": null,
+      "timestamp": "2026-12-19T16:25:00-07:00",
+      "status": "ok",
+      "age_hours": 1.1
     }
   },
   "glenmore": {
-    "status": "fetch_error: <urlopen error timed out>"
+    "status": "fetch_error: Remote end closed connection without response"
   }
 }

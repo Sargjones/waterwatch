@@ -7,7 +7,7 @@
     "per_capita_lpd": 230,
     "per_capita_lpd_source": "City of Ottawa 2023 Drinking Water Quality Report",
     "dashboard": "waterwatch.criticalto.ca/ottawa",
-    "generated_utc": "2026-12-19T20:58:46.635119+00:00",
+    "generated_utc": "2026-12-20T00:32:26.884624+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -96,35 +96,27 @@
     "data_note": null
   },
   "watershed_inflow": {
-    "ottawa_upstream": {
-      "station_id": "02KF004",
-      "station_name": "Ottawa River at Arnprior (upstream)",
-      "role": "upstream_context",
-      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02KF004_hourly_hydrometric.csv",
-      "level_m": null,
-      "discharge_cms": null,
-      "timestamp": null,
-      "status": "no_data_wateroffice"
-    },
     "ottawa_river": {
       "station_id": "02KF005",
       "station_name": "Ottawa River at Ottawa (Britannia)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02KF005_hourly_hydrometric.csv",
-      "level_m": 58.306,
-      "discharge_cms": 1220.0,
-      "timestamp": "2026-12-19T14:35:00-05:00",
-      "status": "ok"
+      "level_m": 58.33,
+      "discharge_cms": 1250.0,
+      "timestamp": "2026-12-19T18:35:00-05:00",
+      "status": "ok",
+      "age_hours": 1.0
     },
     "rideau_river": {
       "station_id": "02LA004",
       "station_name": "Rideau River at Ottawa",
       "role": "secondary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02LA004_hourly_hydrometric.csv",
-      "level_m": 3.525,
-      "discharge_cms": 94.8,
-      "timestamp": "2026-12-19T14:40:00-05:00",
-      "status": "ok"
+      "level_m": 3.515,
+      "discharge_cms": 93.3,
+      "timestamp": "2026-12-19T18:40:00-05:00",
+      "status": "ok",
+      "age_hours": 0.9
     }
   }
 }

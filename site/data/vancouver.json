@@ -3,11 +3,11 @@
     "city": "Metro Vancouver",
     "province": "BC",
     "operator": "Metro Vancouver Regional District",
-    "population_served": 2700000,
-    "per_capita_lpd": 490,
-    "per_capita_lpd_source": "Metro Vancouver 2023 Annual Water Report",
+    "population_served": 3000000,
+    "per_capita_lpd": 384,
+    "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-19T20:58:40.215657+00:00",
+    "generated_utc": "2026-12-20T00:32:20.648913+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -51,12 +51,12 @@
       {
         "name": "Seymour-Capilano Filtration Plant",
         "capacity_ml_day": 1800,
-        "process": "membrane filtration, UV, chlorination"
+        "process": "direct filtration, UV, chlorination"
       },
       {
         "name": "Coquitlam WTP",
-        "capacity_ml_day": 600,
-        "process": "conventional, UV, chlorination"
+        "capacity_ml_day": 380,
+        "process": "ozonation, UV, chlorination (380 = average daily treated, not rated capacity)"
       }
     ],
     "fluoridation": false,
@@ -66,30 +66,56 @@
   "restriction": {
     "system": "formal",
     "system_url": "https://metrovancouver.org/services/water/water-restrictions",
-    "stage": 3,
-    "stage_label": "Stage 3",
-    "start_date": "2026-06-08",
+    "season_start": "05-01",
+    "season_end": "10-15",
+    "stage": 0,
+    "stage_label": "No seasonal restrictions",
+    "start_date": "2026-09-01",
     "end_date": "2026-10-15",
     "fine_cad": 500,
-    "prohibitions": [
-      "lawn watering",
-      "tree/shrub irrigation",
-      "vehicle washing",
-      "pressure washing",
-      "pools/hot tubs"
-    ],
+    "prohibitions": [],
     "permitted": [
-      "vegetable gardens",
-      "hand watering"
+      "all outdoor water use"
     ],
-    "last_verified": "2026-06-08",
+    "last_verified": "2026-12-19",
+    "history_2026": [
+      {
+        "stage": 2,
+        "from": "2026-05-01",
+        "note": "Skipped Stage 1; snowpack 55% of normal"
+      },
+      {
+        "stage": 3,
+        "from": "2026-06-08",
+        "note": "Stanley Park water supply tunnel work"
+      },
+      {
+        "stage": 2,
+        "from": "2026-07-16",
+        "note": "Tunnel reopened"
+      },
+      {
+        "stage": 1,
+        "from": "2026-09-01",
+        "note": "Eased for fall"
+      },
+      {
+        "stage": 0,
+        "from": "2026-10-15",
+        "note": "Seasonal restrictions ended"
+      }
+    ],
+    "in_season": false,
+    "season_note": "Restrictions apply 05-01 to 10-15; next season starts 2027-05-01",
+    "next_season_start": "2027-05-01",
+    "days_to_season": 131,
     "days_remaining": 0
   },
   "snowpack": {
-    "pct_of_normal": 53,
-    "reference": "April 1 peak, South Coast region",
+    "pct_of_normal": 55,
+    "reference": "April 1, 2026 provincial snow survey, as reported by the City of Vancouver; BC River Forecast Centre South Coast basin: 57% on April 1, 45% on May 1",
     "source": "BC River Forecast Centre",
-    "note": "2026 reading \u2014 one of the lowest on record",
+    "note": "2026 reading",
     "last_updated": "2026-05-01"
   },
   "risk": {
@@ -97,23 +123,24 @@
     "infrastructure_risk": "low",
     "single_point_of_failure": null,
     "groundwater_dependency": false,
-    "climate_note": "Low snowpack (53% of normal) driving Stage 3 restrictions; drought risk elevated"
+    "climate_note": "2026 snowpack was 55% of normal on April 1; restrictions ran Stage 2-3 through summer and ended Oct 15"
   },
   "use": {
-    "per_capita_lpd": 490,
-    "residential_pct": 55,
-    "industrial_pct": 15,
-    "commercial_pct": 30,
+    "per_capita_lpd": 384,
+    "residential_pct": null,
+    "industrial_pct": null,
+    "commercial_pct": null,
     "major_industrial_users": null,
-    "data_note": "Sector split approximate from Metro Vancouver annual report"
+    "data_note": "Total use 384 L/person/day (2023); residential about 270 L/person/day. Sector split not yet sourced."
   },
   "egress": {
-    "treatment_type": "secondary",
+    "treatment_type": "mixed: secondary at Annacis Island, Lulu Island and Northwest Langley; primary at Iona Island and Lions Gate",
     "plants": [
       "Annacis Island WWTP",
       "Iona Island WWTP",
       "Lulu Island WWTP",
-      "Northwest Langley WWTP"
+      "Northwest Langley WWTP",
+      "Lions Gate WWTP (being replaced by the North Shore WWTP)"
     ],
     "discharge_point": "Fraser River / Strait of Georgia",
     "cso_risk": "moderate",
@@ -126,30 +153,33 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.554,
-      "discharge_cms": 23.1,
-      "timestamp": "2026-12-19T12:10:00-08:00",
-      "status": "ok"
+      "level_m": 1.515,
+      "discharge_cms": 21.2,
+      "timestamp": "2026-12-19T16:10:00-08:00",
+      "status": "ok",
+      "age_hours": 0.4
     },
     "seymour": {
       "station_id": "08GA030",
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.479,
-      "discharge_cms": 26.8,
-      "timestamp": "2026-12-19T12:05:00-08:00",
-      "status": "ok"
+      "level_m": 1.428,
+      "discharge_cms": 23.6,
+      "timestamp": "2026-12-19T16:05:00-08:00",
+      "status": "ok",
+      "age_hours": 0.5
     },
     "coquitlam": {
       "station_id": "08MH141",
-      "station_name": "Coquitlam River near Port Coquitlam",
+      "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.884,
-      "discharge_cms": 4.96,
-      "timestamp": "2026-12-19T12:15:00-08:00",
-      "status": "ok"
+      "level_m": 1.871,
+      "discharge_cms": 4.66,
+      "timestamp": "2026-12-19T16:15:00-08:00",
+      "status": "ok",
+      "age_hours": 0.3
     }
   },
   "reservoirs": {

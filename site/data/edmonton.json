@@ -7,7 +7,7 @@
     "per_capita_lpd": 225,
     "per_capita_lpd_source": "EPCOR 2023 Annual Water Quality Report",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-19T20:58:45.353387+00:00",
+    "generated_utc": "2026-12-20T00:32:25.470206+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -98,34 +98,37 @@
   },
   "watershed_inflow": {
     "nsr_upstream": {
-      "station_id": "05DA006",
+      "station_id": "05DA009",
       "station_name": "North Saskatchewan R. at Whirlpool Point (headwaters)",
       "role": "upstream_context",
-      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DA006_hourly_hydrometric.csv",
-      "level_m": null,
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DA009_hourly_hydrometric.csv",
+      "level_m": 0.324,
       "discharge_cms": null,
-      "timestamp": null,
-      "status": "no_data_wateroffice"
+      "timestamp": "2026-12-19T16:25:00-07:00",
+      "status": "ok",
+      "age_hours": 1.1
     },
     "nsr_drayton": {
       "station_id": "05DC001",
-      "station_name": "North Saskatchewan R. at Drayton Valley",
+      "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.91,
-      "discharge_cms": 144.0,
-      "timestamp": "2026-12-19T13:10:00-07:00",
-      "status": "ok"
+      "level_m": 1.873,
+      "discharge_cms": 133.0,
+      "timestamp": "2026-12-19T17:10:00-07:00",
+      "status": "ok",
+      "age_hours": 0.4
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
       "station_name": "North Saskatchewan River at Edmonton (intake)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DF001_hourly_hydrometric.csv",
-      "level_m": 3.954,
+      "level_m": 3.984,
       "discharge_cms": null,
-      "timestamp": "2026-12-19T12:25:00-07:00",
-      "status": "ok"
+      "timestamp": "2026-12-19T16:25:00-07:00",
+      "status": "ok",
+      "age_hours": 1.1
     }
   }
 }
