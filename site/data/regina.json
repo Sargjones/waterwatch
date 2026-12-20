@@ -2,12 +2,12 @@
   "meta": {
     "city": "Regina",
     "province": "SK",
-    "operator": "Buffalo Pound Water Treatment Plant (City of Regina + City of Saskatoon)",
+    "operator": "City of Regina (water bought from the Buffalo Pound Water Treatment Corporation, owned by Regina and Moose Jaw)",
     "population_served": 250000,
     "per_capita_lpd": 330,
-    "per_capita_lpd_source": "City of Regina 2023 Water Quality Report",
+    "per_capita_lpd_source": "Not yet sourced. Regina bought 29.4 billion L from Buffalo Pound in 2025 (~80 ML/day).",
     "dashboard": "waterwatch.criticalto.ca/regina",
-    "generated_utc": "2026-12-20T01:13:56.895096+00:00",
+    "generated_utc": "2026-12-20T04:04:14.409468+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -29,21 +29,21 @@
       }
     },
     "per_capita_dam3": 0.448,
-    "per_capita_dam3_note": "Buffalo Pound Lake max capacity / Regina share of population served",
-    "data_note": "Buffalo Pound WTP serves both Regina and Saskatoon (~500,000 combined). Capacity shown is total lake volume.",
+    "per_capita_dam3_note": "Lake volume / Regina population (both figures not yet sourced)",
+    "data_note": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 260,000 people). Capacity shown is total lake volume (not yet sourced).",
     "last_updated": null
   },
   "treatment": {
     "plants": [
       {
         "name": "Buffalo Pound WTP",
-        "capacity_ml_day": 230,
-        "process": "conventional coagulation/sedimentation/filtration, UV, chlorination, fluoride, PAC for taste/odour"
+        "capacity_ml_day": 205,
+        "process": "rated 205 ML/day; renewal (begun July 2022) raises it to 250 ML/day and adds year-round taste and odour treatment"
       }
     ],
-    "fluoridation": true,
+    "fluoridation": false,
     "fluoride_note": null,
-    "data_note": "Buffalo Pound WTP is a shared provincial asset co-owned by Regina and Saskatoon. Single plant serving two major cities is a shared vulnerability."
+    "data_note": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it for 2026; start not yet confirmed."
   },
   "restriction": {
     "system": "informal",
@@ -69,17 +69,17 @@
   "risk": {
     "wfi_risk": "low",
     "infrastructure_risk": "moderate",
-    "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for both Regina and Saskatoon \u2014 a single facility serving ~500,000 people with no backup treatment capacity.",
+    "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 260,000 people). Two 57 km pipelines connect it to Regina.",
     "groundwater_dependency": false,
     "climate_note": "Buffalo Pound Lake experiences recurring blue-green algae (cyanobacteria) blooms driven by agricultural nutrient loading from the Qu'Appelle watershed. Blooms require activated carbon treatment and can stress plant capacity."
   },
   "use": {
     "per_capita_lpd": 330,
-    "residential_pct": 60,
-    "industrial_pct": 20,
-    "commercial_pct": 20,
+    "residential_pct": null,
+    "industrial_pct": null,
+    "commercial_pct": null,
     "major_industrial_users": null,
-    "data_note": "Sector split approximate from City of Regina annual report"
+    "data_note": "Sector split not yet sourced. 2025: 29.4 billion L bought from Buffalo Pound plus 714 million L of well water."
   },
   "egress": {
     "treatment_type": "secondary",
@@ -97,22 +97,22 @@
       "station_name": "South Saskatchewan River at Saskatoon (upstream regional indicator)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05HG001_hourly_hydrometric.csv",
-      "level_m": 2.372,
-      "discharge_cms": 250.0,
-      "timestamp": "2026-12-19T18:00:00-06:00",
+      "level_m": 2.359,
+      "discharge_cms": 241.0,
+      "timestamp": "2026-12-19T21:00:00-06:00",
       "status": "ok",
-      "age_hours": 1.2
+      "age_hours": 1.1
     },
     "qu_appelle_lumsden": {
       "station_id": "05JF006",
       "station_name": "Qu'Appelle River near Lumsden",
       "role": "downstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05JF006_hourly_hydrometric.csv",
-      "level_m": 1.877,
+      "level_m": 1.875,
       "discharge_cms": 0.006,
-      "timestamp": "2026-12-19T18:05:00-06:00",
+      "timestamp": "2026-12-19T21:05:00-06:00",
       "status": "ok",
-      "age_hours": 1.1
+      "age_hours": 1.0
     }
   }
 }

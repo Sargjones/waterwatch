@@ -3,12 +3,12 @@
     "city": "Canmore",
     "province": "AB",
     "operator": "EPCOR Water Services (on behalf of Town of Canmore)",
-    "population_served": 16000,
+    "population_served": 18000,
     "per_capita_lpd": null,
     "per_capita_lpd_source": null,
     "per_capita_lpd_data_note": "Not publicly reported by EPCOR for Canmore separately",
     "dashboard": "waterwatch.criticalto.ca/canmore",
-    "generated_utc": "2026-12-20T01:13:56.046823+00:00",
+    "generated_utc": "2026-12-20T04:04:13.886780+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -16,7 +16,7 @@
   "source": {
     "type": "blended",
     "groundwater_pct": 50,
-    "primary": "Rundle Forebay (surface, ~50%) + Bow River aquifer (groundwater, ~50%)",
+    "primary": "Rundle Forebay (surface, about half, Pumphouse 2) + two deep wells in an aquifer connected to the Bow River (groundwater, about half, Pumphouse 1)",
     "watershed_protected": false,
     "wfi_risk": "moderate",
     "wfi_note": "Kananaskis watershed has active wildfire history"
@@ -36,17 +36,22 @@
   "treatment": {
     "plants": [
       {
-        "name": "Canmore WTP (EPCOR operated)",
+        "name": "Pumphouse 2 (Rundle Forebay)",
         "capacity_ml_day": null,
-        "process": "Not publicly detailed"
+        "process": "alum coagulation, gravity filtration, UV, chlorine"
+      },
+      {
+        "name": "Pumphouse 1 (groundwater)",
+        "capacity_ml_day": 8,
+        "process": "chlorination"
       }
     ],
     "fluoridation": null,
     "fluoride_note": null,
-    "data_note": "Treatment details not publicly available from EPCOR for Canmore"
+    "data_note": "Two treatment plants: Pumphouse 1 (groundwater) and Pumphouse 2 (Rundle Forebay surface water)"
   },
   "restriction": {
-    "system": "informal",
+    "system": "formal",
     "system_url": "https://www.canmore.ca/your-community/public-safety/hazard-monitoring/drought-monitoring",
     "stage": 0,
     "stage_label": "No active restrictions",
@@ -56,14 +61,14 @@
     "prohibitions": [],
     "permitted": [],
     "last_verified": "2026-06-08",
-    "note": "EPCOR manages under utility agreement with the Town until 2030.",
+    "note": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban in May 2023.",
     "days_remaining": 0
   },
   "snowpack": {
-    "pct_of_normal": 68,
-    "reference": "April 1 peak, Bow River Basin",
+    "pct_of_normal": null,
+    "reference": "Bow River basin: April 2026 forecast of above to much above normal river volumes",
     "source": "Alberta River Forecast Centre",
-    "note": "2026 reading \u2014 below average but not crisis level",
+    "note": "2026: above normal (Alberta Water Supply Outlook, April 2026)",
     "last_updated": "2026-05-01"
   },
   "risk": {
@@ -71,7 +76,7 @@
     "infrastructure_risk": "low",
     "single_point_of_failure": null,
     "groundwater_dependency": true,
-    "climate_note": "Below-average snowpack affects both surface and groundwater recharge"
+    "climate_note": "Snowpack affects both surface and groundwater recharge; 2026 snowpack was above normal."
   },
   "use": {
     "per_capita_lpd": null,
@@ -82,7 +87,7 @@
     "data_note": "Usage data not publicly reported for Canmore by EPCOR"
   },
   "egress": {
-    "treatment_type": "secondary",
+    "treatment_type": "secondary and tertiary (biological aerated filtration), UV disinfection",
     "plants": [
       "Canmore WWTP"
     ],
@@ -97,33 +102,33 @@
       "station_name": "Bow River at Banff (25km upstream)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BB001_hourly_hydrometric.csv",
-      "level_m": 1.881,
+      "level_m": 1.876,
       "discharge_cms": null,
-      "timestamp": "2026-12-19T17:25:00-07:00",
+      "timestamp": "2026-12-19T20:25:00-07:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 0.7
     },
     "spray_banff": {
       "station_id": "05BC001",
       "station_name": "Spray River at Banff",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BC001_hourly_hydrometric.csv",
-      "level_m": 0.966,
+      "level_m": 0.965,
       "discharge_cms": null,
-      "timestamp": "2026-12-19T17:25:00-07:00",
+      "timestamp": "2026-12-19T20:25:00-07:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 0.7
     },
     "waiparous": {
       "station_id": "05BG006",
       "station_name": "Waiparous Creek near Cochrane",
       "role": "tributary",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BG006_hourly_hydrometric.csv",
-      "level_m": 0.925,
+      "level_m": 0.902,
       "discharge_cms": null,
-      "timestamp": "2026-12-19T17:05:00-07:00",
+      "timestamp": "2026-12-19T20:05:00-07:00",
       "status": "ok",
-      "age_hours": 1.1
+      "age_hours": 1.0
     },
     "bow_cochrane": {
       "station_id": "05BH005",
@@ -137,8 +142,8 @@
     }
   },
   "watershed_context": {
-    "primary_source": "Rundle Forebay (surface water, ~50% of supply)",
-    "secondary_source": "Bow River aquifer (groundwater, ~50% of supply)",
+    "primary_source": "Rundle Forebay (surface water, about half of supply)",
+    "secondary_source": "Groundwater wells (about half of supply)",
     "forebay_fed_by": "Spray Lakes reservoir via TransAlta canal system (Kananaskis Country)",
     "operator": "EPCOR Water Services Inc.",
     "agreement_expires": "2030",

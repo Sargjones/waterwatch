@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-20T01:13:53.827846+00:00",
+    "generated_utc": "2026-12-20T04:04:12.341431+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -18,7 +18,7 @@
     "primary": "Capilano, Seymour, and Coquitlam watersheds (closed)",
     "watershed_protected": true,
     "wfi_risk": "low_moderate",
-    "wfi_note": "Closed watersheds with active management; no public access"
+    "wfi_note": "Water supply areas are closed to public access to protect against pollution, erosion and fire"
   },
   "storage": {
     "reservoirs": {
@@ -114,9 +114,9 @@
   "snowpack": {
     "pct_of_normal": 55,
     "reference": "April 1, 2026 provincial snow survey, as reported by the City of Vancouver; BC River Forecast Centre South Coast basin: 57% on April 1, 45% on May 1",
-    "source": "BC River Forecast Centre",
+    "source": "City of Vancouver memo to Council, citing the April 1 provincial snow survey",
     "note": "2026 reading",
-    "last_updated": "2026-05-01"
+    "last_updated": "2026-04-01"
   },
   "risk": {
     "wfi_risk": "low_moderate",
@@ -142,9 +142,9 @@
       "Northwest Langley WWTP",
       "Lions Gate WWTP (being replaced by the North Shore WWTP)"
     ],
-    "discharge_point": "Fraser River / Strait of Georgia",
+    "discharge_point": "Fraser River (Annacis Island, Lulu Island, Northwest Langley); Strait of Georgia (Iona Island); Burrard Inlet (Lions Gate)",
     "cso_risk": "moderate",
-    "cso_note": "Combined sewer overflow risk during heavy rain in older municipal areas",
+    "cso_note": "Combined sewers remain only in older parts of the region (Vancouver, Burnaby, New Westminster), so combined sewer overflows occur only there.",
     "data_note": null
   },
   "watershed_inflow": {
@@ -153,33 +153,33 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.511,
-      "discharge_cms": 21.0,
-      "timestamp": "2026-12-19T16:40:00-08:00",
+      "level_m": 1.491,
+      "discharge_cms": 20.0,
+      "timestamp": "2026-12-19T19:40:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.4
     },
     "seymour": {
       "station_id": "08GA030",
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.422,
-      "discharge_cms": 23.2,
-      "timestamp": "2026-12-19T16:35:00-08:00",
+      "level_m": 1.395,
+      "discharge_cms": 21.7,
+      "timestamp": "2026-12-19T19:35:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.5
     },
     "coquitlam": {
       "station_id": "08MH141",
       "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.87,
-      "discharge_cms": 4.63,
-      "timestamp": "2026-12-19T16:30:00-08:00",
+      "level_m": 1.864,
+      "discharge_cms": 4.5,
+      "timestamp": "2026-12-19T19:30:00-08:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.6
     }
   },
   "reservoirs": {
@@ -196,7 +196,7 @@
     "coquitlam": {
       "name": "Coquitlam",
       "pct_of_target": 72,
-      "note": "Slightly higher due to larger volumetric capacity"
+      "note": "June 1, 2026 snapshot"
     },
     "last_updated": "2026-06-01",
     "source": "Metro Vancouver Reservoir Levels and Water Use",
