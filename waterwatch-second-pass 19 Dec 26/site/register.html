@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claims register — WaterWatch</title>
+  <meta name="description" content="Every typed-in figure on WaterWatch, with its source, date, rating and whether it has been checked.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,300;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0d1a0f; --ink-mid: #2a3d2c; --ink-muted: #5a7060;
+      --paper: #f4f0e6; --paper-warm: #ede8d8; --paper-card: #f9f6ee;
+      --accent: #2d6a35; --danger: #8b2020; --amber: #7a4f00; --amber-bg: #fdf3dc;
+      --border: rgba(13,26,15,0.12); --border-strong: rgba(13,26,15,0.25);
+      --mono: 'DM Mono', monospace; --serif: 'Fraunces', serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--paper); color: var(--ink); font-family: var(--mono); font-size: 14px; line-height: 1.6; }
+    a { color: var(--accent); }
+    .site-header { border-bottom: 1px solid var(--border-strong); padding: 1.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .logo-mark { font-family: var(--serif); font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+    .logo-sub { font-size: 11px; color: var(--ink-muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    main { max-width: 1200px; margin: 0 auto; padding: 2.5rem 2rem; }
+    h1 { font-family: var(--serif); font-weight: 300; font-size: 2.2rem; line-height: 1.15; margin-bottom: 0.75rem; }
+    .lede { color: var(--ink-mid); max-width: 72ch; margin-bottom: 1.5rem; }
+    .meta { font-size: 12px; color: var(--ink-muted); margin-bottom: 2rem; }
+    .meta a { margin-left: 0.75rem; }
+    .totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 2rem; }
+    .total { background: var(--paper-card); padding: 1rem; }
+    .total b { display: block; font-family: var(--serif); font-size: 1.8rem; font-weight: 700; line-height: 1; }
+    .total span { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; align-items: center; }
+    select, input { font: inherit; font-size: 13px; padding: 0.45rem 0.6rem; border: 1px solid var(--border-strong); background: var(--paper-card); color: var(--ink); }
+    input { min-width: 16rem; }
+    .count { font-size: 12px; color: var(--ink-muted); margin-left: auto; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); background: var(--paper-card); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-muted); padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--border-strong); position: sticky; top: 0; background: var(--paper-warm); }
+    td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    td.claim { min-width: 14rem; }
+    td.notes { color: var(--ink-muted); min-width: 16rem; }
+    td.asof { white-space: nowrap; }
+    .pill { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 2px; white-space: nowrap; }
+    .s-Verified { background: #e3f1e6; color: #1f5228; }
+    .s-Corrected { background: #fff4d6; color: var(--amber); }
+    .s-Removed { background: #f3e3e3; color: #6b2a2a; }
+    .s-Unsourced { background: #f8d7da; color: var(--danger); }
+    .s-Assessment { background: #e8eef4; color: #2a4a6a; }
+    .s-Needs { background: #ffd8a8; color: #7a3d00; }
+    .s-Not { background: transparent; color: var(--ink-muted); border: 1px solid var(--border-strong); }
+    .unsourced { color: var(--danger); }
+    .legend { font-size: 12px; color: var(--ink-muted); margin-top: 2rem; max-width: 80ch; }
+    .legend p { margin-bottom: 0.5rem; }
+    .site-footer { border-top: 1px solid var(--border-strong); padding: 1.5rem 2rem; font-size: 11px; color: var(--ink-muted); }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div>
+    <a class="logo-mark" href="index.html">WaterWatch</a>
+    <div class="logo-sub">Claims register</div>
+  </div>
+  <a href="index.html" style="font-size:12px">← All cities</a>
+</header>
+
+<main>
+  <h1>Every figure we publish, and where it comes from</h1>
+  <p class="lede">This register lists every figure typed into WaterWatch by hand: capacities, populations, restriction stages, storage and use. Each one shows its source, the date that source describes, how far the source can be trusted, and whether we have checked it. River flows are fetched live from Environment Canada and USGS and are not listed here.</p>
+  <p class="meta" id="meta">Loading…</p>
+
+  <div class="totals" id="totals"></div>
+
+  <div class="controls">
+    <select id="city" aria-label="City"></select>
+    <select id="status" aria-label="Status"><option value="">All statuses</option></select>
+    <input id="q" type="search" placeholder="Search claims, sources, notes" aria-label="Search">
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>City</th><th>Claim</th><th>Value</th><th>As of</th><th>Source</th><th>Rating</th><th>Status</th><th>Notes</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <div class="legend">
+    <p><b>Rating.</b> Primary: the operator or regulator itself. Established reporting: named news or trade press. Interested party: a claim by someone with a stake, shown as their claim. Unverified: no source yet, shown in red on the site.</p>
+    <p><b>Status.</b> Verified: matches the source. Corrected: was wrong on the site and has been fixed. Removed: taken off the site because it could not be supported. Unsourced: still on the site with no source yet. Needs re-check: the figure changed after it was checked. Assessment: WaterWatch's own rating, such as wildfire or infrastructure risk, not a sourced figure. Not yet checked: still to review.</p>
+    <p>Blogs, aggregators, Wikipedia and unnamed trackers can point us to a source, but are never the source. Spot an error? Email <a href="mailto:info@criticalto.ca">info@criticalto.ca</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">WaterWatch · Built by <a href="https://criticalto.ca">CriticalTO</a> · Not affiliated with any municipality or utility.</footer>
+
+<script>
+(function () {
+  var data, all = [];
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function pill(s) { return '<span class="pill s-' + esc(String(s).split(' ')[0]) + '">' + esc(s) + '</span>'; }
+
+  function totals(rows) {
+    var n = function (s) { return rows.filter(function (r) { return r.status === s; }).length; };
+    var open = n('Not yet checked') + n('Needs re-check');
+    var share = rows.length ? Math.round(100 * (1 - open / rows.length)) : 0;
+    $('totals').innerHTML = [[rows.length, 'Claims'], [share + '%', 'Checked'], [n('Verified'), 'Verified'], [n('Corrected'), 'Corrected'],
+      [n('Removed'), 'Removed'], [n('Unsourced'), 'Unsourced'], [n('Needs re-check'), 'Needs re-check']]
+      .map(function (t) { return '<div class="total"><b>' + t[0] + '</b><span>' + t[1] + '</span></div>'; }).join('');
+  }
+
+  function render() {
+    var city = $('city').value, status = $('status').value, q = $('q').value.trim().toLowerCase();
+    var scope = all.filter(function (r) { return !city || r.city === city; });
+    totals(scope);
+    var rows = scope.filter(function (r) {
+      if (status && r.status !== status) return false;
+      if (!q) return true;
+      return [r.claim, r.value, r.source, r.notes, r.section].join(' ').toLowerCase().indexOf(q) > -1;
+    });
+    $('count').textContent = rows.length + ' of ' + scope.length + ' claims';
+    var MAX = 600;
+    $('rows').innerHTML = rows.slice(0, MAX).map(function (r) {
+      var src = r.url ? '<a href="' + esc(r.url) + '" rel="noopener">' + esc(r.source) + '</a>'
+                      : (r.source ? '<span class="unsourced">' + esc(r.source) + '</span>' : '');
+      var val = esc(r.value) + (r.unit && r.unit !== 'text' ? ' <span style="color:var(--ink-muted)">' + esc(r.unit) + '</span>' : '');
+      return '<tr><td>' + esc(data.cities[r.city].name) + '</td><td class="claim"><span style="color:var(--ink-muted)">' + esc(r.section) + ' · </span>' + esc(r.claim) +
+        '</td><td>' + val + '</td><td class="asof">' + esc(r.as_of) + '</td><td>' + src + '</td><td>' + esc(r.status === 'Not yet checked' ? '' : r.rating) +
+        '</td><td>' + pill(r.status) + '</td><td class="notes">' + esc(r.notes) + '</td></tr>';
+    }).join('') + (rows.length > MAX ? '<tr><td colspan="8">Showing the first ' + MAX + '. Pick a city or search to narrow the list.</td></tr>' : '');
+  }
+
+  fetch('data/register.json?t=' + Date.now())
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function (d) {
+      data = d;
+      Object.keys(d.cities).forEach(function (c) { d.cities[c].rows.forEach(function (r) { r.city = c; all.push(r); }); });
+      $('city').innerHTML = '<option value="">All cities</option>' + Object.keys(d.cities).map(function (c) { return '<option value="' + c + '">' + esc(d.cities[c].name) + '</option>'; }).join('');
+      $('status').innerHTML += d.statuses.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join('');
+      var want = new URLSearchParams(location.search).get('city');
+      if (want && d.cities[want]) $('city').value = want;
+      $('meta').innerHTML = 'Rebuilt ' + esc(d.built) + ' from the data that runs this site.' +
+        '<a href="downloads/WaterWatch-claims-register.xlsx">Download spreadsheet</a>' +
+        '<a href="https://github.com/Sargjones/waterwatch/blob/main/register/claims.json">Change history on GitHub</a>';
+      ['city', 'status', 'q'].forEach(function (id) { $(id).addEventListener('input', render); });
+      render();
+    })
+    .catch(function () { $('meta').textContent = 'The register could not be loaded.'; });
+})();
+</script>
+</body>
+</html>
