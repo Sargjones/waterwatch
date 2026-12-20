@@ -458,6 +458,8 @@
     .site-footer { grid-template-columns: 1fr; }
     .alert-banner { flex-wrap: wrap; }
   }
+  /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
 </style>
 </head>
 <body>
@@ -487,13 +489,11 @@
   </nav>
 </header>
 
-<div class="alert-banner" id="alert-banner">
-  <span class="alert-stage">STAGE 3</span>
-  <span class="alert-text">
-    Water restrictions now in effect across Metro Vancouver — June 8 to October 15, 2026.
-    Lawn watering, tree/shrub irrigation, and car washing prohibited.
-  </span>
-  <span class="alert-fine">$500 fine per infraction</span>
+<!-- Shown only while restrictions are in force; filled from data/vancouver.json -->
+<div class="alert-banner" id="alert-banner" style="display:none">
+  <span class="alert-stage" id="alert-stage"></span>
+  <span class="alert-text" id="alert-text"></span>
+  <span class="alert-fine" id="alert-fine"></span>
 </div>
 
 <main style="max-width:1100px;margin:0 auto;padding:2rem">
@@ -507,23 +507,23 @@
   <div class="metrics-row" id="metrics-row">
     <div class="metric">
       <span class="metric-label">Restriction stage</span>
-      <span class="metric-value danger" id="m-stage">3</span>
-      <span class="metric-sub" id="m-stage-sub">of 4</span>
+      <span class="metric-value" id="m-stage">—</span>
+      <span class="metric-sub" id="m-stage-sub"></span>
     </div>
     <div class="metric">
       <span class="metric-label">Snowpack % of normal</span>
-      <span class="metric-value danger" id="m-snowpack">55%</span>
-      <span class="metric-sub" id="m-snow-sub">South Coast, April 1, 2026</span>
+      <span class="metric-value" id="m-snowpack">—</span>
+      <span class="metric-sub" id="m-snow-sub"></span>
     </div>
     <div class="metric">
       <span class="metric-label" id="m-days-label">Days until restrictions lift</span>
-      <span class="metric-value amber" id="m-days">128</span>
-      <span class="metric-sub" id="m-days-sub">October 15</span>
+      <span class="metric-value" id="m-days">—</span>
+      <span class="metric-sub" id="m-days-sub"></span>
     </div>
     <div class="metric">
       <span class="metric-label">Avg reservoir vs target</span>
-      <span class="metric-value amber" id="m-reservoirs">68%</span>
-      <span class="metric-sub" id="m-res-sub">Capilano / Seymour / Coquitlam combined</span>
+      <span class="metric-value" id="m-reservoirs">—</span>
+      <span class="metric-sub" id="m-res-sub"></span>
     </div>
   </div>
 
@@ -564,8 +564,8 @@
     var mapEl = document.getElementById('map');
     if (!mapEl || typeof L === 'undefined') return;
     var map = L.map('map').setView([49.4, -123.0], 9);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-      {attribution:'© OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+      {attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom: 19}).addTo(map);
     [
       {c:[49.4050,-123.0600],id:'08GA010',name:'Capilano River above Intake',col:'#8b2020'},
       {c:[49.4500,-122.9800],id:'08GA030',name:'Seymour River at Seymour Falls',col:'#8b2020'},
@@ -701,12 +701,14 @@ function fmt(val, unit) {
 
 function renderReservoirs(reservoirs) {
   const keys = ['capilano', 'seymour', 'coquitlam'];
-  const total = keys.reduce((s, k) => s + (reservoirs[k]?.pct_of_target || 0), 0);
-  const avg = Math.round(total / keys.length);
+  // The summary card is set in init(); off season these bars are the last posted snapshot
+  const m = new Date().getMonth();
+  const stale = !(m >= 4 && m <= 9);
 
-  document.getElementById('m-reservoirs').textContent = avg + '%';
-
-  const html = keys.map(k => {
+  const note = stale && reservoirs.last_updated
+    ? `<div style="font-size:12px;color:var(--ink-muted);margin-bottom:0.75rem">Last posted snapshot (${new Date(reservoirs.last_updated + 'T12:00:00').toLocaleDateString('en-CA', {month:'long', day:'numeric', year:'numeric'})}). Metro Vancouver resumes weekly levels in May.</div>`
+    : '';
+  const html = note + keys.map(k => {
     const r = reservoirs[k];
     const pct = r.pct_of_target;
     const cls = barClass(pct);
@@ -784,13 +786,26 @@ async function init() {
     // Metrics
     const R = data.restriction, $ = id => document.getElementById(id);
     const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-CA', {month:'long', day:'numeric', year:'numeric'});
-    $('m-snowpack').textContent = data.snowpack.pct_of_normal + '%';
-    if (data.snowpack.last_updated) $('m-snow-sub').textContent = 'South Coast, as of ' + fmt(data.snowpack.last_updated);
-    if (data.reservoirs && data.reservoirs.last_updated) $('m-res-sub').textContent = 'Combined, as of ' + fmt(data.reservoirs.last_updated);
+    if (data.snowpack.pct_of_normal != null) {
+      $('m-snowpack').textContent = data.snowpack.pct_of_normal + '%';
+      $('m-snowpack').className = 'metric-value' + (data.snowpack.pct_of_normal < 70 ? ' danger' : '');
+      $('m-snow-sub').textContent = 'Metro Vancouver, April 1, 2026';
+    }
+    // Metro Vancouver posts reservoir levels weekly from May to October only
+    const m = new Date().getMonth();  // 0 = January
+    if (m >= 4 && m <= 9 && data.reservoirs && data.reservoirs.last_updated) {
+      const rs = ['capilano', 'seymour', 'coquitlam'].map(k => data.reservoirs[k] && data.reservoirs[k].pct_of_target).filter(v => v != null);
+      if (rs.length) $('m-reservoirs').textContent = Math.round(rs.reduce((a, b) => a + b, 0) / rs.length) + '%';
+      $('m-res-sub').textContent = 'Combined, as of ' + fmt(data.reservoirs.last_updated);
+    } else {
+      $('m-reservoirs').textContent = 'Off season';
+      $('m-reservoirs').style.fontSize = '1.6rem';
+      $('m-res-sub').textContent = 'Metro Vancouver posts levels May to October';
+    }
     if (R.stage === 0) {
       // Off season: no restrictions in force
       $('alert-banner').style.display = 'none';
-      $('m-stage').textContent = 'None'; $('m-stage').className = 'metric-value';
+      $('m-stage').textContent = 'None';
       $('m-stage-sub').textContent = 'Restrictions run May 1 to October 15';
       $('m-days-label').textContent = 'Days until next season';
       $('m-days').textContent = R.days_to_season; $('m-days').className = 'metric-value';
@@ -801,12 +816,17 @@ async function init() {
       $('rules-card').innerHTML = '<div style="padding:0.5rem 0">No watering restrictions are in force. Seasonal restrictions ended October 15. ' +
         'In 2026 the region went straight to Stage 2 on May 1, moved to Stage 3 on June 8 during tunnel work, back to Stage 2 on July 16, and to Stage 1 on September 1.</div>';
     } else {
-      $('m-stage').textContent = R.stage;
+      $('m-stage').textContent = R.stage; $('m-stage').className = 'metric-value danger';
+      $('m-stage-sub').textContent = 'Since ' + fmt(R.start_date);
+      $('alert-stage').textContent = R.stage_label.toUpperCase();
+      $('alert-text').textContent = 'Water restrictions in effect across Metro Vancouver until ' + fmt(R.end_date) + '. Not permitted: ' + R.prohibitions + '.';
+      $('alert-fine').textContent = R.fine_cad ? 'Fines up to $' + R.fine_cad : '';
+      $('alert-banner').style.display = '';
       $('m-days').textContent = R.days_remaining;
       $('days-big').textContent = R.days_remaining;
       $('m-days-sub').textContent = fmt(R.end_date);
       $('rules-label').textContent = R.stage_label + ' — what\'s allowed right now';
-      if (R.needs_verification) $('m-stage-sub').textContent = 'of 4 · last confirmed ' + fmt(R.last_verified);
+      if (R.needs_verification) $('m-stage-sub').textContent = 'Last confirmed ' + fmt(R.last_verified);
     }
 
     // Sections

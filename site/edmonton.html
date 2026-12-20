@@ -119,7 +119,9 @@
       .stations-grid { grid-template-columns: 1fr; }
       .info-grid { grid-template-columns: 1fr; }
     }
-  </style>
+    /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
+</style>
 </head>
 <body>
 
@@ -151,7 +153,7 @@
 <div class="alert-banner">
   <span class="alert-icon">⚠</span>
   <span class="alert-text">
-    <strong>Single-source city.</strong> Edmonton draws 100% of its drinking water from the North Saskatchewan River with no reservoir backup — approximately 72 hours of treated water storage in distribution.
+    <strong>Single-source city.</strong> Edmonton draws 100% of its drinking water from the North Saskatchewan River with no source reservoir. Treated-water reservoirs hold about 811 million litres — roughly two days of average production.
     Operated by <strong>EPCOR Water Services</strong>. <a href="https://www.epcor.com/water" target="_blank">EPCOR Water →</a>
   </span>
 </div>
@@ -169,9 +171,9 @@
       <div class="summary-sub">North Saskatchewan River — sole source</div>
     </div>
     <div class="summary-card">
-      <div class="summary-label">Reservoir Buffer</div>
-      <div class="summary-value risk">~72 hrs</div>
-      <div class="summary-sub">Distribution storage only — no source reservoir</div>
+      <div class="summary-label">Treated-Water Storage</div>
+      <div class="summary-value risk">~2 days</div>
+      <div class="summary-sub">811 ML in 13 reservoirs · no source reservoir</div>
     </div>
     <div class="summary-card">
       <div class="summary-label">Restriction Stage</div>
@@ -180,8 +182,8 @@
     </div>
     <div class="summary-card">
       <div class="summary-label">Per-Capita Use</div>
-      <div class="summary-value accent">225</div>
-      <div class="summary-sub">L/person/day · EPCOR 2023</div>
+      <div class="summary-value accent">160</div>
+      <div class="summary-sub">L/person/day at home · EPCOR</div>
     </div>
   </div>
 
@@ -282,11 +284,11 @@
       <span class="sys-arrow">→ ~~~~~ →</span>
       <div class="sys-node risk">NSR at Edmonton (05DF001) · sole intake</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node nsr">E.L. Smith WTP · 800 ML/day</div>
+      <div class="sys-node nsr">E.L. Smith WTP · 400 ML/day</div>
       <span class="sys-arrow">+</span>
-      <div class="sys-node nsr">Rossdale WTP · 270 ML/day</div>
+      <div class="sys-node nsr">Rossdale WTP · 280 ML/day</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node">~72hr storage → 1.1M people</div>
+      <div class="sys-node">811 ML storage → ~1.3M people</div>
     </div>
     <div class="system-row" style="margin-top:0.5rem;font-size:11px;color:var(--ink-muted)">
       Egress: Gold Bar WWTP → North Saskatchewan River (downstream). No alternative intake exists.
@@ -299,9 +301,9 @@
 
     <div class="info-card story">
       <h3 class="story-title">No reservoir — Edmonton's defining vulnerability</h3>
-      <p>Edmonton is one of the largest cities in Canada with no source water reservoir. The North Saskatchewan River is the sole intake for both EPCOR treatment plants, and the city holds only approximately 72 hours of treated water in distribution reservoirs.</p>
+      <p>Edmonton is one of the largest cities in Canada with no source water reservoir. The North Saskatchewan River is the sole intake for both EPCOR treatment plants, and the system holds about 811 million litres of treated water in 13 reservoirs — roughly two days at the average production of 350 million litres a day (our calculation).</p>
       <p>This means any disruption to the NSR — a contamination event, an upstream industrial spill, a prolonged low-flow drought, or a wildfire turbidity event in the headwaters — translates directly and immediately into a supply crisis with no buffer.</p>
-      <p>The NSR carries agricultural runoff, upstream municipal discharges, and drainage from the oil sands region north of Edmonton. Water quality at the intake varies significantly with season and upstream conditions.</p>
+      <p>Water quality at the intake swings with the seasons. In 2023, wildfires upstream pushed raw-water turbidity to about 1,500 NTU and colour to about 110 TCU, and both plants added powdered activated carbon. EPCOR withdraws less than 3% of the river's flow.</p>
       <div class="data-note">EPCOR does not publish real-time intake turbidity or quality data publicly.</div>
     </div>
 
@@ -335,7 +337,10 @@
     </div>
   </div>
 
+  <p class="section-label">Sources</p>
+  <div id="sources" data-city="edmonton"></div>
 </main>
+<script src="sources.js"></script>
 
 <footer class="site-footer">
   <div>WaterWatch · <a href="https://criticalto.ca" style="color:var(--nsr)">criticalto.ca</a> · Flow data: Environment Canada (Open Govt Licence) · Not affiliated with EPCOR or City of Edmonton.</div>
@@ -428,8 +433,8 @@ function setScale(scale) {
 
 function initMap() {
   const map = L.map('map').setView([53.55, -114.5], 9);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-    attribution: '© OpenStreetMap contributors © CARTO', subdomains: 'abcd', maxZoom: 19
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19
   }).addTo(map);
 
   const stations = [

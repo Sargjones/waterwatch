@@ -219,6 +219,8 @@
     .site-footer { grid-template-columns: 1fr; }
     #bow-map { height: 240px; }
   }
+  /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
 </style>
 </head>
 <body>
@@ -491,9 +493,9 @@ function initMap() {
     scrollWheelZoom: false,
   });
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    maxZoom: 16,
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19,
   }).addTo(map);
 
   // Bow River corridor line (approximate)

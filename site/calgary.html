@@ -192,7 +192,9 @@
       .reservoir-grid { grid-template-columns: 1fr; }
       .site-footer { grid-template-columns: 1fr; }
     }
-  </style>
+    /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
+</style>
 </head>
 <body>
 
@@ -582,8 +584,8 @@ function setScale(scale) {
 
 function initMap() {
   const map = L.map('map', { zoomControl: true }).setView([51.02, -114.25], 10);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-    attribution: '© OpenStreetMap contributors © CARTO', subdomains: 'abcd', maxZoom: 19
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19
   }).addTo(map);
 
   const stations = [

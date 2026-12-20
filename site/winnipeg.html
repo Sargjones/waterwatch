@@ -117,7 +117,9 @@
     .site-footer { border-top: 1px solid var(--border-strong); padding: 1.5rem 2rem; font-size: 11px; color: var(--ink-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     .site-footer a { color: var(--accent); text-decoration: none; }
     @media (max-width:768px) { main{padding:1rem} .summary-grid,.stations-grid,.info-grid,.cycle-grid{grid-template-columns:1fr} }
-  </style>
+    /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
+</style>
 </head>
 <body>
 
@@ -158,12 +160,12 @@
     <div class="summary-card">
       <div class="s-label">Source Type</div>
       <div class="s-value accent">Surface</div>
-      <div class="s-sub">Shoal Lake, ON/MB border · 154km aqueduct</div>
+      <div class="s-sub">Shoal Lake, ON/MB border · 135 km aqueduct</div>
     </div>
     <div class="summary-card">
       <div class="s-label">Aqueduct</div>
-      <div class="s-value accent">154 km</div>
-      <div class="s-sub">Gravity-fed · Built 1919 · 390 ML/day capacity</div>
+      <div class="s-value accent">135 km</div>
+      <div class="s-sub">Gravity-fed · Built 1915–1919 · 386 ML/day capacity</div>
     </div>
     <div class="summary-card">
       <div class="s-label">Restriction Stage</div>
@@ -172,8 +174,8 @@
     </div>
     <div class="summary-card">
       <div class="s-label">Per-Capita Use</div>
-      <div class="s-value accent">280</div>
-      <div class="s-sub">L/person/day · City of Winnipeg 2023</div>
+      <div class="s-value accent">~220</div>
+      <div class="s-sub">L/person/day, billed · City of Winnipeg</div>
     </div>
   </div>
 
@@ -216,8 +218,8 @@
 
     <div class="info-card shoal">
       <h3>The Greater Winnipeg Water District Aqueduct</h3>
-      <p>Built between 1915 and 1919, the Greater Winnipeg Water District Aqueduct is one of the great engineering achievements of early 20th century Canada. At 154 km, it is one of the longest gravity-fed municipal water aqueducts in North America, moving water from Shoal Lake (Lake of the Woods) entirely by gravity — no pumps — to Winnipeg's Deacon Water Treatment Plant.</p>
-      <p>The aqueduct was designed by city engineers at a time when Winnipeg was the fastest-growing city in Canada, and when waterborne typhoid had killed hundreds. It worked exactly as designed for over 100 years before the Deacon WTP (2009) replaced the original treatment infrastructure built alongside it.</p>
+      <p>Built between 1915 and 1919, the Greater Winnipeg Water District Aqueduct is one of the great engineering achievements of early 20th century Canada. It runs about 135 km from the Shoal Lake intake to the Deacon reservoirs (about 155 km to the city), moving water entirely by gravity and carrying up to 386 million litres a day. The four Deacon reservoirs hold up to 8.8 billion litres, about 30 days of supply.</p>
+      <p>It was designed by the consulting engineers Hering, Fuertes and Stearns, and water first reached Winnipeg taps in April 1919. For 90 years the city disinfected the water but did not filter it. UV disinfection began in 2006, and the water treatment plant at Deacon opened in December 2009, adding flotation, ozone and filtration.</p>
       <p>The aqueduct is the single most critical piece of infrastructure in Winnipeg's water system — a failure of the aqueduct would cut supply with no alternative conveyance at scale.</p>
       <div class="data-note">Aqueduct condition assessments are conducted periodically by the City of Winnipeg. Condition data is not publicly available in real-time.</div>
     </div>
@@ -228,15 +230,11 @@
       <div class="timeline">
         <div class="tl-item">
           <div class="tl-date">1919</div>
-          <div class="tl-text">Aqueduct construction isolates Shoal Lake #40 community on artificial island. Community's land and water expropriated.</div>
+          <div class="tl-text">A canal dug for the aqueduct, diverting the Falcon River away from the intake, cuts the Shoal Lake #40 peninsula off from the mainland.</div>
         </div>
         <div class="tl-item">
           <div class="tl-date">1997</div>
           <div class="tl-text">Shoal Lake #40 placed under boil water advisory. Winnipeg continues drawing drinking water from Shoal Lake.</div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-date">2015</div>
-          <div class="tl-text">"Museum of Canadian Human Rights Violations" sign erected at community entrance — a direct response to the Canadian Museum for Human Rights opening in Winnipeg.</div>
         </div>
         <div class="tl-item resolved">
           <div class="tl-date">2019</div>
@@ -258,14 +256,14 @@
     <div class="system-row">
       <div class="sys-node primary">Shoal Lake (Lake of the Woods)</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node warn">154km Aqueduct (built 1919)</div>
+      <div class="sys-node warn">135 km aqueduct (1915–1919)</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node primary">Deacon WTP (390 ML/day)</div>
+      <div class="sys-node primary">Winnipeg WTP at Deacon (400 ML/day)</div>
       <span class="sys-arrow">→</span>
       <div class="sys-node">Distribution · 800K people</div>
     </div>
     <div class="system-row" style="margin-top:.5rem;font-size:11px;color:var(--ink-muted)">
-      Egress: North End WPCC + South End WPCC → Red River · Shoal Lake level gauge: 05PB014
+      Egress: North End, South End and West End sewage treatment plants → Red and Assiniboine rivers · Shoal Lake level gauge: 05PB014
     </div>
   </div>
 
@@ -287,21 +285,24 @@
     <div class="cycle-cell">
       <div class="cycle-label">Treatment</div>
       <div class="cycle-value">Deacon WTP</div>
-      <div class="cycle-sub">390 ML/day · UV + Cl₂ + fluoride + orthophosphate · Opened 2009</div>
+      <div class="cycle-sub">400 ML/day capacity · ~198 ML/day average (2025) · flotation, ozone, filtration, UV, chlorine · Opened 2009</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Use</div>
-      <div class="cycle-value">280 L/person/day</div>
-      <div class="cycle-sub">Residential 58% · Industrial 22% · Commercial 20%</div>
+      <div class="cycle-value">~220 L/person/day</div>
+      <div class="cycle-sub">Billed use, all customers · down from 399 in 1990</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Egress</div>
-      <div class="cycle-value">North End + South End WPCC</div>
-      <div class="cycle-sub">Secondary treatment · Discharge: Red River · North End upgrades ongoing</div>
+      <div class="cycle-value">North End, South End, West End</div>
+      <div class="cycle-sub">North End treats ~60% · about one-third of the city has combined sewers · 77% CSO capture (2025)</div>
     </div>
   </div>
 
+  <p class="section-label">Sources</p>
+  <div id="sources" data-city="winnipeg"></div>
 </main>
+<script src="sources.js"></script>
 
 <footer class="site-footer">
   <div>WaterWatch · <a href="https://criticalto.ca">criticalto.ca</a> · Flow data: Environment Canada (Open Govt Licence) · Not affiliated with City of Winnipeg.</div>
@@ -322,8 +323,8 @@ async function loadData() {
     const rEl=document.getElementById('restriction-val'); const rSub=document.getElementById('restriction-sub');
     if(rEl){rEl.textContent=stage===0?'None':`Stage ${stage}`;rEl.className='s-value '+(stage===0?'good':'risk');}
     if(rSub)rSub.textContent=d.restriction?.stage_label||'—';
-    if(d.watershed_inflow){KEYS.forEach(k=>{const s=d.watershed_inflow[k];if(!s)return;const fe=document.getElementById('flow-'+k);const le=document.getElementById('level-'+k);if(fe&&s.discharge_cms!=null)fe.textContent=parseFloat(s.discharge_cms).toFixed(1);if(le&&s.level_m!=null)le.textContent=parseFloat(s.level_m).toFixed(2);})
-  // Note: Shoal Lake (source) is not in WSC real-time network — Red River at Winnipeg used as regional indicator;}
+    if(d.watershed_inflow){KEYS.forEach(k=>{const s=d.watershed_inflow[k];if(!s)return;const fe=document.getElementById('flow-'+k);const le=document.getElementById('level-'+k);if(fe&&s.discharge_cms!=null)fe.textContent=parseFloat(s.discharge_cms).toFixed(1);if(le&&s.level_m!=null)le.textContent=parseFloat(s.level_m).toFixed(2);});}
+    // Note: Shoal Lake (source) is not in the WSC real-time network; the Red and Assiniboine stations are regional indicators
     buildChart(d);
   } catch(e){document.getElementById('last-updated').textContent='Data unavailable';}
 }
@@ -335,11 +336,11 @@ function initMap(){
   const mapEl = document.getElementById('map');
   if (!mapEl) return;
   _wpgMap = L.map('map').setView([49.8,-96.0],7);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(_wpgMap);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom: 19}).addTo(_wpgMap);
   setTimeout(()=>_wpgMap.invalidateSize(), 300);
   setTimeout(()=>_wpgMap.invalidateSize(), 1000);
-  [{coords:[49.0047,-97.2300],id:'05OG001',name:'Red River at Emerson',colour:'#0a3060'},{coords:[49.8888,-97.1347],id:'05OJ015',name:'Red River at James Avenue',colour:'#1a5080'},{coords:[49.8656,-97.4031],id:'05MJ001',name:'Assiniboine at Headingley',colour:'#2a7ab0'}].forEach(s=>{const icon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;background:${s.colour};border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.3)"></div>`,iconSize:[12,12],iconAnchor:[6,6]});L.marker(s.coords,{icon}).addTo(map).bindPopup(`<strong>${s.name}</strong><br><code>${s.id}</code>`);});
-  [{coords:[49.6100,-94.4800],label:'Shoal Lake #40 First Nation',colour:'#8b2060'},{coords:[49.8800,-97.1500],label:'Deacon WTP',colour:'#1a5080'},{coords:[49.8954,-97.1385],label:'Winnipeg',colour:'#555'}].forEach(p=>{const icon=L.divIcon({className:'',html:`<div style="width:10px;height:10px;background:${p.colour};border:2px solid white;border-radius:2px;"></div>`,iconSize:[10,10],iconAnchor:[5,5]});L.marker(p.coords,{icon}).addTo(map).bindPopup(`<strong>${p.label}</strong>`);});
+  [{coords:[49.0047,-97.2300],id:'05OG001',name:'Red River at Emerson',colour:'#0a3060'},{coords:[49.8888,-97.1347],id:'05OJ015',name:'Red River at James Avenue',colour:'#1a5080'},{coords:[49.8656,-97.4031],id:'05MJ001',name:'Assiniboine at Headingley',colour:'#2a7ab0'}].forEach(s=>{const icon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;background:${s.colour};border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.3)"></div>`,iconSize:[12,12],iconAnchor:[6,6]});L.marker(s.coords,{icon}).addTo(_wpgMap).bindPopup(`<strong>${s.name}</strong><br><code>${s.id}</code>`);});
+  [{coords:[49.6100,-94.4800],label:'Shoal Lake #40 First Nation',colour:'#8b2060'},{coords:[49.8800,-97.1500],label:'Deacon WTP',colour:'#1a5080'},{coords:[49.8954,-97.1385],label:'Winnipeg',colour:'#555'}].forEach(p=>{const icon=L.divIcon({className:'',html:`<div style="width:10px;height:10px;background:${p.colour};border:2px solid white;border-radius:2px;"></div>`,iconSize:[10,10],iconAnchor:[5,5]});L.marker(p.coords,{icon}).addTo(_wpgMap).bindPopup(`<strong>${p.label}</strong>`);});
   // Aqueduct line schematic
   L.polyline([[49.61,-94.48],[49.88,-97.15]],{color:'#1a5080',weight:2,opacity:0.5,dashArray:'6 3'}).addTo(_wpgMap);
 }

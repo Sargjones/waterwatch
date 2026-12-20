@@ -657,5 +657,209 @@
       "as_of": "Live",
       "tier": "primary"
     }
+  ],
+  "edmonton": [
+    {
+      "figure": "Population served",
+      "value": "Edmonton >1 million; region >1.3 million",
+      "source": "EPCOR presentation to CWWA",
+      "url": "https://cwwa.ca/wp-content/uploads/NWWC2022_ppt/A3_Zarski.pdf",
+      "as_of": "2022",
+      "tier": "primary"
+    },
+    {
+      "figure": "Home water use per person",
+      "value": "160 L/day",
+      "source": "EPCOR, water restrictions",
+      "url": "https://www.epcor.com/ca/en/ab/edmonton/conservation/water-restrictions.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Average production",
+      "value": "~350 ML/day",
+      "source": "EPCOR, water treatment",
+      "url": "https://www.epcor.com/products-services/water/water-quality/Pages/water-wastewater-treatment.aspx",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "E.L. Smith WTP",
+      "value": "Up to 400 ML/day; UV, chlorine, chloramine",
+      "source": "EPCOR, E.L. Smith operations",
+      "url": "https://www.epcor.com/ca/en/ab/edmonton/operations/water-wastewater/el-smith-water-treatment-plant/el-smith-operations.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Rossdale WTP",
+      "value": "Up to 280 ML/day; UV",
+      "source": "EPCOR, Rossdale operations",
+      "url": "https://epcor.com/ca/en/ab/edmonton/operations/water-wastewater/rossdale-water-treatment-plant/rossdale-operations.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Treated-water storage",
+      "value": "811 ML in 13 reservoirs",
+      "source": "EPCOR, rate application reader's guide",
+      "url": "https://www.epcor.com:443/products-services/water/water-wastewater-drainage-rate-application/Documents/readers-guide.pdf",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "River withdrawal",
+      "value": "Less than 3% of North Saskatchewan flow",
+      "source": "EPCOR, 2020 Water IRP",
+      "url": "https://www.epcor.com:443/products-services/water/water-wastewater-drainage-rate-application/Documents/2020-water-IRP-utility-committee-report.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "2023 wildfire turbidity",
+      "value": "~1,500 NTU",
+      "source": "EPCOR, 2023 Water Quality Annual Report",
+      "url": "https://www.epcor.com/content/dam/epcor/documents/water-quality-reports/2023_edmonton_water-quality_annual-report.pdf",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride",
+      "value": "Since 1967",
+      "source": "City of Calgary, fluoride",
+      "url": "https://calgary.ca/fluoride",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Restrictions",
+      "value": "Staged; non-essential use ban June 2024",
+      "source": "CBC News",
+      "url": "https://amp.cbc.ca/news/canada/edmonton/epcor-lifts-ban-on-non-essential-water-use-in-edmonton-and-capital-region-1.7103223",
+      "as_of": "2024",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Snowpack 2026",
+      "value": "North Saskatchewan above normal",
+      "source": "Alberta Water Supply Outlook, April 2026",
+      "url": "https://rivers.alberta.ca/Contents/WaterSupply/2026/4/epa-water-supply-outlook-report-april-2026-v3.pdf",
+      "as_of": "Apr 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Gold Bar WWTP",
+      "value": "~265 ML/day treated",
+      "source": "EPCOR, rate application reader's guide",
+      "url": "https://www.epcor.com:443/products-services/water/water-wastewater-drainage-rate-application/Documents/readers-guide.pdf",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "winnipeg": [
+    {
+      "figure": "Water use per person",
+      "value": "~220 L/day (billed, all customers)",
+      "source": "City of Winnipeg, water consumption report",
+      "url": "https://legacy.winnipeg.ca/waterandwaste/water/conservation/consumptionReport.stm",
+      "as_of": "Recent",
+      "tier": "primary"
+    },
+    {
+      "figure": "Aqueduct",
+      "value": "135 km to Deacon; 386 ML/day; built 1915–1919",
+      "source": "City of Winnipeg",
+      "url": "https://legacy.winnipeg.ca/WaterAndWaste/pdfs/water/essentialResource.pdf",
+      "as_of": "1919",
+      "tier": "primary"
+    },
+    {
+      "figure": "Deacon reservoirs",
+      "value": "8.8 billion L, ~30 days",
+      "source": "City of Winnipeg, water treatment background",
+      "url": "https://legacy.winnipeg.ca/waterandwaste/water/treatment/plantBackground.stm",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Water treatment plant",
+      "value": "400 ML/day; flotation, ozone, filtration, UV; opened Dec 2009",
+      "source": "City of Winnipeg, water treatment plant",
+      "url": "https://legacy.winnipeg.ca/WaterandWaste/water/treatment/plant.stm",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Average production",
+      "value": "~198 ML/day",
+      "source": "City of Winnipeg, 2025 water quality report",
+      "url": "https://legacy.winnipeg.ca/waterandwaste/pdfs/water/waterQuality2025.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Sewage treatment",
+      "value": "North End (~60%), South End, West End",
+      "source": "City of Winnipeg, sewage treatment plants",
+      "url": "https://www.winnipeg.ca/waterandwaste/sewage/treatmentPlant/",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Combined sewers",
+      "value": "About one-third of the city",
+      "source": "City of Winnipeg, CSO Master Plan",
+      "url": "https://legacy.winnipeg.ca/waterandwaste/cso/csomp.stm",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "CSO capture",
+      "value": "77% (2025)",
+      "source": "City of Winnipeg, 2025 CSO Annual Report",
+      "url": "https://www.gov.mb.ca/sd/eal/registries/3205.1citywpgcso/2025cso_rep.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Shoal Lake 40 water advisory",
+      "value": "1997–2021",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/lite/story/1.6176167",
+      "as_of": "2021",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Freedom Road",
+      "value": "24 km, opened June 2019",
+      "source": "City of Winnipeg",
+      "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/freedom-road-shoal-lake-40-first-nation-now-completed",
+      "as_of": "2019",
+      "tier": "primary"
+    },
+    {
+      "figure": "Population served",
+      "value": "800,000",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
   ]
 }

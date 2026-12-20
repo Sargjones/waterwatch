@@ -108,7 +108,9 @@
     .site-footer a { color: var(--accent); text-decoration: none; }
 
     @media (max-width: 768px) { main { padding: 1rem; } .summary-grid,.stations-grid,.info-grid,.cycle-grid { grid-template-columns: 1fr; } }
-  </style>
+    /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
+</style>
 </head>
 <body>
 
@@ -307,7 +309,7 @@ function setScale(s) { scale=s; ['linear','log'].forEach(x=>document.getElementB
 
 function initMap() {
   const map = L.map('map').setView([50.65,-105.5],8);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom: 19}).addTo(map);
   [
     {coords:[52.1300,-106.6500],id:'05HG001',name:'South Saskatchewan at Saskatoon',colour:'#8b5e00'},
     {coords:[50.6500,-104.8700],id:'05JF006',name:'Qu\'Appelle near Lumsden',colour:'#c48a00'},

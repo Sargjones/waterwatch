@@ -111,7 +111,9 @@
     .site-footer { border-top: 1px solid var(--border-strong); padding: 1.5rem 2rem; font-size: 11px; color: var(--ink-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     .site-footer a { color: var(--accent); text-decoration: none; }
     @media (max-width:768px) { main{padding:1rem} .summary-grid,.stations-grid,.wtp-grid,.info-grid,.cycle-grid{grid-template-columns:1fr} .lake-level-card{grid-template-columns:1fr} }
-  </style>
+    /* Basemap: OpenStreetMap tiles, muted to match the page (no API key needed) */
+  .leaflet-tile-pane { filter: grayscale(1) sepia(0.12) contrast(0.92) brightness(1.04); }
+</style>
 </head>
 <body>
 
@@ -320,7 +322,7 @@ function buildChart(d){
 
 function initMap(){
   const map=L.map('map').setView([43.68,-79.38],11);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom: 19}).addTo(map);
   // WSC stations
   [{coords:[43.685,-79.352],id:'02HC003',name:'Don River at Todmorden',colour:'#1a3a6a'},{coords:[43.660,-79.490],id:'02HC009',name:'Humber River at Raymore',colour:'#2a6090'}].forEach(s=>{
     const icon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;background:${s.colour};border:2px solid white;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.3)"></div>`,iconSize:[12,12],iconAnchor:[6,6]});
