@@ -247,6 +247,7 @@
     <a href="/winnipeg.html" style="color:var(--ink-muted);text-decoration:none">Winnipeg, MB</a>
     <a href="/toronto.html" style="color:var(--ink-muted);text-decoration:none">Toronto, ON</a>
     <a href="/ottawa.html" style="color:var(--ink-muted);text-decoration:none">Ottawa, ON</a>
+    <a href="/register.html" style="color:var(--ink-muted);text-decoration:none">Claims register</a>
   </nav>
 </header>
 
@@ -267,8 +268,8 @@
     </div>
     <div class="metric">
       <span class="metric-label">Bow Basin snowpack</span>
-      <span class="metric-value amber" id="m-snowpack">68%</span>
-      <span class="metric-sub">of normal — below average</span>
+      <span class="metric-value" id="m-snowpack">Above</span>
+      <span class="metric-sub">normal in 2026 (Alberta, April)</span>
     </div>
     <div class="metric">
       <span class="metric-label">Bow at Banff</span>
@@ -317,9 +318,9 @@
   <div class="two-col">
     <div class="card">
       <div style="font-size:12px; font-weight:500; color:var(--ink); margin-bottom:1rem;">Canmore water supply</div>
-      <div class="supply-row"><span class="supply-label">Surface water (~50%)</span><span class="supply-value">Rundle Forebay — fed by Spray Lakes reservoir via TransAlta canal system from Kananaskis Country</span></div>
-      <div class="supply-row"><span class="supply-label">Groundwater (~50%)</span><span class="supply-value">Shallow aquifer beneath downtown Canmore, hydrologically connected to the Bow River</span></div>
-      <div class="supply-row"><span class="supply-label">Operator</span><span class="supply-value">EPCOR Water Services — utility agreement with Town of Canmore (expires 2030)</span></div>
+      <div class="supply-row"><span class="supply-label">Surface water (~half)</span><span class="supply-value">Rundle Forebay, fed mainly by the Spray Lakes reservoir in Kananaskis Country · treated at Pumphouse 2 (alum coagulation, gravity filtration, UV, chlorine)</span></div>
+      <div class="supply-row"><span class="supply-label">Groundwater (~half)</span><span class="supply-value">Two deep wells downtown, in an aquifer connected to the Bow River · Pumphouse 1 (chlorination, 8 ML/day)</span></div>
+      <div class="supply-row"><span class="supply-label">Operator</span><span class="supply-value">EPCOR Water Services — 10-year utility management agreement with the Town, to 2030 · about 18,000 people served</span></div>
       <div class="supply-row"><span class="supply-label">Treatment</span><span class="supply-value">Pumphouse 1 (groundwater, chlorination) · Pumphouse 2 / Rundle Forebay (coagulation, gravity filtration, UV)</span></div>
       <div class="warning-note">
         <strong>Downtown Canmore & low-lying areas: groundwater flooding risk.</strong>
@@ -335,8 +336,7 @@
     <div class="card">
       <div style="font-size:12px; font-weight:500; color:var(--ink); margin-bottom:0.5rem;">Bow Basin snowpack — 2026</div>
       <div style="font-size:11px; color:var(--ink-muted); margin-bottom:0.5rem; line-height:1.5;">68% of normal at spring peak. Once snowmelt ends (typically late July), river levels drop sharply and drought risk increases. The 2026 season saw a rain-on-snow event in early June that briefly drove flows near Cochrane above 480 cms.</div>
-      <div class="snowpack-bar-track"><div class="snowpack-bar-fill" style="width:68%"></div></div>
-      <div class="snowpack-labels"><span>0%</span><span>68% of normal (2026)</span><span>100% normal</span></div>
+      <div class="snowpack-labels"><span>2026: Bow River basin snowpack above normal; April forecast of above to much above normal river volumes (Alberta Water Supply Outlook)</span></div>
       <div style="font-size:10px; color:var(--ink-muted); margin-top:0.5rem; margin-bottom:1rem;">Alberta River Forecast Centre · Bow River Basin · April 2026 peak</div>
 
       <div style="font-size:12px; font-weight:500; color:var(--ink); margin-bottom:0.5rem;">Restriction stages</div>
@@ -390,7 +390,9 @@
       </div>
     </div>
   </div>
+  <div id="sources" data-city="canmore"></div>
 </main>
+<script src="sources.js"></script>
 
 <footer class="site-footer">
   <div><strong>WaterWatch Canmore</strong> is a public intelligence tool built by <a href="https://criticalto.ca">CriticalTO</a>. Not affiliated with the Town of Canmore or EPCOR. Hydrometric data: Environment Canada Datamart (Open Govt Licence).</div>
@@ -740,7 +742,7 @@ async function init() {
       'Data: ' + gen.toLocaleDateString('en-CA', {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'});
 
     const sp = liveData.snowpack.pct_of_normal;
-    document.getElementById('m-snowpack').textContent = sp + '%';
+    if (sp != null) document.getElementById('m-snowpack').textContent = sp + '%';
 
     const r = liveData.restriction;
     const stageEl = document.getElementById('m-stage');

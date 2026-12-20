@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WaterWatch — Ottawa</title>
-  <meta name="description" content="Live water supply intelligence for Ottawa. Ottawa River, Rideau River, Britannia WTP, Lemieux Island WTP, dual-source system.">
+  <meta name="description" content="Live water supply intelligence for Ottawa. Ottawa River, Britannia and Lemieux Island water purification plants.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -130,6 +130,7 @@
     <a href="/winnipeg.html" style="color:var(--ink-muted);text-decoration:none">Winnipeg, MB</a>
     <a href="/toronto.html" style="color:var(--ink-muted);text-decoration:none">Toronto, ON</a>
     <a href="/ottawa.html" style="color:var(--ink);font-weight:500;border-bottom:2px solid currentColor;padding-bottom:1px;text-decoration:none">Ottawa, ON</a>
+    <a href="/register.html" style="color:var(--ink);border-bottom:2px solid currentColor;padding-bottom:1px;text-decoration:none">Claims register</a>
   </nav>
   </div>
   <div class="header-meta">
@@ -140,7 +141,7 @@
 
 <div class="info-banner">
   <span>💧</span>
-  <span><strong>Dual-source system.</strong> Ottawa draws from the Ottawa River (Britannia WTP, ~90%) and Rideau River (Lemieux Island WTP, ~10%). The Rideau River experiences recurring <strong>cyanobacteria blooms</strong> in late summer, requiring additional treatment. Operated by <strong>Ottawa Water Services</strong>.</span>
+  <span><strong>One river, two plants.</strong> Both of Ottawa's water purification plants, Britannia and Lemieux Island, draw from the Ottawa River. Together they produce about 275 million litres of drinking water a day. Operated by the <strong>City of Ottawa</strong>.</span>
 </div>
 
 <main>
@@ -149,13 +150,13 @@
   <div class="summary-grid">
     <div class="summary-card">
       <div class="s-label">Source Type</div>
-      <div class="s-value accent">Dual-River</div>
-      <div class="s-sub">Ottawa R. (90%) + Rideau R. (10%)</div>
+      <div class="s-value accent">Surface</div>
+      <div class="s-sub">Ottawa River · two intakes</div>
     </div>
     <div class="summary-card">
       <div class="s-label">Treatment Capacity</div>
-      <div class="s-value accent">900</div>
-      <div class="s-sub">ML/day combined · Britannia + Lemieux</div>
+      <div class="s-value accent">760</div>
+      <div class="s-sub">ML/day capacity · Lemieux 400 + Britannia 360</div>
     </div>
     <div class="summary-card">
       <div class="s-label">Restriction Stage</div>
@@ -164,8 +165,8 @@
     </div>
     <div class="summary-card">
       <div class="s-label">Per-Capita Use</div>
-      <div class="s-value accent">230</div>
-      <div class="s-sub">L/person/day · Ottawa Water 2023</div>
+      <div class="s-value accent">~275</div>
+      <div class="s-sub">L/person/day, all uses (calculated)</div>
     </div>
   </div>
 
@@ -185,7 +186,7 @@
     <div class="station-card">
       <div class="stn-head">
         <div><div class="stn-name">Rideau River at Ottawa</div><div class="stn-id">02LA004</div></div>
-        <span class="river-badge badge-rideau">Rideau R. · Secondary</span>
+        <span class="river-badge badge-rideau">Rideau R. · Not a water source</span>
       </div>
       <div class="stn-metrics">
         <div><div class="m-label">Discharge</div><div class="m-value" id="flow-rideau_river">—</div><div class="m-unit">m³/s</div></div>
@@ -198,17 +199,14 @@
   <p class="section-label">Infrastructure Context</p>
   <div class="info-grid">
     <div class="info-card ottawa">
-      <h3>Britannia WTP — Ottawa River primary source</h3>
-      <p>The Britannia Water Purification Plant, located on the Ottawa River at Britannia Beach, is Ottawa's primary water treatment facility. At 680 ML/day capacity, it handles approximately 90% of Ottawa's water supply, drawing directly from the Ottawa River.</p>
-      <p>The Ottawa River carries drainage from a vast watershed spanning Ontario and Quebec — including agricultural runoff from the Quebec highlands, industrial effluents from upstream communities, and seasonal sediment from spring snowmelt. The river is internationally shared; water quality decisions upstream in Quebec directly affect Ottawa's intake conditions.</p>
-      <p>The system has no source water reservoir — both WTPs draw directly from their respective rivers. A major contamination event on the Ottawa River would force full reliance on the Rideau River, which can supply only ~25% of total demand.</p>
+      <h3>Two plants on the Ottawa River</h3>
+      <p>Lemieux Island Water Purification Plant, on an island in the Ottawa River near the Chaudière Falls, is the larger plant (capacity 400 ML/day, built in the early 1930s). Britannia, in the west end, opened in 1961 (capacity 360 ML/day). Both draw from the Ottawa River and use the same treatment process. Their water blends in one distribution system.</p>
+      <p>The plants take less than one per cent of the river's flow. There is no source reservoir; reservoirs and elevated tanks in the city hold up to 250 million litres of treated water.</p>
     </div>
     <div class="info-card story">
-      <h3 class="story-title">The Rideau River cyanobacteria problem</h3>
-      <p>The Rideau River, which supplies Ottawa's Lemieux Island WTP, experiences recurring blue-green algae (cyanobacteria) blooms in late summer and early fall. The blooms are driven by nutrient loading from agricultural runoff and urban stormwater throughout the Rideau watershed.</p>
-      <p>During bloom events, the Rideau River intake requires additional treatment — including activated carbon for taste and odour removal, and careful monitoring for algal toxins (microcystins) that conventional chlorination does not fully remove.</p>
-      <p>The frequency and intensity of Rideau River blooms is increasing with climate change — warmer water temperatures and longer growing seasons create more favourable conditions for cyanobacteria. This makes the secondary source progressively less reliable during the late-summer period when conditions are historically most challenging.</p>
-      <div class="data-note">Rideau River water quality advisories are issued by Ottawa Public Health when bloom conditions are confirmed. Not machine-readable in real-time.</div>
+      <h3 class="story-title">Keeping sewage out of the river</h3>
+      <p>Older parts of central Ottawa have combined sewers, which can overflow into the Ottawa River in heavy rain. The Combined Sewage Storage Tunnel, finished in 2020, stores that overflow until the Robert O. Pickard Environmental Centre (ROPEC) can treat it. The tunnel is the centrepiece of the Ottawa River Action Plan.</p>
+      <p>The Rideau River joins the Ottawa River downtown. It is not a drinking water source for the city; WaterWatch shows it as a river-flow indicator only.</p>
     </div>
   </div>
 
@@ -217,19 +215,14 @@
     <div class="system-row">
       <div class="sys-node ottawa">Ottawa River (02KF005)</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node ottawa">Britannia WTP · 680 ML/day</div>
+      <div class="sys-node ottawa">Britannia WPP · 360 ML/day</div>
+      <span class="sys-arrow">+</span>
+      <div class="sys-node ottawa">Lemieux Island WPP · 400 ML/day</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node">~90% of distribution</div>
-    </div>
-    <div class="system-row" style="margin-top:0.5rem">
-      <div class="sys-node rideau">Rideau River (02LA004)</div>
-      <span class="sys-arrow">→</span>
-      <div class="sys-node warn">Lemieux Island WTP · 220 ML/day</div>
-      <span class="sys-arrow">→</span>
-      <div class="sys-node">~10% of distribution · algae risk Aug–Oct</div>
+      <div class="sys-node">One distribution system · up to 250 ML stored</div>
     </div>
     <div class="system-row" style="margin-top:.5rem;font-size:11px;color:var(--ink-muted)">
-      Egress: ROPEC (Robert O. Pickard Environmental Centre) → Ottawa River · No backup if Ottawa R. contaminated
+      Egress: ROPEC (Robert O. Pickard Environmental Centre) → Ottawa River · Combined Sewage Storage Tunnel (2020)
     </div>
   </div>
 
@@ -251,21 +244,23 @@
     <div class="cycle-cell">
       <div class="cycle-label">Treatment</div>
       <div class="cycle-value">Britannia + Lemieux Island</div>
-      <div class="cycle-sub">900 ML/day total · Conventional + UV + Cl₂ + fluoride · PAC during algae season</div>
+      <div class="cycle-sub">760 ML/day capacity · ~275 ML/day produced · sedimentation, filtration, disinfection, fluoride</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Use</div>
-      <div class="cycle-value">230 L/person/day</div>
-      <div class="cycle-sub">Residential 58% · Industrial 20% · Commercial 22%</div>
+      <div class="cycle-value">~275 L/person/day</div>
+      <div class="cycle-sub">All uses · 275 ML/day ÷ ~1 million people (calculated)</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Egress</div>
       <div class="cycle-value">ROPEC</div>
-      <div class="cycle-sub">Secondary treatment · Discharge: Ottawa River · CSO risk in older urban areas</div>
+      <div class="cycle-sub">Secondary treatment · 545 ML/day average capacity · Discharge: Ottawa River</div>
     </div>
   </div>
 
+  <div id="sources" data-city="ottawa"></div>
 </main>
+<script src="sources.js"></script>
 
 <footer class="site-footer">
   <div>WaterWatch · <a href="https://criticalto.ca">criticalto.ca</a> · Flow data: Environment Canada (Open Govt Licence) · Not affiliated with City of Ottawa.</div>

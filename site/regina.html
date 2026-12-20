@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WaterWatch — Regina</title>
-  <meta name="description" content="Live water supply intelligence for Regina. Buffalo Pound Lake, Qu'Appelle River, shared infrastructure with Saskatoon.">
+  <meta name="description" content="Live water supply intelligence for Regina. Buffalo Pound Lake, Qu'Appelle River, and the Buffalo Pound plant shared with Moose Jaw.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -129,6 +129,7 @@
     <a href="/winnipeg.html" style="color:var(--ink-muted);text-decoration:none">Winnipeg, MB</a>
     <a href="/toronto.html" style="color:var(--ink-muted);text-decoration:none">Toronto, ON</a>
     <a href="/ottawa.html" style="color:var(--ink-muted);text-decoration:none">Ottawa, ON</a>
+    <a href="/register.html" style="color:var(--ink-muted);text-decoration:none">Claims register</a>
   </nav>
   </div>
   <div class="header-meta">
@@ -139,7 +140,7 @@
 
 <div class="info-banner">
   <span>⚠</span>
-  <span><strong>Shared infrastructure risk.</strong> Buffalo Pound WTP is the sole treatment plant serving both Regina and Saskatoon — ~500,000 people, one facility, no backup treatment capacity. Operated by <strong>Buffalo Pound Water Treatment Corporation</strong>.</span>
+  <span><strong>One plant, two cities.</strong> The Buffalo Pound Water Treatment Plant supplies Regina, Moose Jaw and nearby communities — more than 260,000 people. It is owned by the two cities through the <strong>Buffalo Pound Water Treatment Corporation</strong>.</span>
 </div>
 
 <main>
@@ -152,9 +153,9 @@
       <div class="s-sub">Buffalo Pound Lake — Qu'Appelle system</div>
     </div>
     <div class="summary-card">
-      <div class="s-label">Reservoir Buffer</div>
-      <div class="s-value good">112,000 dam³</div>
-      <div class="s-sub">Natural lake — 0.448 dam³/person (est.)</div>
+      <div class="s-label">Plant Capacity</div>
+      <div class="s-value good">205 ML/day</div>
+      <div class="s-sub">Rising to 250 ML/day after renewal</div>
     </div>
     <div class="summary-card">
       <div class="s-label">Restriction Stage</div>
@@ -162,9 +163,9 @@
       <div class="s-sub" id="restriction-sub">Loading…</div>
     </div>
     <div class="summary-card">
-      <div class="s-label">Per-Capita Use</div>
-      <div class="s-value accent">330</div>
-      <div class="s-sub">L/person/day · City of Regina 2023</div>
+      <div class="s-label">Regina Demand</div>
+      <div class="s-value accent">80</div>
+      <div class="s-sub">ML/day bought by Regina · 2025 average</div>
     </div>
   </div>
 
@@ -172,7 +173,7 @@
   <div class="stations-grid">
     <div class="station-card">
       <div class="stn-head">
-        <div><div class="stn-name">South Saskatchewan R. at Saskatoon (upstream indicator)</div><div class="stn-id">05HG001</div></div>
+        <div><div class="stn-name">South Saskatchewan R. at Saskatoon (regional indicator)</div><div class="stn-id">05HG001</div></div>
         <span class="river-badge badge-qu">Regional</span>
       </div>
       <div class="stn-metrics">
@@ -195,17 +196,15 @@
   <p class="section-label">Infrastructure Context</p>
   <div class="info-grid">
     <div class="info-card qu">
-      <h3>Buffalo Pound Lake & the shared WTP</h3>
-      <p>Buffalo Pound Lake is a natural prairie lake in the Qu'Appelle Valley, roughly 60 km northwest of Regina. It sits at the heart of one of the most unusual water supply arrangements in Canada: a single treatment plant serving two cities that are competitors in almost every other respect.</p>
-      <p>The Buffalo Pound Water Treatment Plant (capacity 230 ML/day) supplies both Regina and Saskatoon via separate aqueducts — Regina's runs 65 km southeast, Saskatoon's runs 110 km northwest. The two cities jointly own the Buffalo Pound Water Treatment Corporation.</p>
-      <p>The single-WTP design means a major plant failure, fire, or extended maintenance shutdown could simultaneously cut water supply to both cities with no backup treatment capacity in either region.</p>
+      <h3>Buffalo Pound Lake & the shared plant</h3>
+      <p>Buffalo Pound Lake is a prairie lake in the Qu'Appelle Valley. The Buffalo Pound Water Treatment Plant, about 28 km northeast of Moose Jaw, was commissioned in 1955 and is jointly owned by Regina and Moose Jaw. Treated water reaches Regina through 57 km pipelines; a second pipeline, finished in 2005, added supply security.</p>
+      <p>A $325.6-million renewal began in July 2022 to raise rated capacity from 205 to 250 ML/day and add year-round taste and odour treatment. While the plant was being upgraded in 2025, Regina topped up its supply with 714 million litres of well water.</p>
       <div class="data-note">Buffalo Pound Lake levels are not published in the WSC real-time network. Qu'Appelle River gauges are the best available public proxy for watershed inflow.</div>
     </div>
     <div class="info-card story">
-      <h3 class="story-title">Blue-green algae — the prairie water quality story</h3>
-      <p>Buffalo Pound Lake experiences recurring cyanobacteria (blue-green algae) blooms driven by phosphorus and nitrogen loading from intensive agriculture in the Qu'Appelle watershed. The blooms are not new — they've been documented since the 1970s — but they are getting worse.</p>
-      <p>Blooms require the Buffalo Pound WTP to switch to powdered activated carbon (PAC) treatment to remove taste, odour, and algal toxins. PAC is expensive and operationally complex; it reduces effective plant capacity during the periods when demand is often highest (summer).</p>
-      <p>Climate change is extending the ice-free season and warming lake temperatures, creating more favourable conditions for cyanobacteria. This is Regina and Saskatoon's equivalent of Vancouver's snowpack problem — a slow-moving supply quality challenge with no easy fix.</p>
+      <h3 class="story-title">Fluoride: approved, not yet confirmed in the water</h3>
+      <p>Regina has not fluoridated its water; its 2024 water quality report says no fluoride was added. Council voted 10 to 1 in 2021 to add it once the Buffalo Pound upgrades were complete, and in 2025 rejected a motion to postpone, keeping fluoridation on track for 2026.</p>
+      <p>WaterWatch has not yet confirmed that fluoridation has started. Saskatoon, which has its own treatment plant on the South Saskatchewan River, already fluoridates.</p>
     </div>
   </div>
 
@@ -216,14 +215,14 @@
       <span class="sys-arrow">→</span>
       <div class="sys-node primary">Buffalo Pound Lake</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node risk">Buffalo Pound WTP (sole plant)</div>
+      <div class="sys-node risk">Buffalo Pound WTP (205 ML/day)</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node">65km aqueduct</div>
+      <div class="sys-node">57 km pipelines</div>
       <span class="sys-arrow">→</span>
-      <div class="sys-node">Regina distribution · 250K people</div>
+      <div class="sys-node">Regina distribution</div>
     </div>
     <div class="system-row" style="margin-top:0.5rem;font-size:11px;color:var(--ink-muted)">
-      Same WTP also supplies Saskatoon (110km NW) · Combined ~500,000 people · No backup treatment
+      The same plant also supplies Moose Jaw and nearby communities · more than 260,000 people in total
     </div>
   </div>
 
@@ -245,12 +244,12 @@
     <div class="cycle-cell">
       <div class="cycle-label">Treatment</div>
       <div class="cycle-value">Buffalo Pound WTP</div>
-      <div class="cycle-sub">230 ML/day · Conventional + UV + Cl₂ + fluoride + PAC (algae season)</div>
+      <div class="cycle-sub">205 ML/day rated (250 after renewal) · fluoride approved for 2026</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Use</div>
-      <div class="cycle-value">330 L/person/day</div>
-      <div class="cycle-sub">Residential 60% · Industrial 20% · Commercial 20%</div>
+      <div class="cycle-value">29.4 billion L in 2025</div>
+      <div class="cycle-sub">Bought from Buffalo Pound, plus 714 million L of well water during upgrades</div>
     </div>
     <div class="cycle-cell">
       <div class="cycle-label">Egress</div>
@@ -259,7 +258,9 @@
     </div>
   </div>
 
+  <div id="sources" data-city="regina"></div>
 </main>
+<script src="sources.js"></script>
 
 <footer class="site-footer">
   <div>WaterWatch · <a href="https://criticalto.ca">criticalto.ca</a> · Flow data: Environment Canada (Open Govt Licence) · Not affiliated with City of Regina or Buffalo Pound WTC.</div>

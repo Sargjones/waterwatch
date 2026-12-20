@@ -861,5 +861,267 @@
       "as_of": "Live",
       "tier": "primary"
     }
+  ],
+  "canmore": [
+    {
+      "figure": "Population served",
+      "value": "About 18,000",
+      "source": "EPCOR, Canmore",
+      "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Supply split",
+      "value": "Surface and groundwater in almost equal amounts",
+      "source": "EPCOR, Canmore",
+      "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Water sources",
+      "value": "Two deep wells (Pumphouse 1) and Rundle Forebay (Pumphouse 2)",
+      "source": "Town of Canmore, 2022 Utility Master Plan",
+      "url": "https://canmore.ca/public/download/files/233401",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Treatment",
+      "value": "Pumphouse 2: alum, gravity filtration, UV, chlorine · Pumphouse 1: chlorine",
+      "source": "EPCOR, Canmore",
+      "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Groundwater plant capacity",
+      "value": "8 ML/day",
+      "source": "EPCOR, Canmore (archived page)",
+      "url": "https://epcor.com/about/who-we-are-what-we-do/about-our-company/where-we-operate/Pages/canmore.aspx",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Operator agreement",
+      "value": "10-year agreement with EPCOR to 2030",
+      "source": "EPCOR, Canmore",
+      "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Rundle Forebay supply",
+      "value": "Mainly from Spray Lakes via canals",
+      "source": "Rocky Mountain Outlook",
+      "url": "https://www.rmoutlook.com/banff/banffs-water-supply-healthy-even-if-demand-grows-dramatically-8634909",
+      "as_of": "2025",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Water use ban",
+      "value": "Mandatory non-essential use ban, May 2023",
+      "source": "EPCOR media release",
+      "url": "https://www.epcor.com/ca/en/news/media-releases/2023-05-09-mandatory-non-essential-water-use-ban-for-town-of-canmore.html",
+      "as_of": "2023",
+      "tier": "primary"
+    },
+    {
+      "figure": "Wastewater",
+      "value": "BAF secondary and tertiary treatment, UV, to the Bow River",
+      "source": "Town of Canmore, utilities",
+      "url": "https://www.canmore.ca/finalutilitybill",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Snowpack 2026",
+      "value": "Bow basin above normal",
+      "source": "Alberta Water Supply Outlook, April 2026",
+      "url": "https://rivers.alberta.ca/Contents/WaterSupply/2026/4/epa-water-supply-outlook-report-april-2026-v3.pdf",
+      "as_of": "Apr 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "regina": [
+    {
+      "figure": "Buffalo Pound plant",
+      "value": "Serves Regina, Moose Jaw and area: more than 260,000 people; commissioned 1955",
+      "source": "Government of Saskatchewan",
+      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
+      "as_of": "2021",
+      "tier": "primary"
+    },
+    {
+      "figure": "Ownership",
+      "value": "Cities of Regina and Moose Jaw",
+      "source": "Government of Saskatchewan",
+      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
+      "as_of": "2021",
+      "tier": "primary"
+    },
+    {
+      "figure": "Capacity",
+      "value": "205 ML/day; 250 after renewal",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/8999431/buffalo-pound-water-plant-renewal-project-officially-underway",
+      "as_of": "2022",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Renewal",
+      "value": "$325.6 million; year-round taste and odour treatment",
+      "source": "Daily Commercial News",
+      "url": "https://canada.constructconnect.com/?p=367444",
+      "as_of": "2025",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Pipelines to Regina",
+      "value": "57 km; second line 2005",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/64730/buffalo-pound-water-treatment-plant",
+      "as_of": "",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Regina water purchased",
+      "value": "29.4 billion L in 2025, plus 714 million L of well water",
+      "source": "City of Regina, 2025 water quality report",
+      "url": "https://www.regina.ca/export/sites/Regina.ca/home-property/water/.galleries/pdfs/2025-Drinking-Water-Quality-Report.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride",
+      "value": "Not added (2024); council upheld plan for 2026",
+      "source": "City of Regina, 2024 water quality report",
+      "url": "https://www.regina.ca/export/sites/Regina.ca/home-property/water/.galleries/pdfs/2024-Drinking-Water-Quality-Report.pdf",
+      "as_of": "2024",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride decision",
+      "value": "Motion to postpone defeated",
+      "source": "CBC News",
+      "url": "https://amp.cbc.ca/news/canada/saskatchewan/regina-fluoride-water-vote-1.7525177",
+      "as_of": "2025",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Water use per person",
+      "value": "330 L/day",
+      "source": "Not yet sourced",
+      "url": "",
+      "as_of": "",
+      "tier": "unverified"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
+  ],
+  "ottawa": [
+    {
+      "figure": "Source",
+      "value": "Ottawa River, for both plants",
+      "source": "City of Ottawa, Britannia annual report 2020",
+      "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_britannia_en.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Lemieux Island WPP",
+      "value": "400 ML/day; built 1931",
+      "source": "City of Ottawa, 2025 annual report",
+      "url": "https://documents.ottawa.ca/sites/default/files/2025_annualreport_britannia_en.pdf",
+      "as_of": "2025",
+      "tier": "primary"
+    },
+    {
+      "figure": "Britannia WPP",
+      "value": "360 ML/day; built 1961",
+      "source": "City of Ottawa, Britannia annual report 2020",
+      "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_britannia_en.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "Production",
+      "value": "About 275 ML/day",
+      "source": "City of Ottawa, drinking water purification",
+      "url": "https://ottawa.ca/node/267443",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Treated storage",
+      "value": "Up to 250 ML",
+      "source": "City of Ottawa, drinking water purification",
+      "url": "https://ottawa.ca/node/267443",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "River withdrawal",
+      "value": "Less than 1% of the Ottawa River",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/1.7256677",
+      "as_of": "2024",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Population served",
+      "value": "Close to a million",
+      "source": "The Narwhal",
+      "url": "https://thenarwhal.ca/ottawa-clean-drinking-water/",
+      "as_of": "2024",
+      "tier": "reporting"
+    },
+    {
+      "figure": "Fluoride",
+      "value": "Added at both plants",
+      "source": "City of Ottawa, Lemieux Island annual report",
+      "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_lemieux_en.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "ROPEC",
+      "value": "545 ML/day average capacity; discharges to the Ottawa River",
+      "source": "City of Ottawa",
+      "url": "https://ottawa.ca/en/residents/water-and-environment/wastewater-and-sewers/wastewater-collection-and-treatment",
+      "as_of": "2017",
+      "tier": "primary"
+    },
+    {
+      "figure": "Combined Sewage Storage Tunnel",
+      "value": "Completed 2020",
+      "source": "City of Ottawa, CSO appendix",
+      "url": "https://documents.ottawa.ca/sites/default/files/cso_appendixa_en.pdf",
+      "as_of": "2020",
+      "tier": "primary"
+    },
+    {
+      "figure": "River flows",
+      "value": "Live",
+      "source": "Environment and Climate Change Canada",
+      "url": "https://wateroffice.ec.gc.ca/",
+      "as_of": "Live",
+      "tier": "primary"
+    }
   ]
 }
