@@ -38,7 +38,21 @@ SKIP_KEYS = {'stations', 'dashboard', 'system_url', 'source_url', 'data_licences
 SECTION = {'meta': 'System', 'source': 'Source water', 'storage': 'Storage', 'treatment': 'Treatment', 'restriction': 'Restrictions',
            'snowpack': 'Snowpack', 'risk': 'Risk', 'use': 'Water use', 'egress': 'Wastewater', 'reservoirs': 'Storage'}
 RATINGS = ['Primary', 'Established reporting', 'Interested party', 'Unverified']
-STATUSES = ['Verified', 'Corrected', 'Removed', 'Unsourced', 'Needs re-check', 'Not yet checked']
+STATUSES = ['Verified', 'Corrected', 'Removed', 'Unsourced', 'Assessment', 'Needs re-check', 'Not yet checked']
+# Fields that are labels, links or housekeeping dates, not claims. Left out unless a check exists for them.
+LABEL_LEAVES = {'city', 'province', 'state', 'country', 'name', 'data_source', 'harbour_quality_dataset',
+                'wwtp_performance_dataset', 'last_updated', 'last_verified', 'per_capita_lpd_source'}
+# WaterWatch's own ratings: shown as "Assessment", not as sourced figures.
+ASSESSMENT_LEAVES = {'wfi_risk', 'infrastructure_risk', 'cso_risk', 'groundwater_dependency'}
+
+
+def leaf(path):
+    return re.sub(r'\[.*?\]', '', path.split('.')[-1])
+
+
+def is_label(path):
+    parts = path.split('.')
+    return leaf(path) in LABEL_LEAVES or (len(parts) > 1 and leaf(path) == 'source')
 
 
 def unit_for(path, v):
@@ -69,7 +83,7 @@ def walk(o, path=''):
             for i, x in enumerate(o):
                 label = x.get('name', i) if isinstance(x, dict) else i
                 yield from walk({k: v for k, v in x.items() if k != 'name'} if isinstance(x, dict) else x, f'{path}[{label}]')
-    elif o not in (None, '', False) or (o is False and 'fluorid' in path):
+    elif not (o is None or o == '' or (o is False and 'fluorid' not in path)):
         yield path, o
 
 
@@ -90,10 +104,14 @@ for city, tab in TAB.items():
     current = dict(walk(m.CITIES[city]))
     rows = []
     for path, v in current.items():
+        if path not in checked and is_label(path):
+            continue
         row = {'section': SECTION.get(path.split('.')[0], path.split('.')[0].title()), 'claim': label(path),
                'value': show(v), 'unit': unit_for(path, v), 'as_of': '', 'source': '', 'url': '',
                'rating': 'Unverified', 'status': 'Not yet checked', 'notes': '', 'checked_on': '', 'path': path}
         c = checked.get(path)
+        if not c and leaf(path) in ASSESSMENT_LEAVES:
+            row.update({'status': 'Assessment', 'rating': '', 'notes': "WaterWatch's own rating, not a sourced figure."})
         if c:
             row.update({k: c.get(k, row[k]) for k in ('value', 'unit', 'as_of', 'source', 'url', 'rating', 'status', 'notes', 'checked_on')})
             if c.get('checked_figure', '') != str(v):
@@ -128,7 +146,7 @@ hdr_font = Font(name=F, bold=True, color='FFFFFF'); hdr_fill = PatternFill('soli
 body = Font(name=F, size=10); bold = Font(name=F, bold=True)
 link = Font(name=F, size=10, color='0563C1', underline='single')
 border = Border(bottom=Side(style='thin', color='D0D7DE'))
-FILL = {'Verified': 'E3F1E6', 'Corrected': 'FFF4D6', 'Removed': 'F3E3E3', 'Unsourced': 'F8D7DA', 'Needs re-check': 'FFD8A8'}
+FILL = {'Verified': 'E3F1E6', 'Corrected': 'FFF4D6', 'Removed': 'F3E3E3', 'Unsourced': 'F8D7DA', 'Assessment': 'E8EEF4', 'Needs re-check': 'FFD8A8'}
 COLS = ['Section', 'Claim', 'Value', 'Unit', 'Date (as of)', 'Source', 'URL', 'Rating', 'Status', 'Notes', 'Checked on']
 KEYS = ['section', 'claim', 'value', 'unit', 'as_of', 'source', 'url', 'rating', 'status', 'notes', 'checked_on']
 WIDTH = [14, 38, 34, 14, 14, 38, 40, 20, 16, 48, 12]
@@ -151,7 +169,8 @@ for i, (t, f) in enumerate([
     ('Status', bold),
     ('Verified: matches the source. Corrected: was wrong on the site and has been fixed. Removed: taken off the site because it '
      'could not be supported. Unsourced: still on the site, no source found yet. Needs re-check: the figure changed after it '
-     'was checked. Not yet checked: still to review.', body),
+     'was checked. Assessment: WaterWatch\'s own rating (such as wildfire or infrastructure risk), not a sourced figure. '
+     'Not yet checked: still to review. Labels, links and housekeeping dates are not listed.', body),
     ('', body),
     ('Source rule: blogs, aggregators, Wikipedia and unnamed trackers can point to a source but are never the source.', body),
 ], 1):
@@ -198,7 +217,7 @@ for row in sm.iter_rows(min_row=2):
     row[-1].number_format = '0%'
 for c in sm[sm.max_row]:
     c.font = bold
-for i, w in enumerate([16, 10, 10, 11, 10, 11, 15, 15, 13], 1):
+for i, w in enumerate([16, 10, 10, 11, 10, 11, 12, 15, 15, 13], 1):
     sm.column_dimensions[get_column_letter(i)].width = w
 
 os.makedirs(os.path.join(ROOT, 'site', 'downloads'), exist_ok=True)
