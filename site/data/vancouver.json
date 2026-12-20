@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-20T11:39:28.490288+00:00",
+    "generated_utc": "2026-12-20T11:46:35.928585+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -157,7 +157,7 @@
       "discharge_cms": 17.5,
       "timestamp": "2026-12-20T03:10:00-08:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 0.6
     },
     "seymour": {
       "station_id": "08GA030",
@@ -168,7 +168,7 @@
       "discharge_cms": 18.8,
       "timestamp": "2026-12-20T03:05:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.7
     },
     "coquitlam": {
       "station_id": "08MH141",
@@ -179,7 +179,7 @@
       "discharge_cms": 4.18,
       "timestamp": "2026-12-20T03:15:00-08:00",
       "status": "ok",
-      "age_hours": 0.4
+      "age_hours": 0.5
     }
   },
   "reservoirs": {

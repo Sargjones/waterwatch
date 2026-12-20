@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-20T11:39:31.299935+00:00",
+    "generated_utc": "2026-12-20T11:46:38.326059+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -106,7 +106,7 @@
       "discharge_cms": null,
       "timestamp": "2026-12-20T03:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.2
+      "age_hours": 1.4
     },
     "nsr_drayton": {
       "station_id": "05DC001",
@@ -117,7 +117,7 @@
       "discharge_cms": 116.0,
       "timestamp": "2026-12-20T04:10:00-07:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 0.6
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
@@ -128,7 +128,7 @@
       "discharge_cms": null,
       "timestamp": "2026-12-20T03:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.2
+      "age_hours": 1.4
     }
   }
 }
