@@ -142,7 +142,7 @@
       if (want && d.cities[want]) $('city').value = want;
       $('meta').innerHTML = 'Rebuilt ' + esc(d.built) + ' from the data that runs this site.' +
         '<a href="downloads/WaterWatch-claims-register.xlsx">Download spreadsheet</a>' +
-        '<a href="https://github.com/Sargjones/waterwatch/blob/main/register/claims.json">Change history on GitHub</a>';
+        '<a href="https://github.com/Sargjones/waterwatch/commits/main/register/claims.json">Change history on GitHub</a>';
       ['city', 'status', 'q'].forEach(function (id) { $(id).addEventListener('input', render); });
       render();
     })
