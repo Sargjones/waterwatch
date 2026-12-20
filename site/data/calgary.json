@@ -3,11 +3,11 @@
     "city": "Calgary",
     "province": "AB",
     "operator": "City of Calgary Water Services",
-    "population_served": 1400000,
-    "per_capita_lpd": 215,
-    "per_capita_lpd_source": "City of Calgary 2023 Water Use Report",
+    "population_served": 1700000,
+    "per_capita_lpd": 350,
+    "per_capita_lpd_source": "City of Calgary Water Efficiency Plan page: ~350 L/person/day total demand (2023); ~170 L/person/day in homes",
     "dashboard": "waterwatch.criticalto.ca/calgary",
-    "generated_utc": "2026-12-20T00:32:21.106612+00:00",
+    "generated_utc": "2026-12-20T01:13:54.620704+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -43,21 +43,21 @@
     "plants": [
       {
         "name": "Bearspaw WTP",
-        "capacity_ml_day": 800,
+        "capacity_ml_day": null,
         "process": "conventional coagulation/flocculation, filtration, UV, chlorination"
       },
       {
         "name": "Glenmore WTP",
-        "capacity_ml_day": 400,
+        "capacity_ml_day": null,
         "process": "conventional coagulation/flocculation, filtration, UV, chlorination"
       }
     ],
     "fluoridation": true,
-    "fluoride_note": null,
-    "data_note": null
+    "fluoride_note": "Fluoride reintroduced June 30, 2025 (removed 2011)",
+    "data_note": "Combined capacity of both plants: 950 ML/day (City of Calgary). Per-plant split not yet sourced."
   },
   "restriction": {
-    "system": "informal",
+    "system": "formal",
     "system_url": "https://www.calgary.ca/water/water-conservation.html",
     "stage": 0,
     "stage_label": "No active restrictions",
@@ -66,31 +66,31 @@
     "fine_cad": null,
     "prohibitions": [],
     "permitted": [],
-    "last_verified": "2026-06-08",
+    "last_verified": "2026-12-19",
     "hypothesized_triggers": "Calgary has no formal staged restriction bylaw. Conservation advisories issued at operator discretion during drought or infrastructure events.",
     "days_remaining": 0
   },
   "snowpack": {
-    "pct_of_normal": 72,
-    "reference": "April 1 peak, Bow River Basin",
+    "pct_of_normal": null,
+    "reference": "Bow River basin snowpack above normal in 2026; April forecast: above to much above normal March\u2013September river volumes",
     "source": "Alberta River Forecast Centre",
-    "note": "2026 reading \u2014 below average",
+    "note": "2026: above normal (Alberta Water Supply Outlook, April 2026)",
     "last_updated": "2026-05-01"
   },
   "risk": {
     "wfi_risk": "low",
     "infrastructure_risk": "high",
-    "single_point_of_failure": "Bearspaw South Feeder Main (PCCP 1970s) \u2014 failures June 2024 and Dec 30 2025. Reinforced April 2026; parallel main under construction.",
+    "single_point_of_failure": "Bearspaw South Feeder Main (PCCP, 1970s) \u2014 failed June 2024 and Dec 30, 2025; reinforced spring 2026. Parallel steel replacement built and connected Nov\u2013Dec 2026, entering service December 2026.",
     "groundwater_dependency": false,
-    "climate_note": "Infrastructure risk dominates. Feeder main failure Dec 2025 exposed single-point-of-failure vulnerability."
+    "climate_note": "Infrastructure risk dominates. Five rounds of water restrictions since June 2024 were tied to the Bearspaw South Feeder Main."
   },
   "use": {
-    "per_capita_lpd": 215,
-    "residential_pct": 58,
-    "industrial_pct": 22,
-    "commercial_pct": 20,
+    "per_capita_lpd": 350,
+    "residential_pct": null,
+    "industrial_pct": null,
+    "commercial_pct": null,
     "major_industrial_users": null,
-    "data_note": "Sector split approximate from City of Calgary annual report"
+    "data_note": "Total ~350 L/person/day (2023); residential ~170. Sector split not yet sourced."
   },
   "egress": {
     "treatment_type": "secondary",
@@ -114,7 +114,7 @@
       "discharge_cms": null,
       "timestamp": "2026-12-19T17:05:00-07:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 1.1
     },
     "elbow_glenmore": {
       "station_id": "05BJ001",
@@ -125,18 +125,18 @@
       "discharge_cms": 1.14,
       "timestamp": "2026-12-19T17:05:00-07:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 1.1
     },
     "elbow_bragg": {
       "station_id": "05BJ004",
       "station_name": "Elbow River at Bragg Creek",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BJ004_hourly_hydrometric.csv",
-      "level_m": 0.874,
+      "level_m": 0.868,
       "discharge_cms": null,
-      "timestamp": "2026-12-19T16:25:00-07:00",
+      "timestamp": "2026-12-19T17:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.1
+      "age_hours": 0.8
     }
   },
   "glenmore": {

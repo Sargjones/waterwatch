@@ -7,7 +7,7 @@
     "per_capita_lpd": 280,
     "per_capita_lpd_source": "City of Winnipeg 2023 Water Quality Report",
     "dashboard": "waterwatch.criticalto.ca/winnipeg",
-    "generated_utc": "2026-12-20T00:32:26.403312+00:00",
+    "generated_utc": "2026-12-20T01:13:57.150156+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -101,7 +101,7 @@
       "discharge_cms": 0.137,
       "timestamp": "2026-12-19T18:05:00-06:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 1.1
     },
     "red_river": {
       "station_id": "05OJ015",
@@ -112,7 +112,7 @@
       "discharge_cms": null,
       "timestamp": "2026-12-19T17:57:00-06:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 1.3
     },
     "assiniboine": {
       "station_id": "05MJ001",
@@ -123,7 +123,7 @@
       "discharge_cms": 149.0,
       "timestamp": "2026-12-19T18:00:00-06:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 1.2
     }
   }
 }
