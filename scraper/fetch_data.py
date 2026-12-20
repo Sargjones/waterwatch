@@ -732,8 +732,8 @@ TORONTO = {
         "province": "ON",
         "operator": "City of Toronto (Toronto Water)",
         "population_served": 3600000,
-        "per_capita_lpd": 200,
-        "per_capita_lpd_source": "Toronto Water 2023 Annual Report",
+        "per_capita_lpd": 210,
+        "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
         "dashboard": "waterwatch.criticalto.ca/toronto",
     },
     "stations": {
@@ -744,11 +744,11 @@ TORONTO = {
     "source": {
         "type": "surface",
         "groundwater_pct": 0,
-        "primary": "Lake Ontario (sole source) — intake depth 6–9m, 1–3km offshore",
+        "primary": "Lake Ontario (sole source)",
         "watershed_protected": False,
         "wfi_risk": "negligible",
         "wfi_note": "Great Lakes source — no wildfire interface risk",
-        "lake_ontario_note": "Lake Ontario levels managed by IJC Plan 2014. Current level: 75.37m IGLD 1985.",
+        "lake_ontario_note": "Lake Ontario levels regulated by the IJC under Plan 2014. Daily level not yet tracked by WaterWatch.",
     },
     "storage": {
         "reservoirs": {
@@ -766,13 +766,13 @@ TORONTO = {
     "treatment": {
         "plants": [
             {"name": "R.C. Harris WTP",  "capacity_ml_day": 950,  "process": "conventional coagulation/sedimentation/filtration, UV, chlorination, fluoride. Built 1941."},
-            {"name": "F.J. Horgan WTP",  "capacity_ml_day": 950,  "process": "conventional + UV + chlorination + fluoride"},
-            {"name": "R.L. Clark WTP",   "capacity_ml_day": 600,  "process": "conventional + UV + chlorination + fluoride"},
-            {"name": "Island WTP",       "capacity_ml_day": 100,  "process": "conventional + UV + chlorination + fluoride. Serves Toronto Island."},
+            {"name": "F.J. Horgan WTP",  "capacity_ml_day": 800,  "process": "conventional + UV + chlorination + fluoride"},
+            {"name": "R.L. Clark WTP",   "capacity_ml_day": 615,  "process": "conventional + UV + chlorination + fluoride"},
+            {"name": "Island WTP",       "capacity_ml_day": 440,  "process": "conventional + UV + chlorination + fluoride. Also feeds Enwave deep lake water cooling."},
         ],
         "fluoridation": True,
         "fluoride_note": None,
-        "data_note": "Total treatment capacity ~2,600 ML/day for a city using ~700 ML/day — significant redundancy.",
+        "data_note": "Rated capacity 2,805 ML/day; about 1,200 ML/day treated (2017).",
     },
     "restriction": {
         "system": "formal",
@@ -785,7 +785,7 @@ TORONTO = {
         "prohibitions": [],
         "permitted": [],
         "last_verified": "2026-06-14",
-        "hypothesized_triggers": "Toronto has a seasonal outdoor watering bylaw (odd/even by address). Full restrictions rare given Great Lakes source.",
+        "hypothesized_triggers": "Toronto has no odd/even watering bylaw; the City issues Outdoor Water Use Advisories when summer demand nears system capacity (2000 policy).",
     },
     "snowpack": {
         "pct_of_normal": None,
@@ -799,23 +799,23 @@ TORONTO = {
         "infrastructure_risk": "low_moderate",
         "single_point_of_failure": "None at source level — Lake Ontario is effectively unlimited. Distribution network age (many pipes pre-1950) is the primary infrastructure risk.",
         "groundwater_dependency": False,
-        "climate_note": "Lake Ontario levels are above long-term average (75.37m vs historical mean). Climate risk is increasing algae and turbidity events near intakes.",
+        "climate_note": "Climate risk is increasing algae and turbidity events near intakes.",
     },
     "use": {
-        "per_capita_lpd": 200,
-        "residential_pct": 55,
-        "industrial_pct": 20,
-        "commercial_pct": 25,
+        "per_capita_lpd": 210,
+        "residential_pct": None,
+        "industrial_pct": None,
+        "commercial_pct": None,
         "major_industrial_users": None,
-        "data_note": "Toronto has one of the lowest per-capita uses of any major Canadian city.",
+        "data_note": "Household figure (2020). Sector split not yet sourced.",
     },
     "egress": {
-        "treatment_type": "tertiary",
+        "treatment_type": "secondary with phosphorus removal",
         "plants": ["Humber WWTP", "Highland Creek WWTP", "North Toronto WWTP", "Ashbridges Bay WWTP"],
         "discharge_point": "Lake Ontario",
         "cso_risk": "moderate",
         "cso_note": "Combined sewers in older (pre-1950) neighbourhoods. Wet weather flow management program ongoing.",
-        "data_note": "Toronto is one of few Canadian cities with tertiary wastewater treatment — phosphorus removal before Lake Ontario discharge.",
+        "data_note": "Ashbridges Bay: secondary treatment and nutrient removal (2020 annual report). North Toronto plant discharges to the Don River.",
     },
 }
 
