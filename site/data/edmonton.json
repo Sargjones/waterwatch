@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-20T21:13:29.420888+00:00",
+    "generated_utc": "2026-12-21T04:37:13.157563+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -102,33 +102,33 @@
       "station_name": "North Saskatchewan R. at Whirlpool Point (headwaters)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DA009_hourly_hydrometric.csv",
-      "level_m": 0.361,
+      "level_m": 0.349,
       "discharge_cms": null,
-      "timestamp": "2026-12-20T13:25:00-07:00",
+      "timestamp": "2026-12-20T20:25:00-07:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 1.2
     },
     "nsr_drayton": {
       "station_id": "05DC001",
       "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.76,
-      "discharge_cms": 102.0,
-      "timestamp": "2026-12-20T13:10:00-07:00",
+      "level_m": 1.826,
+      "discharge_cms": 120.0,
+      "timestamp": "2026-12-20T21:10:00-07:00",
       "status": "ok",
-      "age_hours": 1.1
+      "age_hours": 0.5
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
       "station_name": "North Saskatchewan River at Edmonton (intake)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DF001_hourly_hydrometric.csv",
-      "level_m": 3.986,
+      "level_m": 4.052,
       "discharge_cms": null,
-      "timestamp": "2026-12-20T13:25:00-07:00",
+      "timestamp": "2026-12-20T20:25:00-07:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 1.2
     }
   }
 }
