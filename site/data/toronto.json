@@ -7,7 +7,7 @@
     "per_capita_lpd": 210,
     "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2026-12-21T04:37:16.205768+00:00",
+    "generated_utc": "2026-12-21T14:33:01.375104+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -116,22 +116,22 @@
       "station_name": "Humber River at Raymore Drive",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
-      "level_m": 2.171,
-      "discharge_cms": 0.88,
-      "timestamp": "2026-12-20T22:40:00-05:00",
+      "level_m": 2.174,
+      "discharge_cms": 0.898,
+      "timestamp": "2026-12-21T08:40:00-05:00",
       "status": "ok",
-      "age_hours": 1.0
+      "age_hours": 0.9
     },
     "don_river": {
       "station_id": "02HC003",
       "station_name": "Don River at Todmorden",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
-      "level_m": 2.292,
-      "discharge_cms": 4.65,
-      "timestamp": "2026-12-20T23:10:00-05:00",
+      "level_m": 2.289,
+      "discharge_cms": null,
+      "timestamp": "2026-12-21T09:20:00-05:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 0.2
     },
     "credit_river": {
       "station_id": "02HB008",
@@ -140,9 +140,9 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
       "level_m": 2.215,
       "discharge_cms": 0.831,
-      "timestamp": "2026-12-20T23:10:00-05:00",
+      "timestamp": "2026-12-21T09:20:00-05:00",
       "status": "ok",
-      "age_hours": 0.5
+      "age_hours": 0.2
     }
   }
 }
