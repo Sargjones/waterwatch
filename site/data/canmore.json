@@ -8,7 +8,7 @@
     "per_capita_lpd_source": null,
     "per_capita_lpd_data_note": "Not publicly reported by EPCOR for Canmore separately",
     "dashboard": "waterwatch.criticalto.ca/canmore",
-    "generated_utc": "2026-12-21T23:53:57.211883+00:00",
+    "generated_utc": "2026-12-22T00:10:19.242440+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -102,22 +102,22 @@
       "station_name": "Bow River at Banff (25km upstream)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BB001_hourly_hydrometric.csv",
-      "level_m": 1.825,
+      "level_m": 1.826,
       "discharge_cms": null,
-      "timestamp": "2026-12-21T15:25:00-07:00",
+      "timestamp": "2026-12-21T16:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.5
+      "age_hours": 0.8
     },
     "spray_banff": {
       "station_id": "05BC001",
       "station_name": "Spray River at Banff",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BC001_hourly_hydrometric.csv",
-      "level_m": 1.012,
+      "level_m": 1.005,
       "discharge_cms": null,
-      "timestamp": "2026-12-21T15:25:00-07:00",
+      "timestamp": "2026-12-21T16:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.5
+      "age_hours": 0.8
     },
     "waiparous": {
       "station_id": "05BG006",
@@ -128,7 +128,7 @@
       "discharge_cms": null,
       "timestamp": "2026-12-21T16:05:00-07:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 1.1
     },
     "bow_cochrane": {
       "station_id": "05BH005",

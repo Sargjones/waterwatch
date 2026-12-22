@@ -7,7 +7,7 @@
     "per_capita_lpd": 340,
     "per_capita_lpd_source": "CRD Water Demand Management: ~340 L/person/day total regional demand (2023); residential ~220",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2026-12-21T23:53:55.143414+00:00",
+    "generated_utc": "2026-12-22T00:10:17.640999+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -103,7 +103,7 @@
       "discharge_cms": 58.5,
       "timestamp": "2026-12-21T15:15:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.9
     }
   }
 }
