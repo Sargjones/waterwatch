@@ -7,7 +7,7 @@
     "per_capita_lpd": 210,
     "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2026-12-22T13:39:59.564421+00:00",
+    "generated_utc": "2026-12-22T22:49:32.023352+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -116,11 +116,11 @@
       "station_name": "Humber River at Raymore Drive",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
-      "level_m": 2.166,
-      "discharge_cms": 0.851,
-      "timestamp": "2026-12-22T07:40:00-05:00",
+      "level_m": 2.164,
+      "discharge_cms": 0.84,
+      "timestamp": "2026-12-22T16:40:00-05:00",
       "status": "ok",
-      "age_hours": 1.0
+      "age_hours": 1.2
     },
     "don_river": {
       "station_id": "02HC003",
@@ -129,20 +129,20 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
       "level_m": 2.284,
       "discharge_cms": 4.4,
-      "timestamp": "2026-12-22T08:20:00-05:00",
+      "timestamp": "2026-12-22T17:10:00-05:00",
       "status": "ok",
-      "age_hours": 0.3
+      "age_hours": 0.7
     },
     "credit_river": {
       "station_id": "02HB008",
       "station_name": "Credit River at Streetsville",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
-      "level_m": 2.205,
-      "discharge_cms": 0.743,
-      "timestamp": "2026-12-22T08:20:00-05:00",
+      "level_m": 2.204,
+      "discharge_cms": 0.735,
+      "timestamp": "2026-12-22T17:10:00-05:00",
       "status": "ok",
-      "age_hours": 0.3
+      "age_hours": 0.7
     }
   }
 }

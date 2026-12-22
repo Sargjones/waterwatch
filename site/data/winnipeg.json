@@ -7,7 +7,7 @@
     "per_capita_lpd": 220,
     "per_capita_lpd_source": "City of Winnipeg water consumption report: 216\u2013223 L/person/day billed use in recent years",
     "dashboard": "waterwatch.criticalto.ca/winnipeg",
-    "generated_utc": "2026-12-22T13:39:59.267324+00:00",
+    "generated_utc": "2026-12-22T22:49:31.199465+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -100,31 +100,31 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OG001_hourly_hydrometric.csv",
       "level_m": 231.026,
       "discharge_cms": 0.138,
-      "timestamp": "2026-12-22T07:05:00-06:00",
+      "timestamp": "2026-12-22T16:05:00-06:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.7
     },
     "red_river": {
       "station_id": "05OJ015",
       "station_name": "Red River at James Avenue (level only)",
       "role": "primary_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OJ015_hourly_hydrometric.csv",
-      "level_m": 221.901,
+      "level_m": 221.879,
       "discharge_cms": null,
-      "timestamp": "2026-12-22T06:57:00-06:00",
+      "timestamp": "2026-12-22T15:57:00-06:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.9
     },
     "assiniboine": {
       "station_id": "05MJ001",
       "station_name": "Assiniboine River at Headingley",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05MJ001_hourly_hydrometric.csv",
-      "level_m": 232.081,
-      "discharge_cms": 121.0,
-      "timestamp": "2026-12-22T07:00:00-06:00",
+      "level_m": 232.44,
+      "discharge_cms": 166.0,
+      "timestamp": "2026-12-22T16:00:00-06:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.8
     }
   }
 }

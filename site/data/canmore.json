@@ -8,7 +8,7 @@
     "per_capita_lpd_source": null,
     "per_capita_lpd_data_note": "Not publicly reported by EPCOR for Canmore separately",
     "dashboard": "waterwatch.criticalto.ca/canmore",
-    "generated_utc": "2026-12-22T13:39:58.498881+00:00",
+    "generated_utc": "2026-12-22T22:49:28.937556+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -102,33 +102,33 @@
       "station_name": "Bow River at Banff (25km upstream)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BB001_hourly_hydrometric.csv",
-      "level_m": 1.841,
+      "level_m": 1.827,
       "discharge_cms": null,
-      "timestamp": "2026-12-22T05:25:00-07:00",
+      "timestamp": "2026-12-22T14:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.2
+      "age_hours": 1.4
     },
     "spray_banff": {
       "station_id": "05BC001",
       "station_name": "Spray River at Banff",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BC001_hourly_hydrometric.csv",
-      "level_m": 0.981,
+      "level_m": 0.979,
       "discharge_cms": null,
-      "timestamp": "2026-12-22T05:25:00-07:00",
+      "timestamp": "2026-12-22T14:25:00-07:00",
       "status": "ok",
-      "age_hours": 1.2
+      "age_hours": 1.4
     },
     "waiparous": {
       "station_id": "05BG006",
       "station_name": "Waiparous Creek near Cochrane",
       "role": "tributary",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BG006_hourly_hydrometric.csv",
-      "level_m": 0.94,
+      "level_m": 0.959,
       "discharge_cms": null,
-      "timestamp": "2026-12-22T06:05:00-07:00",
+      "timestamp": "2026-12-22T15:05:00-07:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.7
     },
     "bow_cochrane": {
       "station_id": "05BH005",

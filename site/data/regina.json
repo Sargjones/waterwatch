@@ -7,7 +7,7 @@
     "per_capita_lpd": 330,
     "per_capita_lpd_source": "Not yet sourced. Regina bought 29.4 billion L from Buffalo Pound in 2025 (~80 ML/day).",
     "dashboard": "waterwatch.criticalto.ca/regina",
-    "generated_utc": "2026-12-22T13:39:59.087540+00:00",
+    "generated_utc": "2026-12-22T22:49:30.579364+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -97,22 +97,22 @@
       "station_name": "South Saskatchewan River at Saskatoon (upstream regional indicator)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05HG001_hourly_hydrometric.csv",
-      "level_m": 2.322,
-      "discharge_cms": 215.0,
-      "timestamp": "2026-12-22T07:00:00-06:00",
+      "level_m": 2.287,
+      "discharge_cms": 192.0,
+      "timestamp": "2026-12-22T16:00:00-06:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.8
     },
     "qu_appelle_lumsden": {
       "station_id": "05JF006",
       "station_name": "Qu'Appelle River near Lumsden",
       "role": "downstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05JF006_hourly_hydrometric.csv",
-      "level_m": 1.87,
+      "level_m": 1.871,
       "discharge_cms": 0.006,
-      "timestamp": "2026-12-22T07:05:00-06:00",
+      "timestamp": "2026-12-22T16:05:00-06:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.7
     }
   }
 }
