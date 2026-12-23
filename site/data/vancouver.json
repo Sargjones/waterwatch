@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-23T05:13:42.682597+00:00",
+    "generated_utc": "2026-12-23T13:18:09.507003+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -153,9 +153,9 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.163,
-      "discharge_cms": 8.48,
-      "timestamp": "2026-12-22T20:40:00-08:00",
+      "level_m": 1.148,
+      "discharge_cms": 8.11,
+      "timestamp": "2026-12-23T04:40:00-08:00",
       "status": "ok",
       "age_hours": 0.6
     },
@@ -164,22 +164,22 @@
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.012,
-      "discharge_cms": 5.61,
-      "timestamp": "2026-12-22T20:35:00-08:00",
+      "level_m": 1.001,
+      "discharge_cms": 5.28,
+      "timestamp": "2026-12-23T04:35:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.7
     },
     "coquitlam": {
       "station_id": "08MH141",
       "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.752,
-      "discharge_cms": 2.44,
-      "timestamp": "2026-12-22T20:30:00-08:00",
+      "level_m": 1.746,
+      "discharge_cms": 2.36,
+      "timestamp": "2026-12-23T04:30:00-08:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.8
     }
   },
   "reservoirs": {

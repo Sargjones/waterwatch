@@ -7,7 +7,7 @@
     "per_capita_lpd": 340,
     "per_capita_lpd_source": "CRD Water Demand Management: ~340 L/person/day total regional demand (2023); residential ~220",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2026-12-23T05:13:43.156390+00:00",
+    "generated_utc": "2026-12-23T13:18:09.937806+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -99,11 +99,11 @@
       "station_name": "Sooke River below Millar Creek",
       "role": "watershed_inflow",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08HA010_hourly_hydrometric.csv",
-      "level_m": 2.975,
-      "discharge_cms": 47.6,
-      "timestamp": "2026-12-22T20:15:00-08:00",
+      "level_m": 2.955,
+      "discharge_cms": 46.0,
+      "timestamp": "2026-12-23T04:15:00-08:00",
       "status": "ok",
-      "age_hours": 1.0
+      "age_hours": 1.1
     }
   }
 }
