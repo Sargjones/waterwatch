@@ -7,7 +7,7 @@
     "per_capita_lpd": 210,
     "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2026-12-24T13:27:53.118635+00:00",
+    "generated_utc": "2026-12-24T22:34:56.453299+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -116,33 +116,33 @@
       "station_name": "Humber River at Raymore Drive",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
-      "level_m": 2.262,
-      "discharge_cms": 1.57,
-      "timestamp": "2026-12-24T07:40:00-05:00",
+      "level_m": 2.279,
+      "discharge_cms": 1.74,
+      "timestamp": "2026-12-24T16:40:00-05:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 0.9
     },
     "don_river": {
       "station_id": "02HC003",
       "station_name": "Don River at Todmorden",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
-      "level_m": 2.458,
-      "discharge_cms": 12.3,
-      "timestamp": "2026-12-24T07:50:00-05:00",
+      "level_m": 2.468,
+      "discharge_cms": 12.9,
+      "timestamp": "2026-12-24T17:10:00-05:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.4
     },
     "credit_river": {
       "station_id": "02HB008",
       "station_name": "Credit River at Streetsville",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
-      "level_m": 2.254,
-      "discharge_cms": 1.22,
-      "timestamp": "2026-12-24T07:50:00-05:00",
+      "level_m": 2.258,
+      "discharge_cms": null,
+      "timestamp": "2026-12-24T17:25:00-05:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.2
     }
   }
 }
