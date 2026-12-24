@@ -7,7 +7,7 @@
     "per_capita_lpd": 275,
     "per_capita_lpd_source": "Calculated: ~275 ML/day produced (City of Ottawa) / ~1 million people served",
     "dashboard": "waterwatch.criticalto.ca/ottawa",
-    "generated_utc": "2026-12-24T05:20:03.208871+00:00",
+    "generated_utc": "2026-12-24T13:27:53.434151+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -101,22 +101,22 @@
       "station_name": "Ottawa River at Ottawa (Britannia)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02KF005_hourly_hydrometric.csv",
-      "level_m": 58.367,
-      "discharge_cms": 1300.0,
-      "timestamp": "2026-12-23T23:35:00-05:00",
+      "level_m": 58.371,
+      "discharge_cms": 1310.0,
+      "timestamp": "2026-12-24T07:35:00-05:00",
       "status": "ok",
-      "age_hours": 0.8
+      "age_hours": 0.9
     },
     "rideau_river": {
       "station_id": "02LA004",
       "station_name": "Rideau River at Ottawa",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02LA004_hourly_hydrometric.csv",
-      "level_m": 3.373,
-      "discharge_cms": 73.0,
-      "timestamp": "2026-12-23T23:40:00-05:00",
+      "level_m": 3.405,
+      "discharge_cms": 77.4,
+      "timestamp": "2026-12-24T07:40:00-05:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.8
     }
   }
 }
