@@ -7,7 +7,7 @@
     "per_capita_lpd": 220,
     "per_capita_lpd_source": "City of Winnipeg water consumption report: 216\u2013223 L/person/day billed use in recent years",
     "dashboard": "waterwatch.criticalto.ca/winnipeg",
-    "generated_utc": "2026-12-23T22:39:51.455592+00:00",
+    "generated_utc": "2026-12-24T05:20:01.791129+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -98,33 +98,33 @@
       "station_name": "Red River at Emerson (US border crossing)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OG001_hourly_hydrometric.csv",
-      "level_m": 231.019,
-      "discharge_cms": 0.127,
-      "timestamp": "2026-12-23T16:05:00-06:00",
+      "level_m": 231.011,
+      "discharge_cms": 0.114,
+      "timestamp": "2026-12-23T22:05:00-06:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 1.3
     },
     "red_river": {
       "station_id": "05OJ015",
       "station_name": "Red River at James Avenue (level only)",
       "role": "primary_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OJ015_hourly_hydrometric.csv",
-      "level_m": 222.076,
+      "level_m": 222.145,
       "discharge_cms": null,
-      "timestamp": "2026-12-23T15:57:00-06:00",
+      "timestamp": "2026-12-23T21:57:00-06:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 1.4
     },
     "assiniboine": {
       "station_id": "05MJ001",
       "station_name": "Assiniboine River at Headingley",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05MJ001_hourly_hydrometric.csv",
-      "level_m": 232.609,
-      "discharge_cms": 189.0,
-      "timestamp": "2026-12-23T16:00:00-06:00",
+      "level_m": 232.601,
+      "discharge_cms": 188.0,
+      "timestamp": "2026-12-23T22:00:00-06:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 1.3
     }
   }
 }
