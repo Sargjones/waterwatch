@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-24T22:34:45.672545+00:00",
+    "generated_utc": "2026-12-25T05:02:31.148256+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -108,7 +108,7 @@
     "in_season": false,
     "season_note": "Restrictions apply 05-01 to 10-15; next season starts 2027-05-01",
     "next_season_start": "2027-05-01",
-    "days_to_season": 127,
+    "days_to_season": 126,
     "days_remaining": 0
   },
   "snowpack": {
@@ -153,9 +153,9 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.665,
-      "discharge_cms": 29.4,
-      "timestamp": "2026-12-24T14:10:00-08:00",
+      "level_m": 1.569,
+      "discharge_cms": 23.9,
+      "timestamp": "2026-12-24T20:40:00-08:00",
       "status": "ok",
       "age_hours": 0.4
     },
@@ -164,9 +164,9 @@
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.476,
-      "discharge_cms": 26.6,
-      "timestamp": "2026-12-24T14:05:00-08:00",
+      "level_m": 1.401,
+      "discharge_cms": 22.0,
+      "timestamp": "2026-12-24T20:35:00-08:00",
       "status": "ok",
       "age_hours": 0.5
     },
@@ -175,11 +175,11 @@
       "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.916,
-      "discharge_cms": 5.75,
-      "timestamp": "2026-12-24T14:15:00-08:00",
+      "level_m": 1.875,
+      "discharge_cms": 4.75,
+      "timestamp": "2026-12-24T20:30:00-08:00",
       "status": "ok",
-      "age_hours": 0.3
+      "age_hours": 0.5
     }
   },
   "reservoirs": {
