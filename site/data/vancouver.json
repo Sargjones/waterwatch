@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-25T13:16:34.092427+00:00",
+    "generated_utc": "2026-12-25T22:33:59.719762+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -153,33 +153,33 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.61,
-      "discharge_cms": 26.2,
-      "timestamp": "2026-12-25T04:40:00-08:00",
+      "level_m": 1.689,
+      "discharge_cms": 30.9,
+      "timestamp": "2026-12-25T14:10:00-08:00",
       "status": "ok",
-      "age_hours": 0.6
+      "age_hours": 0.4
     },
     "seymour": {
       "station_id": "08GA030",
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.492,
-      "discharge_cms": 27.6,
-      "timestamp": "2026-12-25T04:35:00-08:00",
+      "level_m": 1.532,
+      "discharge_cms": 30.4,
+      "timestamp": "2026-12-25T14:05:00-08:00",
       "status": "ok",
-      "age_hours": 0.7
+      "age_hours": 0.5
     },
     "coquitlam": {
       "station_id": "08MH141",
       "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.875,
-      "discharge_cms": 4.75,
-      "timestamp": "2026-12-24T23:15:00-08:00",
+      "level_m": 1.909,
+      "discharge_cms": 5.57,
+      "timestamp": "2026-12-25T14:00:00-08:00",
       "status": "ok",
-      "age_hours": 6.0
+      "age_hours": 0.6
     }
   },
   "reservoirs": {
