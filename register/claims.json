@@ -127,12 +127,12 @@
           "value": "No",
           "unit": "yes/no",
           "as_of": "2021",
-          "source": "CBC News",
-          "url": "https://www.cbc.ca/1.6221674",
-          "rating": "Established reporting",
+          "source": "Metro Vancouver, Water Committee, June 2021",
+          "url": "https://metrovancouver.org/boards/Water/WAT_2021-June-10_AGE.pdf",
+          "rating": "Primary",
           "status": "Verified",
           "notes": "",
-          "checked_on": "2026-12-19",
+          "checked_on": "2026-12-27",
           "checked_figure": "False"
         },
         "treatment.fluoride_note": {
@@ -992,6 +992,54 @@
           "notes": "Was described as an \"upgrade\"; it is a new plant.",
           "checked_on": "2026-12-19",
           "checked_figure": "Raw sewage was discharged to the ocean until the McLoughlin Point plant opened on Dec 15, 2020"
+        },
+        "restriction.season_start": {
+          "unit": "text",
+          "rating": "Primary",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+          "value": "05-01",
+          "source": "CRD, regional watering schedule",
+          "as_of": "2026",
+          "notes": "The site said Victoria had no restrictions. Stage 1 runs every summer.",
+          "checked_figure": "05-01"
+        },
+        "restriction.season_end": {
+          "unit": "text",
+          "rating": "Primary",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+          "value": "09-30",
+          "source": "CRD, regional watering schedule",
+          "as_of": "2026",
+          "checked_figure": "09-30",
+          "notes": ""
+        },
+        "restriction.stage": {
+          "unit": "text",
+          "rating": "Primary",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "url": "https://www.crd.ca/node/8887",
+          "value": 1,
+          "source": "CRD, water distribution page",
+          "as_of": "2026",
+          "checked_figure": "1",
+          "notes": ""
+        },
+        "restriction.stage_label": {
+          "unit": "text",
+          "rating": "Primary",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+          "value": "Stage 1 in season",
+          "source": "CRD, regional watering schedule",
+          "as_of": "2026",
+          "checked_figure": "Stage 1",
+          "notes": ""
         }
       },
       "page_only": [
@@ -1259,16 +1307,16 @@
           "checked_figure": "2026: above normal (Alberta Water Supply Outlook, April 2026)"
         },
         "risk.single_point_of_failure": {
-          "value": "Bearspaw South Feeder Main; replacement entering service Dec 2026",
+          "value": "New steel main in service since December 19, 2026",
           "unit": "text",
-          "as_of": "Dec 2026",
+          "as_of": "Dec 21, 2026",
           "source": "City of Calgary, replacement project",
-          "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html?ivpg=2",
+          "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html",
           "rating": "Primary",
           "status": "Corrected",
-          "notes": "Page said replacement was under construction.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Bearspaw South Feeder Main (PCCP, 1970s) — failed June 2024 and Dec 30, 2025; reinforced spring 2026. Parallel steel replacement built and connected Nov–Dec 2026, entering service December 2026."
+          "notes": "Was \"entering service\".",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Bearspaw South Feeder Main (PCCP, 1970s) — failed June 2024 and Dec 30, 2025; reinforced spring 2026. Parallel steel replacement in service since December 19, 2026."
         },
         "risk.climate_note": {
           "value": "Five rounds of restrictions since June 2024",
@@ -1633,6 +1681,19 @@
           "status": "Corrected",
           "notes": "One card on the old page said 1,070.",
           "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Page only",
+          "claim": "Water supply alert",
+          "value": "June 21 to 22, 2026",
+          "unit": "",
+          "as_of": "Jun 2026",
+          "source": "Alberta Emergency Alert, City of Edmonton",
+          "url": "https://www.alberta.ca/aea/cap/2026/06/21/2026-06-21T20_55_01-06_00=CityofEdmonton=A01080BE-3A91-495E-BC2F-6EE98CF39AB6.htm",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -1761,14 +1822,14 @@
         "restriction.note": {
           "value": "10-year agreement to 2030",
           "unit": "text",
-          "as_of": "2026",
-          "source": "EPCOR, Canmore",
-          "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+          "as_of": "2023",
+          "source": "EPCOR media release",
+          "url": "https://www.epcor.com/content/epcor/home/ca/en/news/media-releases/2023-05-09-mandatory-non-essential-water-use-ban-for-town-of-canmore.html",
           "rating": "Primary",
-          "status": "Verified",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban in May 2023."
+          "status": "Corrected",
+          "notes": "Ban dates corrected: June 9 to 14, 2023, not May. EPCOR's web address says 05-09, but the release is dated June 9.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban from June 9 to 14, 2023."
         },
         "watershed_context.agreement_expires": {
           "value": 2030,
@@ -1881,20 +1942,20 @@
           "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
           "rating": "Primary",
           "status": "Corrected",
-          "notes": "Was \"Regina and Saskatoon (~500,000)\".",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 260,000 people). Capacity shown is total lake volume (not yet sourced)."
+          "notes": "Was \"Regina and Saskatoon (~500,000)\". Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 300,000 people)."
         },
         "treatment.plants[Buffalo Pound WTP].capacity_ml_day": {
           "value": 205,
           "unit": "ML/day",
-          "as_of": "2022",
-          "source": "Global News",
-          "url": "https://globalnews.ca/news/8999431/buffalo-pound-water-plant-renewal-project-officially-underway",
-          "rating": "Established reporting",
-          "status": "Corrected",
-          "notes": "Was 230. Renewal raises it to 250.",
-          "checked_on": "2026-12-19",
+          "as_of": "Oct 2026",
+          "source": "Buffalo Pound corporation report to Regina council",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Rises to 250 ML/day.",
+          "checked_on": "2026-12-27",
           "checked_figure": "205"
         },
         "treatment.plants[Buffalo Pound WTP].process": {
@@ -1910,15 +1971,15 @@
           "checked_figure": "rated 205 ML/day; renewal (begun July 2022) raises it to 250 ML/day and adds year-round taste and odour treatment"
         },
         "treatment.fluoridation": {
-          "value": "No (approved for 2026)",
+          "value": "No (planned for 2027)",
           "unit": "yes/no",
-          "as_of": "2024",
-          "source": "City of Regina, 2024 Drinking Water Quality Report",
-          "url": "https://www.regina.ca/export/sites/Regina.ca/home-property/water/.galleries/pdfs/2024-Drinking-Water-Quality-Report.pdf",
-          "rating": "Primary",
+          "as_of": "Mar 2026",
+          "source": "CBC News, quoting the plant",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/regina-water-fluoridation-delayed-2027-9.7115095",
+          "rating": "Established reporting",
           "status": "Corrected",
-          "notes": "Was \"Yes\". Council upheld fluoridation for 2026 (CBC); start not yet confirmed.",
-          "checked_on": "2026-12-19",
+          "notes": "Was \"approved for 2026\".",
+          "checked_on": "2026-12-27",
           "checked_figure": "False"
         },
         "treatment.data_note": {
@@ -1929,9 +1990,9 @@
           "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
           "rating": "Primary",
           "status": "Corrected",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it for 2026; start not yet confirmed."
+          "notes": "Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it (2025); now expected in mid to late 2027."
         },
         "risk.single_point_of_failure": {
           "value": "Sole plant for Regina and Moose Jaw; two 57 km pipelines",
@@ -1941,9 +2002,9 @@
           "url": "https://globalnews.ca/news/64730/buffalo-pound-water-treatment-plant",
           "rating": "Established reporting",
           "status": "Corrected",
-          "notes": "Was \"sole plant for Regina and Saskatoon\".",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 260,000 people). Two 57 km pipelines connect it to Regina."
+          "notes": "Was \"sole plant for Regina and Saskatoon\". Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 300,000 people). Two 57 km pipelines connect it to Regina."
         },
         "use.data_note": {
           "value": "29.4 billion L bought in 2025, plus 714 million L of well water",
@@ -1956,6 +2017,18 @@
           "notes": "Sector split (60/20/20) removed: no source found.",
           "checked_on": "2026-12-19",
           "checked_figure": "Sector split not yet sourced. 2025: 29.4 billion L bought from Buffalo Pound plus 714 million L of well water."
+        },
+        "meta.population_served": {
+          "unit": "people",
+          "rating": "Primary",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+          "value": 300000,
+          "source": "Buffalo Pound corporation report to Regina council",
+          "as_of": "Oct 2026",
+          "notes": "People supplied by the plant: Regina, Moose Jaw and area. Was 250,000.",
+          "checked_figure": "300000"
         }
       },
       "page_only": [
@@ -2346,16 +2419,16 @@
           "checked_figure": "City of Toronto (Toronto Water)"
         },
         "meta.population_served": {
-          "value": 3600000,
+          "value": 4000000,
           "unit": "people",
-          "as_of": "c. 2021",
-          "source": "CTV News Toronto",
-          "url": "https://toronto.ctvnews.ca/toronto-pipes-waste-more-than-15-000-olympic-pools-of-water-per-year-study-1.5470879?cache=yes",
-          "rating": "Established reporting",
-          "status": "Verified",
-          "notes": "Toronto and southern York Region. City's own 2016 figure was 3.4 million.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "3600000"
+          "as_of": "2025",
+          "source": "City of Toronto, 2025 budget, Toronto Water",
+          "url": "https://www.toronto.ca/wp-content/uploads/2025/04/8dab-2025-Public-Book-TW-V1.pdf",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was 3.6 million from CTV. The City counts residents and businesses in Toronto and parts of York and Peel, for drinking water and wastewater together.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "4000000"
         },
         "meta.per_capita_lpd": {
           "value": 210,
@@ -2408,13 +2481,13 @@
         "storage.reservoirs.lake_ontario.max_dam3": {
           "value": 1639000000,
           "unit": "dam³",
-          "as_of": "2014",
-          "source": "Global News (~1,640 km³)",
-          "url": "https://globalnews.ca/news/1672371/how-much-water-does-toronto-use-each-day",
-          "rating": "Established reporting",
+          "as_of": "2026",
+          "source": "Government of Canada, Great Lakes maps",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/great-lakes-protection/maps.html",
+          "rating": "Primary",
           "status": "Verified",
           "notes": "1,639 km³ = 1,639,000,000 dam³.",
-          "checked_on": "2026-12-19",
+          "checked_on": "2026-12-27",
           "checked_figure": "1639000000"
         },
         "treatment.plants[R.C. Harris WTP].capacity_ml_day": {

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28",
+ "built": "2026-12-27",
  "statuses": [
   "Verified",
   "Corrected",
@@ -31,14 +31,14 @@
   {
    "city": "victoria",
    "name": "Victoria",
-   "claims": 42,
+   "claims": 44,
    "Verified": 5,
-   "Corrected": 17,
+   "Corrected": 21,
    "Removed": 4,
    "Unsourced": 1,
    "Assessment": 4,
    "Needs re-check": 0,
-   "Not yet checked": 11
+   "Not yet checked": 9
   },
   {
    "city": "calgary",
@@ -55,8 +55,8 @@
   {
    "city": "edmonton",
    "name": "Edmonton",
-   "claims": 40,
-   "Verified": 4,
+   "claims": 41,
+   "Verified": 5,
    "Corrected": 18,
    "Removed": 3,
    "Unsourced": 0,
@@ -68,8 +68,8 @@
    "city": "canmore",
    "name": "Canmore",
    "claims": 37,
-   "Verified": 6,
-   "Corrected": 12,
+   "Verified": 5,
+   "Corrected": 13,
    "Removed": 0,
    "Unsourced": 0,
    "Assessment": 5,
@@ -79,14 +79,14 @@
   {
    "city": "regina",
    "name": "Regina",
-   "claims": 38,
-   "Verified": 2,
+   "claims": 36,
+   "Verified": 3,
    "Corrected": 9,
    "Removed": 5,
    "Unsourced": 0,
    "Assessment": 4,
    "Needs re-check": 0,
-   "Not yet checked": 18
+   "Not yet checked": 15
   },
   {
    "city": "winnipeg",
@@ -104,8 +104,8 @@
    "city": "toronto",
    "name": "Toronto",
    "claims": 48,
-   "Verified": 9,
-   "Corrected": 15,
+   "Verified": 8,
+   "Corrected": 16,
    "Removed": 8,
    "Unsourced": 1,
    "Assessment": 3,
@@ -329,12 +329,12 @@
      "value": "No",
      "unit": "yes/no",
      "as_of": "2021",
-     "source": "CBC News",
-     "url": "https://www.cbc.ca/1.6221674",
-     "rating": "Established reporting",
+     "source": "Metro Vancouver, Water Committee, June 2021",
+     "url": "https://metrovancouver.org/boards/Water/WAT_2021-June-10_AGE.pdf",
+     "rating": "Primary",
      "status": "Verified",
      "notes": "",
-     "checked_on": "2026-12-19"
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Treatment",
@@ -1266,29 +1266,55 @@
     },
     {
      "section": "Restrictions",
-     "claim": "stage",
-     "value": 0,
-     "unit": "",
-     "as_of": "",
-     "source": "",
-     "url": "",
-     "rating": "Unverified",
-     "status": "Not yet checked",
+     "claim": "season start",
+     "value": "05-01",
+     "unit": "text",
+     "as_of": "2026",
+     "source": "CRD, regional watering schedule",
+     "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+     "rating": "Primary",
+     "status": "Corrected",
+     "notes": "The site said Victoria had no restrictions. Stage 1 runs every summer.",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "section": "Restrictions",
+     "claim": "season end",
+     "value": "09-30",
+     "unit": "text",
+     "as_of": "2026",
+     "source": "CRD, regional watering schedule",
+     "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+     "rating": "Primary",
+     "status": "Corrected",
      "notes": "",
-     "checked_on": ""
+     "checked_on": "2026-12-27"
+    },
+    {
+     "section": "Restrictions",
+     "claim": "stage",
+     "value": 1,
+     "unit": "text",
+     "as_of": "2026",
+     "source": "CRD, water distribution page",
+     "url": "https://www.crd.ca/node/8887",
+     "rating": "Primary",
+     "status": "Corrected",
+     "notes": "",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Restrictions",
      "claim": "stage label",
-     "value": "No active restrictions",
+     "value": "Stage 1 in season",
      "unit": "text",
-     "as_of": "",
-     "source": "",
-     "url": "",
-     "rating": "Unverified",
-     "status": "Not yet checked",
+     "as_of": "2026",
+     "source": "CRD, regional watering schedule",
+     "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+     "rating": "Primary",
+     "status": "Corrected",
      "notes": "",
-     "checked_on": ""
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Snowpack",
@@ -1922,15 +1948,15 @@
     {
      "section": "Risk",
      "claim": "single point of failure",
-     "value": "Bearspaw South Feeder Main; replacement entering service Dec 2026",
+     "value": "New steel main in service since December 19, 2026",
      "unit": "text",
-     "as_of": "Dec 2026",
+     "as_of": "Dec 21, 2026",
      "source": "City of Calgary, replacement project",
-     "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html?ivpg=2",
+     "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html",
      "rating": "Primary",
      "status": "Corrected",
-     "notes": "Page said replacement was under construction.",
-     "checked_on": "2026-12-19"
+     "notes": "Was \"entering service\".",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Risk",
@@ -2586,6 +2612,19 @@
      "unit": "ML/day",
      "rating": "Primary",
      "status": "Corrected"
+    },
+    {
+     "as_of": "Jun 2026",
+     "source": "Alberta Emergency Alert, City of Edmonton",
+     "url": "https://www.alberta.ca/aea/cap/2026/06/21/2026-06-21T20_55_01-06_00=CityofEdmonton=A01080BE-3A91-495E-BC2F-6EE98CF39AB6.htm",
+     "notes": "",
+     "checked_on": "2026-12-27",
+     "section": "Page only",
+     "claim": "Water supply alert",
+     "value": "June 21 to 22, 2026",
+     "unit": "",
+     "rating": "Primary",
+     "status": "Verified"
     }
    ]
   },
@@ -2818,13 +2857,13 @@
      "claim": "note",
      "value": "10-year agreement to 2030",
      "unit": "text",
-     "as_of": "2026",
-     "source": "EPCOR, Canmore",
-     "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/canmore.html",
+     "as_of": "2023",
+     "source": "EPCOR media release",
+     "url": "https://www.epcor.com/content/epcor/home/ca/en/news/media-releases/2023-05-09-mandatory-non-essential-water-use-ban-for-town-of-canmore.html",
      "rating": "Primary",
-     "status": "Verified",
-     "notes": "",
-     "checked_on": "2026-12-19"
+     "status": "Corrected",
+     "notes": "Ban dates corrected: June 9 to 14, 2023, not May. EPCOR's web address says 05-09, but the release is dated June 9.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Snowpack",
@@ -3094,15 +3133,15 @@
     {
      "section": "System",
      "claim": "population served",
-     "value": 250000,
+     "value": 300000,
      "unit": "people",
-     "as_of": "",
-     "source": "",
-     "url": "",
-     "rating": "Unverified",
-     "status": "Not yet checked",
-     "notes": "",
-     "checked_on": ""
+     "as_of": "Oct 2026",
+     "source": "Buffalo Pound corporation report to Regina council",
+     "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+     "rating": "Primary",
+     "status": "Corrected",
+     "notes": "People supplied by the plant: Regina, Moose Jaw and area. Was 250,000.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Source water",
@@ -3184,32 +3223,6 @@
     },
     {
      "section": "Storage",
-     "claim": "per capita dam3",
-     "value": 0.448,
-     "unit": "dam³",
-     "as_of": "",
-     "source": "",
-     "url": "",
-     "rating": "Unverified",
-     "status": "Not yet checked",
-     "notes": "",
-     "checked_on": ""
-    },
-    {
-     "section": "Storage",
-     "claim": "per capita dam3 note",
-     "value": "Lake volume / Regina population (both figures not yet sourced)",
-     "unit": "dam³",
-     "as_of": "",
-     "source": "",
-     "url": "",
-     "rating": "Unverified",
-     "status": "Not yet checked",
-     "notes": "",
-     "checked_on": ""
-    },
-    {
-     "section": "Storage",
      "claim": "data note",
      "value": "Serves Regina, Moose Jaw and area: >260,000 people",
      "unit": "people",
@@ -3218,21 +3231,21 @@
      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
      "rating": "Primary",
      "status": "Corrected",
-     "notes": "Was \"Regina and Saskatoon (~500,000)\".",
-     "checked_on": "2026-12-19"
+     "notes": "Was \"Regina and Saskatoon (~500,000)\". Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Treatment",
      "claim": "plants[Buffalo Pound WTP] › capacity ml day",
      "value": 205,
      "unit": "ML/day",
-     "as_of": "2022",
-     "source": "Global News",
-     "url": "https://globalnews.ca/news/8999431/buffalo-pound-water-plant-renewal-project-officially-underway",
-     "rating": "Established reporting",
-     "status": "Corrected",
-     "notes": "Was 230. Renewal raises it to 250.",
-     "checked_on": "2026-12-19"
+     "as_of": "Oct 2026",
+     "source": "Buffalo Pound corporation report to Regina council",
+     "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+     "rating": "Primary",
+     "status": "Verified",
+     "notes": "Rises to 250 ML/day.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Treatment",
@@ -3250,15 +3263,15 @@
     {
      "section": "Treatment",
      "claim": "fluoridation",
-     "value": "No (approved for 2026)",
+     "value": "No (planned for 2027)",
      "unit": "yes/no",
-     "as_of": "2024",
-     "source": "City of Regina, 2024 Drinking Water Quality Report",
-     "url": "https://www.regina.ca/export/sites/Regina.ca/home-property/water/.galleries/pdfs/2024-Drinking-Water-Quality-Report.pdf",
-     "rating": "Primary",
+     "as_of": "Mar 2026",
+     "source": "CBC News, quoting the plant",
+     "url": "https://www.cbc.ca/news/canada/saskatchewan/regina-water-fluoridation-delayed-2027-9.7115095",
+     "rating": "Established reporting",
      "status": "Corrected",
-     "notes": "Was \"Yes\". Council upheld fluoridation for 2026 (CBC); start not yet confirmed.",
-     "checked_on": "2026-12-19"
+     "notes": "Was \"approved for 2026\".",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Treatment",
@@ -3270,8 +3283,8 @@
      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
      "rating": "Primary",
      "status": "Corrected",
-     "notes": "",
-     "checked_on": "2026-12-19"
+     "notes": "Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Restrictions",
@@ -3387,8 +3400,8 @@
      "url": "https://globalnews.ca/news/64730/buffalo-pound-water-treatment-plant",
      "rating": "Established reporting",
      "status": "Corrected",
-     "notes": "Was \"sole plant for Regina and Saskatoon\".",
-     "checked_on": "2026-12-19"
+     "notes": "Was \"sole plant for Regina and Saskatoon\". Updated December 2026: more than 300,000 people served; fluoride now expected in 2027.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Risk",
@@ -4118,15 +4131,15 @@
     {
      "section": "System",
      "claim": "population served",
-     "value": 3600000,
+     "value": 4000000,
      "unit": "people",
-     "as_of": "c. 2021",
-     "source": "CTV News Toronto",
-     "url": "https://toronto.ctvnews.ca/toronto-pipes-waste-more-than-15-000-olympic-pools-of-water-per-year-study-1.5470879?cache=yes",
-     "rating": "Established reporting",
-     "status": "Verified",
-     "notes": "Toronto and southern York Region. City's own 2016 figure was 3.4 million.",
-     "checked_on": "2026-12-19"
+     "as_of": "2025",
+     "source": "City of Toronto, 2025 budget, Toronto Water",
+     "url": "https://www.toronto.ca/wp-content/uploads/2025/04/8dab-2025-Public-Book-TW-V1.pdf",
+     "rating": "Primary",
+     "status": "Corrected",
+     "notes": "Was 3.6 million from CTV. The City counts residents and businesses in Toronto and parts of York and Peel, for drinking water and wastewater together.",
+     "checked_on": "2026-12-27"
     },
     {
      "section": "System",
@@ -4237,13 +4250,13 @@
      "claim": "reservoirs › lake ontario › max dam3",
      "value": 1639000000,
      "unit": "dam³",
-     "as_of": "2014",
-     "source": "Global News (~1,640 km³)",
-     "url": "https://globalnews.ca/news/1672371/how-much-water-does-toronto-use-each-day",
-     "rating": "Established reporting",
+     "as_of": "2026",
+     "source": "Government of Canada, Great Lakes maps",
+     "url": "https://www.canada.ca/en/environment-climate-change/services/great-lakes-protection/maps.html",
+     "rating": "Primary",
      "status": "Verified",
      "notes": "1,639 km³ = 1,639,000,000 dam³.",
-     "checked_on": "2026-12-19"
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Storage",

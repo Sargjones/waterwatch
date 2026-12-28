@@ -59,11 +59,11 @@
     },
     {
       "figure": "Population served",
-      "value": "~3.6 million (Toronto and southern York Region)",
-      "source": "CTV News Toronto",
-      "url": "https://toronto.ctvnews.ca/toronto-pipes-waste-more-than-15-000-olympic-pools-of-water-per-year-study-1.5470879?cache=yes",
-      "as_of": "c. 2021",
-      "tier": "reporting"
+      "value": "About 4 million residents and businesses in Toronto and parts of York and Peel",
+      "source": "City of Toronto, 2025 budget, Toronto Water",
+      "url": "https://www.toronto.ca/wp-content/uploads/2025/04/8dab-2025-Public-Book-TW-V1.pdf",
+      "as_of": "2025",
+      "tier": "primary"
     },
     {
       "figure": "Outdoor watering rules",
@@ -76,10 +76,10 @@
     {
       "figure": "Lake Ontario volume",
       "value": "~1,640 km³",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/1672371/how-much-water-does-toronto-use-each-day",
-      "as_of": "2014",
-      "tier": "reporting"
+      "source": "Government of Canada, Great Lakes maps",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/great-lakes-protection/maps.html",
+      "as_of": "2026",
+      "tier": "primary"
     },
     {
       "figure": "Lake Ontario regulation",
@@ -173,11 +173,11 @@
     },
     {
       "figure": "Fluoridation",
-      "value": "Never added",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/1.6221674",
+      "value": "Not added",
+      "source": "Metro Vancouver, Water Committee, June 2021",
+      "url": "https://metrovancouver.org/boards/Water/WAT_2021-June-10_AGE.pdf",
       "as_of": "2021",
-      "tier": "reporting"
+      "tier": "primary"
     },
     {
       "figure": "Snowpack, April 1, 2026",
@@ -481,18 +481,18 @@
     },
     {
       "figure": "Restrictions",
-      "value": "Stage 4 from Nov 4, 2026; lifted December 2026",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+      "value": "Stage 4 from November 4 to December 10, 2026",
+      "source": "CTV News, quoting the City",
+      "url": "https://www.ctvnews.ca/calgary/article/calgary-lifts-stage-4-water-restrictions-after-more-than-a-month/",
       "as_of": "Dec 2026",
       "tier": "reporting"
     },
     {
       "figure": "Feeder main replacement",
-      "value": "Parallel steel main, entering service Dec 2026",
+      "value": "New steel main in service December 19, 2026",
       "source": "City of Calgary, replacement project",
-      "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html?ivpg=2",
-      "as_of": "2026",
+      "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/replacement-project.html",
+      "as_of": "Dec 21, 2026",
       "tier": "primary"
     },
     {
@@ -602,6 +602,14 @@
       "tier": "primary"
     },
     {
+      "figure": "Watering rules",
+      "value": "Stage 1 every year, May 1 to September 30",
+      "source": "CRD, regional watering schedule",
+      "url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
       "figure": "River flows",
       "value": "Live",
       "source": "Environment and Climate Change Canada",
@@ -708,6 +716,22 @@
       "tier": "primary"
     },
     {
+      "figure": "Restrictions now",
+      "value": "None",
+      "source": "EPCOR, water restrictions",
+      "url": "https://www.epcor.com/ca/en/ab/edmonton/conservation/water-restrictions.html",
+      "as_of": "Nov 2026",
+      "tier": "primary"
+    },
+    {
+      "figure": "Water supply alert",
+      "value": "June 21 to 22, 2026",
+      "source": "Alberta Emergency Alert, City of Edmonton",
+      "url": "https://www.alberta.ca/aea/cap/2026/06/21/2026-06-21T20_55_01-06_00=CityofEdmonton=A01080BE-3A91-495E-BC2F-6EE98CF39AB6.htm",
+      "as_of": "Jun 2026",
+      "tier": "primary"
+    },
+    {
       "figure": "River flows",
       "value": "Live",
       "source": "Environment and Climate Change Canada",
@@ -783,7 +807,7 @@
     },
     {
       "figure": "Shoal Lake 40 water advisory",
-      "value": "1997–2021",
+      "value": "February 1997 to fall 2021",
       "source": "CBC News",
       "url": "https://www.cbc.ca/lite/story/1.6176167",
       "as_of": "2021",
@@ -865,10 +889,10 @@
     },
     {
       "figure": "Water use ban",
-      "value": "Mandatory non-essential use ban, May 2023",
+      "value": "June 9 to 14, 2023",
       "source": "EPCOR media release",
-      "url": "https://www.epcor.com/ca/en/news/media-releases/2023-05-09-mandatory-non-essential-water-use-ban-for-town-of-canmore.html",
-      "as_of": "2023",
+      "url": "https://www.epcor.com/content/epcor/home/ca/en/news/media-releases/2023-05-09-mandatory-non-essential-water-use-ban-for-town-of-canmore.html",
+      "as_of": "Jun 2023",
       "tier": "primary"
     },
     {
@@ -899,10 +923,10 @@
   "regina": [
     {
       "figure": "Buffalo Pound plant",
-      "value": "Serves Regina, Moose Jaw and area: more than 260,000 people; commissioned 1955",
-      "source": "Government of Saskatchewan",
-      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
-      "as_of": "2021",
+      "value": "Supplies more than 300,000 people; about 90 ML/day on average",
+      "source": "Buffalo Pound corporation report to Regina council",
+      "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+      "as_of": "Oct 2026",
       "tier": "primary"
     },
     {
@@ -916,10 +940,10 @@
     {
       "figure": "Capacity",
       "value": "205 ML/day; 250 after renewal",
-      "source": "Global News",
-      "url": "https://globalnews.ca/news/8999431/buffalo-pound-water-plant-renewal-project-officially-underway",
-      "as_of": "2022",
-      "tier": "reporting"
+      "source": "Buffalo Pound corporation report to Regina council",
+      "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+      "as_of": "Oct 2026",
+      "tier": "primary"
     },
     {
       "figure": "Renewal",
@@ -947,19 +971,27 @@
     },
     {
       "figure": "Fluoride",
-      "value": "Not added (2024); council upheld plan for 2026",
+      "value": "Not added (2024)",
       "source": "City of Regina, 2024 water quality report",
       "url": "https://www.regina.ca/export/sites/Regina.ca/home-property/water/.galleries/pdfs/2024-Drinking-Water-Quality-Report.pdf",
       "as_of": "2024",
       "tier": "primary"
     },
     {
-      "figure": "Fluoride decision",
-      "value": "Motion to postpone defeated",
-      "source": "CBC News",
-      "url": "https://amp.cbc.ca/news/canada/saskatchewan/regina-fluoride-water-vote-1.7525177",
-      "as_of": "2025",
+      "figure": "Fluoride start date",
+      "value": "Mid to late 2027",
+      "source": "CBC News, quoting the plant",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/regina-water-fluoridation-delayed-2027-9.7115095",
+      "as_of": "Mar 2026",
       "tier": "reporting"
+    },
+    {
+      "figure": "Plant opened",
+      "value": "1955",
+      "source": "Government of Saskatchewan",
+      "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
+      "as_of": "2021",
+      "tier": "primary"
     },
     {
       "figure": "River flows",

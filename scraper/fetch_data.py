@@ -217,16 +217,18 @@ VICTORIA = {
     },
     "restriction": {
         "system": "formal",
-        "system_url": "https://www.crd.bc.ca/service/drinking-water/water-conservation/watering-restrictions",
-        "stage": 0,
-        "stage_label": "No active restrictions",
+        "system_url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+        "season_start": "05-01",
+        "season_end": "09-30",
+        "stage": 1,
+        "stage_label": "Stage 1",
         "start_date": None,
         "end_date": None,
         "fine_cad": None,
         "prohibitions": [],
         "permitted": [],
-        "last_verified": "2026-06-08",
-        "hypothesized_triggers": "CRD activates Stage 1 when reservoir approaches ~70% of capacity heading into summer",
+        "last_verified": "2026-12-27",
+        "hypothesized_triggers": "Stage 1 runs May 1 to September 30 every year under CRD Bylaw 4099",
     },
     "snowpack": {
         "pct_of_normal": None,
@@ -334,7 +336,7 @@ CALGARY = {
     "risk": {
         "wfi_risk": "low",
         "infrastructure_risk": "high",
-        "single_point_of_failure": "Bearspaw South Feeder Main (PCCP, 1970s) — failed June 2024 and Dec 30, 2025; reinforced spring 2026. Parallel steel replacement built and connected Nov–Dec 2026, entering service December 2026.",
+        "single_point_of_failure": "Bearspaw South Feeder Main (PCCP, 1970s) — failed June 2024 and Dec 30, 2025; reinforced spring 2026. Parallel steel replacement in service since December 19, 2026.",
         "groundwater_dependency": False,
         "climate_note": "Infrastructure risk dominates. Five rounds of water restrictions since June 2024 were tied to the Bearspaw South Feeder Main.",
     },
@@ -412,7 +414,7 @@ EDMONTON = {
         "fine_cad": None,
         "prohibitions": [],
         "permitted": [],
-        "last_verified": "2026-06-08",
+        "last_verified": "2026-11-26",
         "hypothesized_triggers": "EPCOR issues conservation advisories during low-flow events or upstream contamination. No formal staged bylaw.",
     },
     "snowpack": {
@@ -503,7 +505,7 @@ CANMORE = {
         "prohibitions": [],
         "permitted": [],
         "last_verified": "2026-06-08",
-        "note": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban in May 2023.",
+        "note": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban from June 9 to 14, 2023.",
     },
     "snowpack": {
         "pct_of_normal": None,
@@ -553,7 +555,7 @@ REGINA = {
         "city": "Regina",
         "province": "SK",
         "operator": "City of Regina (water bought from the Buffalo Pound Water Treatment Corporation, owned by Regina and Moose Jaw)",
-        "population_served": 250000,
+        "population_served": 300000,
         "per_capita_lpd": None,
         "per_capita_lpd_source": "Not yet sourced. Regina bought 29.4 billion L from Buffalo Pound in 2025 (~80 ML/day).",
         "dashboard": "waterwatch.criticalto.ca/regina",
@@ -578,9 +580,9 @@ REGINA = {
                 "data_note": "Natural lake used as source reservoir. Levels not published in WSC real-time network.",
             },
         },
-        "per_capita_dam3": 0.448,
-        "per_capita_dam3_note": "Lake volume / Regina population (both figures not yet sourced)",
-        "data_note": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 260,000 people). Capacity shown is total lake volume (not yet sourced).",
+        "per_capita_dam3": None,
+        "per_capita_dam3_note": None,
+        "data_note": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 300,000 people).",
         "last_updated": None,
     },
     "treatment": {
@@ -589,7 +591,7 @@ REGINA = {
         ],
         "fluoridation": False,
         "fluoride_note": None,
-        "data_note": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it for 2026; start not yet confirmed.",
+        "data_note": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it (2025); now expected in mid to late 2027.",
     },
     "restriction": {
         "system": "informal",
@@ -614,7 +616,7 @@ REGINA = {
     "risk": {
         "wfi_risk": "low",
         "infrastructure_risk": "moderate",
-        "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 260,000 people). Two 57 km pipelines connect it to Regina.",
+        "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 300,000 people). Two 57 km pipelines connect it to Regina.",
         "groundwater_dependency": False,
         "climate_note": "Buffalo Pound Lake experiences recurring blue-green algae (cyanobacteria) blooms driven by agricultural nutrient loading from the Qu'Appelle watershed. Blooms require activated carbon treatment and can stress plant capacity.",
     },
@@ -731,7 +733,7 @@ TORONTO = {
         "city": "Toronto",
         "province": "ON",
         "operator": "City of Toronto (Toronto Water)",
-        "population_served": 3600000,
+        "population_served": 4000000,
         "per_capita_lpd": 210,
         "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
         "dashboard": "waterwatch.criticalto.ca/toronto",
@@ -1146,7 +1148,7 @@ def fetch_glenmore() -> dict:
     storage = int(storage_raw.replace(',', '')) if storage_raw and storage_raw != '-' else None
     max_s   = int(max_raw.replace(',', ''))     if max_raw     and max_raw     != '-' else None
 
-    pct_pat    = re.compile(r'(?:(?:\d+%|-)\n){%d}' % n, re.MULTILINE)
+    pct_pat    = re.compile(r'(?:(?:\d+%%|-)\n){%d}' % n, re.MULTILINE)
     pct_blocks = list(pct_pat.finditer(after_ids))
     pct_raw    = get_nth(pct_blocks[0].group(), pos) if pct_blocks else None
     pct        = int(pct_raw.replace('%', '')) if pct_raw and pct_raw != '-' else None
@@ -1157,6 +1159,12 @@ def fetch_glenmore() -> dict:
 
     dates = re.findall(r'\d{4}-\d{2}-\d{2}', text)
     date  = dates[0] if dates else None
+
+    # The PDF text is a list of columns, so one shifted row would give us another reservoir's numbers.
+    # Glenmore holds about 23,500 dam3 when full. If the figures do not fit that, show nothing.
+    if storage is None or not max_s or abs(max_s - 23502) > 1200 or not 0 <= storage <= max_s * 1.1:
+        return {"status": f"does_not_fit_glenmore (storage={storage}, max={max_s})"}
+    pct = round(storage / max_s * 100)
 
     if storage is None and pct is None:
         print(f"    [Glenmore] WARNING: parsed None values — falling back to HTML scrape")
