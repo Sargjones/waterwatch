@@ -3,11 +3,11 @@
     "city": "Winnipeg",
     "province": "MB",
     "operator": "City of Winnipeg Water and Waste Department",
-    "population_served": 800000,
+    "population_served": null,
     "per_capita_lpd": 220,
     "per_capita_lpd_source": "City of Winnipeg water consumption report: 216\u2013223 L/person/day billed use in recent years",
     "dashboard": "waterwatch.criticalto.ca/winnipeg",
-    "generated_utc": "2026-12-28T01:43:06.795447+00:00",
+    "generated_utc": "2026-12-28T05:17:00.807849+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -18,14 +18,14 @@
     "primary": "Shoal Lake (Lake of the Woods), Ontario/Manitoba border \u2014 conveyed 135 km by gravity to the Deacon reservoirs via the Greater Winnipeg Water District Aqueduct",
     "watershed_protected": true,
     "wfi_risk": "low",
-    "wfi_note": "Boreal Shield source watershed; low wildfire transmission risk to intake"
+    "wfi_note": null
   },
   "storage": {
     "reservoirs": {
       "shoal_lake": {
         "name": "Shoal Lake (natural lake)",
         "max_dam3": null,
-        "data_note": "Shoal Lake is a large natural lake \u2014 capacity effectively unlimited relative to Winnipeg's demand. Real-time levels not in WSC network."
+        "data_note": null
       }
     },
     "per_capita_dam3": null,
@@ -41,7 +41,7 @@
       }
     ],
     "fluoridation": true,
-    "fluoride_note": null,
+    "fluoride_note": "0.7 mg/L. Cut to 0.4 mg/L from December 8 to 16, 2026, in a national shortage.",
     "data_note": "Aqueduct built 1915\u20131919. UV disinfection began 2006; the water treatment plant opened Dec 9, 2009. Average production ~198 ML/day (2025)."
   },
   "restriction": {
@@ -59,10 +59,10 @@
     "days_remaining": 0
   },
   "snowpack": {
-    "pct_of_normal": 91,
-    "reference": "April 1 peak, Lake of the Woods Basin",
-    "source": "Manitoba Hydrological Forecast Centre",
-    "note": "2026 reading \u2014 near normal",
+    "pct_of_normal": null,
+    "reference": null,
+    "source": null,
+    "note": null,
     "last_updated": "2026-05-01"
   },
   "risk": {
@@ -70,7 +70,7 @@
     "infrastructure_risk": "moderate",
     "single_point_of_failure": "The Greater Winnipeg Water District Aqueduct (135 km to Deacon, built 1915\u20131919) is the sole conveyance from Shoal Lake. Deacon reservoirs hold about 30 days of supply.",
     "groundwater_dependency": false,
-    "climate_note": "Source water security is excellent. The primary risk is the aging aqueduct and the justice implications of the Shoal Lake #40 First Nation situation."
+    "climate_note": null
   },
   "use": {
     "per_capita_lpd": 220,
@@ -100,7 +100,7 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OG001_hourly_hydrometric.csv",
       "level_m": 230.95,
       "discharge_cms": 0.04,
-      "timestamp": "2026-12-27T19:05:00-06:00",
+      "timestamp": "2026-12-27T22:05:00-06:00",
       "status": "ok",
       "recent": [
         [
@@ -322,18 +322,33 @@
           "2026-12-27T19:00:00-06:00",
           230.951,
           0.041
+        ],
+        [
+          "2026-12-27T20:00:00-06:00",
+          230.95,
+          0.04
+        ],
+        [
+          "2026-12-27T21:00:00-06:00",
+          230.95,
+          0.04
+        ],
+        [
+          "2026-12-27T22:00:00-06:00",
+          230.95,
+          0.04
         ]
       ],
-      "age_hours": 0.6
+      "age_hours": 1.2
     },
     "red_river": {
       "station_id": "05OJ015",
       "station_name": "Red River at James Avenue (level only)",
       "role": "primary_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OJ015_hourly_hydrometric.csv",
-      "level_m": 222.497,
+      "level_m": 222.494,
       "discharge_cms": null,
-      "timestamp": "2026-12-27T18:57:00-06:00",
+      "timestamp": "2026-12-27T21:57:00-06:00",
       "status": "ok",
       "recent": [
         [
@@ -550,18 +565,33 @@
           "2026-12-27T18:02:00-06:00",
           222.497,
           null
+        ],
+        [
+          "2026-12-27T19:02:00-06:00",
+          222.497,
+          null
+        ],
+        [
+          "2026-12-27T20:02:00-06:00",
+          222.496,
+          null
+        ],
+        [
+          "2026-12-27T21:02:00-06:00",
+          222.495,
+          null
         ]
       ],
-      "age_hours": 0.8
+      "age_hours": 1.3
     },
     "assiniboine": {
       "station_id": "05MJ001",
       "station_name": "Assiniboine River at Headingley",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05MJ001_hourly_hydrometric.csv",
-      "level_m": 232.613,
-      "discharge_cms": 190.0,
-      "timestamp": "2026-12-27T19:00:00-06:00",
+      "level_m": 232.611,
+      "discharge_cms": 189.0,
+      "timestamp": "2026-12-27T22:00:00-06:00",
       "status": "ok",
       "recent": [
         [
@@ -783,9 +813,24 @@
           "2026-12-27T19:00:00-06:00",
           232.613,
           190.0
+        ],
+        [
+          "2026-12-27T20:00:00-06:00",
+          232.614,
+          190.0
+        ],
+        [
+          "2026-12-27T21:00:00-06:00",
+          232.61,
+          189.0
+        ],
+        [
+          "2026-12-27T22:00:00-06:00",
+          232.611,
+          189.0
         ]
       ],
-      "age_hours": 0.7
+      "age_hours": 1.3
     }
   }
 }

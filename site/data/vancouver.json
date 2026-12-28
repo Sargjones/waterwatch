@@ -7,7 +7,7 @@
     "per_capita_lpd": 384,
     "per_capita_lpd_source": "Metro Vancouver Drinking Water Management Plan: 384 L/person/day total use (2023)",
     "dashboard": "waterwatch.criticalto.ca/vancouver",
-    "generated_utc": "2026-12-28T01:43:00.669498+00:00",
+    "generated_utc": "2026-12-28T05:16:50.332273+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -153,9 +153,9 @@
       "station_name": "Capilano River above Intake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA010_hourly_hydrometric.csv",
-      "level_m": 1.645,
-      "discharge_cms": 28.2,
-      "timestamp": "2026-12-27T17:10:00-08:00",
+      "level_m": 1.624,
+      "discharge_cms": 27.0,
+      "timestamp": "2026-12-27T20:40:00-08:00",
       "status": "ok",
       "recent": [
         [
@@ -367,6 +367,21 @@
           "2026-12-27T17:00:00-08:00",
           1.647,
           28.3
+        ],
+        [
+          "2026-12-27T18:00:00-08:00",
+          1.643,
+          28.1
+        ],
+        [
+          "2026-12-27T19:00:00-08:00",
+          1.638,
+          27.8
+        ],
+        [
+          "2026-12-27T20:00:00-08:00",
+          1.628,
+          27.2
         ]
       ],
       "age_hours": 0.6
@@ -376,9 +391,9 @@
       "station_name": "Seymour River at Seymour Falls",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08GA030_hourly_hydrometric.csv",
-      "level_m": 1.455,
-      "discharge_cms": 25.2,
-      "timestamp": "2026-12-27T17:05:00-08:00",
+      "level_m": 1.439,
+      "discharge_cms": 24.3,
+      "timestamp": "2026-12-27T20:35:00-08:00",
       "status": "ok",
       "recent": [
         [
@@ -590,18 +605,33 @@
           "2026-12-27T17:00:00-08:00",
           1.455,
           25.2
+        ],
+        [
+          "2026-12-27T18:00:00-08:00",
+          1.452,
+          25.1
+        ],
+        [
+          "2026-12-27T19:00:00-08:00",
+          1.448,
+          24.8
+        ],
+        [
+          "2026-12-27T20:00:00-08:00",
+          1.443,
+          24.5
         ]
       ],
-      "age_hours": 0.6
+      "age_hours": 0.7
     },
     "coquitlam": {
       "station_id": "08MH141",
       "station_name": "Coquitlam River above Coquitlam Lake",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08MH141_hourly_hydrometric.csv",
-      "level_m": 1.949,
-      "discharge_cms": 6.66,
-      "timestamp": "2026-12-27T17:00:00-08:00",
+      "level_m": 1.926,
+      "discharge_cms": 6.02,
+      "timestamp": "2026-12-27T20:30:00-08:00",
       "status": "ok",
       "recent": [
         [
@@ -808,9 +838,24 @@
           "2026-12-27T17:00:00-08:00",
           1.949,
           6.66
+        ],
+        [
+          "2026-12-27T18:00:00-08:00",
+          1.943,
+          6.49
+        ],
+        [
+          "2026-12-27T19:00:00-08:00",
+          1.936,
+          6.29
+        ],
+        [
+          "2026-12-27T20:00:00-08:00",
+          1.929,
+          6.1
         ]
       ],
-      "age_hours": 0.7
+      "age_hours": 0.8
     }
   },
   "reservoirs": {

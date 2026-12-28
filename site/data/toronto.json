@@ -7,7 +7,7 @@
     "per_capita_lpd": 210,
     "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2026-12-28T01:43:07.011600+00:00",
+    "generated_utc": "2026-12-28T05:17:01.189205+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -18,7 +18,7 @@
     "primary": "Lake Ontario (sole source)",
     "watershed_protected": false,
     "wfi_risk": "negligible",
-    "wfi_note": "Great Lakes source \u2014 no wildfire interface risk",
+    "wfi_note": null,
     "lake_ontario_note": "Lake Ontario levels regulated by the IJC under Plan 2014. Daily level not yet tracked by WaterWatch."
   },
   "storage": {
@@ -26,11 +26,11 @@
       "lake_ontario": {
         "name": "Lake Ontario (de facto reservoir)",
         "max_dam3": 1639000000,
-        "data_note": "Lake Ontario has ~1,639 km\u00b3 of water \u2014 effectively unlimited storage."
+        "data_note": null
       }
     },
     "per_capita_dam3": null,
-    "data_note": "Lake Ontario provides essentially unlimited supply. Toronto Water's constraint is treatment capacity and distribution infrastructure, not source volume.",
+    "data_note": null,
     "last_updated": null,
     "source_url": "https://ijc.org/en/loslrb/watershed/water-levels"
   },
@@ -77,9 +77,9 @@
   },
   "snowpack": {
     "pct_of_normal": null,
-    "reference": "Not applicable \u2014 Lake Ontario source",
+    "reference": null,
     "source": null,
-    "note": "Toronto's supply is from Lake Ontario, not snowmelt-dependent watersheds.",
+    "note": null,
     "last_updated": null
   },
   "risk": {
@@ -106,7 +106,7 @@
       "Ashbridges Bay WWTP"
     ],
     "discharge_point": "Lake Ontario",
-    "cso_risk": "moderate",
+    "cso_risk": null,
     "cso_note": null,
     "data_note": "Ashbridges Bay: secondary treatment and nutrient removal (2020 annual report). North Toronto plant discharges to the Don River."
   },
@@ -116,9 +116,9 @@
       "station_name": "Humber River at Raymore Drive",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
-      "level_m": 2.2,
-      "discharge_cms": 1.06,
-      "timestamp": "2026-12-27T19:40:00-05:00",
+      "level_m": 2.196,
+      "discharge_cms": 1.03,
+      "timestamp": "2026-12-27T23:40:00-05:00",
       "status": "ok",
       "recent": [
         [
@@ -340,18 +340,38 @@
           "2026-12-27T19:00:00-05:00",
           2.202,
           1.07
+        ],
+        [
+          "2026-12-27T20:00:00-05:00",
+          2.199,
+          1.05
+        ],
+        [
+          "2026-12-27T21:00:00-05:00",
+          2.199,
+          1.05
+        ],
+        [
+          "2026-12-27T22:00:00-05:00",
+          2.198,
+          1.05
+        ],
+        [
+          "2026-12-27T23:00:00-05:00",
+          2.197,
+          1.04
         ]
       ],
-      "age_hours": 1.1
+      "age_hours": 0.6
     },
     "don_river": {
       "station_id": "02HC003",
       "station_name": "Don River at Todmorden",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
-      "level_m": 2.318,
-      "discharge_cms": 5.55,
-      "timestamp": "2026-12-27T20:20:00-05:00",
+      "level_m": 2.315,
+      "discharge_cms": 5.44,
+      "timestamp": "2026-12-27T23:30:00-05:00",
       "status": "ok",
       "recent": [
         [
@@ -578,9 +598,24 @@
           "2026-12-27T20:00:00-05:00",
           2.318,
           5.55
+        ],
+        [
+          "2026-12-27T21:00:00-05:00",
+          2.317,
+          5.51
+        ],
+        [
+          "2026-12-27T22:00:00-05:00",
+          2.316,
+          5.47
+        ],
+        [
+          "2026-12-27T23:00:00-05:00",
+          2.315,
+          5.44
         ]
       ],
-      "age_hours": 0.4
+      "age_hours": 0.8
     },
     "credit_river": {
       "station_id": "02HB008",
@@ -589,7 +624,7 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
       "level_m": 2.222,
       "discharge_cms": 0.895,
-      "timestamp": "2026-12-27T20:20:00-05:00",
+      "timestamp": "2026-12-27T23:45:00-05:00",
       "status": "ok",
       "recent": [
         [
@@ -816,9 +851,24 @@
           "2026-12-27T20:00:00-05:00",
           2.221,
           0.886
+        ],
+        [
+          "2026-12-27T21:00:00-05:00",
+          2.222,
+          0.895
+        ],
+        [
+          "2026-12-27T22:00:00-05:00",
+          2.223,
+          0.905
+        ],
+        [
+          "2026-12-27T23:00:00-05:00",
+          2.221,
+          0.886
         ]
       ],
-      "age_hours": 0.4
+      "age_hours": 0.5
     }
   }
 }

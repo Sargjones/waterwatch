@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-28T01:43:05.975514+00:00",
+    "generated_utc": "2026-12-28T05:16:56.248091+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -30,7 +30,7 @@
     },
     "per_capita_dam3": 0.0006,
     "per_capita_dam3_note": "811 dam\u00b3 of treated-water storage / ~1.3M people; no source storage",
-    "data_note": "Edmonton's no-reservoir design is its defining water vulnerability. Any NSR disruption is immediately critical.",
+    "data_note": null,
     "last_updated": null
   },
   "treatment": {
@@ -48,7 +48,7 @@
     ],
     "fluoridation": true,
     "fluoride_note": null,
-    "data_note": "Both plants draw directly from NSR. No alternative source if NSR is compromised."
+    "data_note": null
   },
   "restriction": {
     "system": "formal",
@@ -74,7 +74,7 @@
   "risk": {
     "wfi_risk": "moderate_high",
     "infrastructure_risk": "moderate",
-    "single_point_of_failure": "North Saskatchewan River is sole source \u2014 no reservoir, no alternative intake. Contamination or prolonged low-flow = immediate supply crisis.",
+    "single_point_of_failure": "The North Saskatchewan River is the only source for both plants.",
     "groundwater_dependency": false,
     "climate_note": "No storage buffer. In 2023, upstream wildfires pushed raw-water turbidity to ~1,500 NTU."
   },
@@ -87,13 +87,13 @@
     "data_note": "160 L/person/day residential (EPCOR). Sector split not yet sourced."
   },
   "egress": {
-    "treatment_type": "secondary",
+    "treatment_type": "tertiary: nutrient removal, then ultraviolet light",
     "plants": [
       "Gold Bar WWTP (~265 ML/day treated)"
     ],
     "discharge_point": "North Saskatchewan River (downstream of city)",
     "cso_risk": "low_moderate",
-    "cso_note": "Older combined sewer areas in river valley neighbourhoods have CSO risk during heavy rain",
+    "cso_note": "Combined sewers are about 15% of the system and can overflow in heavy rain.",
     "data_note": null
   },
   "watershed_inflow": {
@@ -102,9 +102,9 @@
       "station_name": "North Saskatchewan R. at Whirlpool Point (headwaters)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DA009_hourly_hydrometric.csv",
-      "level_m": 0.389,
+      "level_m": 0.382,
       "discharge_cms": null,
-      "timestamp": "2026-12-27T17:25:00-07:00",
+      "timestamp": "2026-12-27T21:25:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -316,18 +316,38 @@
           "2026-12-27T17:00:00-07:00",
           0.388,
           null
+        ],
+        [
+          "2026-12-27T18:00:00-07:00",
+          0.387,
+          null
+        ],
+        [
+          "2026-12-27T19:00:00-07:00",
+          0.389,
+          null
+        ],
+        [
+          "2026-12-27T20:00:00-07:00",
+          0.386,
+          null
+        ],
+        [
+          "2026-12-27T21:00:00-07:00",
+          0.383,
+          null
         ]
       ],
-      "age_hours": 1.3
+      "age_hours": 0.9
     },
     "nsr_drayton": {
       "station_id": "05DC001",
       "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.765,
-      "discharge_cms": 103.0,
-      "timestamp": "2026-12-27T18:10:00-07:00",
+      "level_m": 1.886,
+      "discharge_cms": 137.0,
+      "timestamp": "2026-12-27T21:10:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -544,18 +564,33 @@
           "2026-12-27T18:00:00-07:00",
           1.766,
           103.0
+        ],
+        [
+          "2026-12-27T19:00:00-07:00",
+          1.775,
+          106.0
+        ],
+        [
+          "2026-12-27T20:00:00-07:00",
+          1.817,
+          117.0
+        ],
+        [
+          "2026-12-27T21:00:00-07:00",
+          1.877,
+          134.0
         ]
       ],
-      "age_hours": 0.6
+      "age_hours": 1.1
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
       "station_name": "North Saskatchewan River at Edmonton (intake)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DF001_hourly_hydrometric.csv",
-      "level_m": 3.993,
+      "level_m": 4.072,
       "discharge_cms": null,
-      "timestamp": "2026-12-27T17:25:00-07:00",
+      "timestamp": "2026-12-27T21:25:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -767,9 +802,29 @@
           "2026-12-27T17:00:00-07:00",
           3.984,
           null
+        ],
+        [
+          "2026-12-27T18:00:00-07:00",
+          4.005,
+          null
+        ],
+        [
+          "2026-12-27T19:00:00-07:00",
+          4.028,
+          null
+        ],
+        [
+          "2026-12-27T20:00:00-07:00",
+          4.048,
+          null
+        ],
+        [
+          "2026-12-27T21:00:00-07:00",
+          4.066,
+          null
         ]
       ],
-      "age_hours": 1.3
+      "age_hours": 0.9
     }
   }
 }
