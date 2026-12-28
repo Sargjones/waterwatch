@@ -590,6 +590,18 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "Values shown are % of seasonal storage target, not % of maximum capacity."
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "2026",
+          "source": "Metro Vancouver, water treatment facilities",
+          "url": "https://metrovancouver.org/services/water/water-treatment-facilities",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -1040,6 +1052,42 @@
           "as_of": "2026",
           "checked_figure": "Stage 1",
           "notes": ""
+        },
+        "egress.discharge_point": {
+          "value": "Strait of Juan de Fuca",
+          "unit": "text",
+          "as_of": "May 2026",
+          "source": "CRD, maintenance notice",
+          "url": "https://www.crd.ca/node/30837",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Strait of Juan de Fuca"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "CRD, Regional Water Supply System",
+          "url": "https://crd.bc.ca/service/drinking-water/systems/regional-water-supply-system",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "2026",
+          "source": "CRD, Regional Water Supply System",
+          "url": "https://crd.bc.ca/service/drinking-water/systems/regional-water-supply-system",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -1329,6 +1377,78 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "Infrastructure risk dominates. Five rounds of water restrictions since June 2024 were tied to the Bearspaw South Feeder Main."
+        },
+        "egress.treatment_type": {
+          "value": "nutrient removal, then ultraviolet light",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Calgary, wastewater treatment tour",
+          "url": "https://www.calgary.ca/water/wastewater/online-tour.html",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was \"secondary\".",
+          "checked_on": "2026-12-27",
+          "checked_figure": "nutrient removal, then ultraviolet light"
+        },
+        "egress.plants": {
+          "value": "Bonnybrook WWTP; Fish Creek WWTP; Pine Creek WWTP",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Calgary, wastewater treatment tour",
+          "url": "https://www.calgary.ca/water/wastewater/online-tour.html",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Bonnybrook WWTP; Fish Creek WWTP; Pine Creek WWTP"
+        },
+        "egress.discharge_point": {
+          "value": "Bow River (downstream of city)",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Calgary, wastewater treatment tour",
+          "url": "https://www.calgary.ca/water/wastewater/online-tour.html",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Bow River (downstream of city)"
+        },
+        "restriction.stage": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "Dec 10, 2026",
+          "source": "CTV News, quoting the City",
+          "url": "https://www.ctvnews.ca/calgary/article/calgary-lifts-stage-4-water-restrictions-after-more-than-a-month/",
+          "rating": "Established reporting",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "Dec 2026",
+          "source": "Global News",
+          "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+          "rating": "Established reporting",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "Dec 2026",
+          "source": "Global News",
+          "url": "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/",
+          "rating": "Established reporting",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -1614,6 +1734,90 @@
           "notes": "Volume added.",
           "checked_on": "2026-12-19",
           "checked_figure": "Gold Bar WWTP (~265 ML/day treated)"
+        },
+        "egress.treatment_type": {
+          "value": "tertiary: nutrient removal, then ultraviolet light",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "EPCOR, Gold Bar operations",
+          "url": "https://www.epcor.com/ca/en/ab/edmonton/operations/water-wastewater/gold-bar-wastewater-treatment-plant/gold-bar-operations.html",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was \"secondary\".",
+          "checked_on": "2026-12-27",
+          "checked_figure": "tertiary: nutrient removal, then ultraviolet light"
+        },
+        "egress.discharge_point": {
+          "value": "North Saskatchewan River (downstream of city)",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "EPCOR, 2025-2027 wastewater application",
+          "url": "https://www.epcor.com/content/dam/epcor/documents/supporting-documents/2025-2027-wastewater-pbr-application.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "North Saskatchewan River (downstream of city)"
+        },
+        "egress.cso_note": {
+          "value": "Combined sewers are about 15% of the system and can overflow in heavy rain.",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "EPCOR, Gold Bar treatment process",
+          "url": "https://www.epcor.com/content/dam/epcor/documents/supporting-documents/gold-bar-wastewater-treatment-plant-process.pdf",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Combined sewers are about 15% of the system and can overflow in heavy rain."
+        },
+        "restriction.stage": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "Nov 2026",
+          "source": "EPCOR, water restrictions",
+          "url": "https://www.epcor.com/ca/en/ab/edmonton/conservation/water-restrictions.html",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
+        },
+        "restriction.stage_label": {
+          "value": "No active restrictions",
+          "unit": "text",
+          "as_of": "Nov 2026",
+          "source": "EPCOR, water restrictions",
+          "url": "https://www.epcor.com/ca/en/ab/edmonton/conservation/water-restrictions.html",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "No active restrictions"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "2020",
+          "source": "EPCOR, 2020 Water Integrated Resource Plan",
+          "url": "https://www.epcor.com:443/products-services/water/water-wastewater-drainage-rate-application/Documents/2020-water-IRP-utility-committee-report.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "2020",
+          "source": "EPCOR, 2020 Water Integrated Resource Plan",
+          "url": "https://www.epcor.com:443/products-services/water/water-wastewater-drainage-rate-application/Documents/2020-water-IRP-utility-committee-report.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -1902,6 +2106,18 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "Bow River"
+        },
+        "source.type": {
+          "value": "blended",
+          "unit": "text",
+          "as_of": "2024",
+          "source": "Town of Canmore, 2022 Utility Master Plan",
+          "url": "https://canmore.ca/public/download/files/233401",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "blended"
         }
       },
       "page_only": [
@@ -2029,6 +2245,78 @@
           "as_of": "Oct 2026",
           "notes": "People supplied by the plant: Regina, Moose Jaw and area. Was 250,000.",
           "checked_figure": "300000"
+        },
+        "egress.treatment_type": {
+          "value": "nutrient removal, then ultraviolet light",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "EPCOR, Regina operations",
+          "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/regina.html",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was \"secondary\".",
+          "checked_on": "2026-12-27",
+          "checked_figure": "nutrient removal, then ultraviolet light"
+        },
+        "egress.plants": {
+          "value": "Regina WWTP",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Regina, wastewater treatment plant",
+          "url": "https://www.regina.ca/home-property/water/sewer/wastewater-treatment-plant/",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Regina WWTP"
+        },
+        "egress.discharge_point": {
+          "value": "Wascana Creek",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Regina, wastewater treatment plant",
+          "url": "https://www.regina.ca/home-property/water/sewer/wastewater-treatment-plant/",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was \"Wascana Creek / Qu'Appelle River system\".",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Wascana Creek"
+        },
+        "source.primary": {
+          "value": "Buffalo Pound Lake",
+          "unit": "text",
+          "as_of": "Oct 2026",
+          "source": "Buffalo Pound corporation report to Regina council",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "Buffalo Pound Lake"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "Oct 2026",
+          "source": "Buffalo Pound corporation report to Regina council",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "Oct 2026",
+          "source": "Buffalo Pound corporation report to Regina council",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/city-government/city-council/.galleries/pdfs/2026-10-07-Executive-Committee-Full-Agenda-5679_compressed.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -2295,6 +2583,66 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "About one-third of Winnipeg has combined sewers. CSO capture was 77% in 2025 (target 85%)."
+        },
+        "treatment.fluoridation": {
+          "value": "Yes",
+          "unit": "text",
+          "as_of": "Dec 16, 2026",
+          "source": "City of Winnipeg, news release",
+          "url": "https://www.winnipeg.ca/news/2026-12-16-city-resumes-regular-fluoride-levels-drinking-water",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "True"
+        },
+        "treatment.fluoride_note": {
+          "value": "0.7 mg/L. Cut to 0.4 mg/L from December 8 to 16, 2026, in a national shortage.",
+          "unit": "text",
+          "as_of": "Dec 16, 2026",
+          "source": "City of Winnipeg, news releases of December 8 and 16",
+          "url": "https://www.winnipeg.ca/news/2026-12-16-city-resumes-regular-fluoride-levels-drinking-water",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0.7 mg/L. Cut to 0.4 mg/L from December 8 to 16, 2026, in a national shortage."
+        },
+        "egress.treatment_type": {
+          "value": "secondary",
+          "unit": "text",
+          "as_of": "2006",
+          "source": "City of Winnipeg, plant history",
+          "url": "https://legacy.winnipeg.ca/waterandwaste/dept/CSIF/default.stm",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "All three plants have secondary treatment. The South End plant has since added nutrient removal.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "secondary"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "1919",
+          "source": "City of Winnipeg, \"Winnipeg's water — our most essential resource\"",
+          "url": "https://legacy.winnipeg.ca/WaterAndWaste/pdfs/water/essentialResource.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "1919",
+          "source": "City of Winnipeg, \"Winnipeg's water — our most essential resource\"",
+          "url": "https://legacy.winnipeg.ca/WaterAndWaste/pdfs/water/essentialResource.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -2646,18 +2994,6 @@
           "checked_on": "2026-12-19",
           "checked_figure": "Lake Ontario"
         },
-        "egress.cso_risk": {
-          "value": "moderate",
-          "unit": "text",
-          "as_of": "",
-          "source": "Not yet sourced",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "moderate"
-        },
         "egress.data_note": {
           "value": "Secondary + nutrient removal; North Toronto to the Don",
           "unit": "text",
@@ -2669,6 +3005,42 @@
           "notes": "Was 'one of few Canadian cities with tertiary treatment' (unsupported).",
           "checked_on": "2026-12-19",
           "checked_figure": "Ashbridges Bay: secondary treatment and nutrient removal (2020 annual report). North Toronto plant discharges to the Don River."
+        },
+        "treatment.fluoridation": {
+          "value": "Yes",
+          "unit": "text",
+          "as_of": "2025",
+          "source": "City of Toronto, 2025 Drinking Water System Annual Report",
+          "url": "https://www.toronto.ca/wp-content/uploads/2026/02/935d-2025-Drinking-Water-System-Annual-Report.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "All four plants list a fluoride additive.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "True"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Toronto, Fast Facts",
+          "url": "https://www.toronto.ca/services-payments/water-environment/tap-water-in-toronto/fast-facts-about-the-citys-water-treatment-plants/",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "2026",
+          "source": "City of Toronto, Fast Facts",
+          "url": "https://www.toronto.ca/services-payments/water-environment/tap-water-in-toronto/fast-facts-about-the-citys-water-treatment-plants/",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [
@@ -2813,6 +3185,19 @@
           "rating": "Unverified",
           "status": "Removed",
           "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "combined sewer overflow risk",
+          "value": "moderate",
+          "unit": "",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found.",
           "checked_on": "2026-12-27"
         }
       ]
@@ -3046,6 +3431,42 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "Combined sewers in older central areas. The Combined Sewage Storage Tunnel (completed 2020) stores overflow for treatment at ROPEC."
+        },
+        "egress.treatment_type": {
+          "value": "secondary",
+          "unit": "text",
+          "as_of": "2025",
+          "source": "City of Ottawa, 2025 wastewater asset plan",
+          "url": "https://documents.ottawa.ca/sites/default/files/2025_wastewater_amp_en.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "",
+          "checked_on": "2026-12-27",
+          "checked_figure": "secondary"
+        },
+        "source.type": {
+          "value": "surface",
+          "unit": "text",
+          "as_of": "2020",
+          "source": "City of Ottawa, Britannia annual report 2020",
+          "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_britannia_en.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "surface"
+        },
+        "source.groundwater_pct": {
+          "value": 0,
+          "unit": "text",
+          "as_of": "2020",
+          "source": "City of Ottawa, Britannia annual report 2020",
+          "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_britannia_en.pdf",
+          "rating": "Primary",
+          "status": "Verified",
+          "notes": "Follows from the main source.",
+          "checked_on": "2026-12-27",
+          "checked_figure": "0"
         }
       },
       "page_only": [

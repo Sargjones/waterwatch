@@ -512,6 +512,14 @@
       "tier": "primary"
     },
     {
+      "figure": "Wastewater",
+      "value": "Three plants; nutrient removal and UV light; to the Bow River",
+      "source": "City of Calgary, wastewater treatment tour",
+      "url": "https://www.calgary.ca/water/wastewater/online-tour.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
       "figure": "River flows and Glenmore level",
       "value": "Live",
       "source": "Environment Canada; Alberta Rivers",
@@ -732,6 +740,14 @@
       "tier": "primary"
     },
     {
+      "figure": "Gold Bar treatment level",
+      "value": "Nutrient removal and UV light",
+      "source": "EPCOR, Gold Bar operations",
+      "url": "https://www.epcor.com/ca/en/ab/edmonton/operations/water-wastewater/gold-bar-wastewater-treatment-plant/gold-bar-operations.html",
+      "as_of": "2026",
+      "tier": "primary"
+    },
+    {
       "figure": "River flows",
       "value": "Live",
       "source": "Environment and Climate Change Canada",
@@ -819,6 +835,14 @@
       "source": "City of Winnipeg",
       "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/freedom-road-shoal-lake-40-first-nation-now-completed",
       "as_of": "2019",
+      "tier": "primary"
+    },
+    {
+      "figure": "Fluoride",
+      "value": "0.7 mg/L; cut to 0.4 from December 8 to 16, 2026",
+      "source": "City of Winnipeg, news release",
+      "url": "https://www.winnipeg.ca/news/2026-12-16-city-resumes-regular-fluoride-levels-drinking-water",
+      "as_of": "Dec 16, 2026",
       "tier": "primary"
     },
     {
@@ -991,6 +1015,14 @@
       "source": "Government of Saskatchewan",
       "url": "https://www.saskatchewan.ca/Government/News-and-Media/2021/June/08/Residents-of-Regina-Moose-Jaw-and-area-to-benefit-from-improved-potable-water-infrastructure",
       "as_of": "2021",
+      "tier": "primary"
+    },
+    {
+      "figure": "Wastewater",
+      "value": "Nutrient removal and UV light; to Wascana Creek",
+      "source": "EPCOR, Regina operations",
+      "url": "https://www.epcor.com/ca/en/about/our-company/where-we-operate/regina.html",
+      "as_of": "2026",
       "tier": "primary"
     },
     {

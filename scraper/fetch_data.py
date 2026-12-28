@@ -190,7 +190,7 @@ VICTORIA = {
         "primary": "Sooke Lake Reservoir (primary); Goldstream reservoirs (secondary, emergency); Leech Water Supply Area (future)",
         "watershed_protected": True,
         "wfi_risk": "moderate",
-        "wfi_note": "Sooke watershed adjacent to fire-prone terrain on Vancouver Island; CRD owns entire watershed",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
@@ -232,9 +232,9 @@ VICTORIA = {
     },
     "snowpack": {
         "pct_of_normal": None,
-        "reference": "April 1 peak, Vancouver Island",
-        "source": "BC River Forecast Centre",
-        "note": "2026 reading — below average",
+        "reference": None,
+        "source": None,
+        "note": None,
         "last_updated": "2026-05-01",
     },
     "risk": {
@@ -283,7 +283,7 @@ CALGARY = {
         "primary": "Bow River (Bearspaw WTP, ~60%) + Elbow River (Glenmore WTP, ~40%)",
         "watershed_protected": False,
         "wfi_risk": "low",
-        "wfi_note": "Prairie city; upstream Bow/Elbow watersheds have low fire risk",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
@@ -301,7 +301,7 @@ CALGARY = {
         },
         "per_capita_dam3": 0.017,
         "per_capita_dam3_note": "Glenmore only; Bearspaw has negligible storage",
-        "data_note": "Calgary has very limited reservoir storage — supply depends on continuous river inflow",
+        "data_note": None,
         "last_updated": None,
     },
     "treatment": {
@@ -349,7 +349,7 @@ CALGARY = {
         "data_note": "Total ~350 L/person/day (2023); residential ~170. Sector split not yet sourced.",
     },
     "egress": {
-        "treatment_type": "secondary",
+        "treatment_type": "nutrient removal, then ultraviolet light",
         "plants": ["Bonnybrook WWTP", "Fish Creek WWTP", "Pine Creek WWTP"],
         "discharge_point": "Bow River (downstream of city)",
         "cso_risk": "low",
@@ -392,7 +392,7 @@ EDMONTON = {
         },
         "per_capita_dam3": 0.0006,
         "per_capita_dam3_note": "811 dam³ of treated-water storage / ~1.3M people; no source storage",
-        "data_note": "Edmonton's no-reservoir design is its defining water vulnerability. Any NSR disruption is immediately critical.",
+        "data_note": None,
         "last_updated": None,
     },
     "treatment": {
@@ -402,7 +402,7 @@ EDMONTON = {
         ],
         "fluoridation": True,
         "fluoride_note": None,
-        "data_note": "Both plants draw directly from NSR. No alternative source if NSR is compromised.",
+        "data_note": None,
     },
     "restriction": {
         "system": "formal",
@@ -427,7 +427,7 @@ EDMONTON = {
     "risk": {
         "wfi_risk": "moderate_high",
         "infrastructure_risk": "moderate",
-        "single_point_of_failure": "North Saskatchewan River is sole source — no reservoir, no alternative intake. Contamination or prolonged low-flow = immediate supply crisis.",
+        "single_point_of_failure": "The North Saskatchewan River is the only source for both plants.",
         "groundwater_dependency": False,
         "climate_note": "No storage buffer. In 2023, upstream wildfires pushed raw-water turbidity to ~1,500 NTU.",
     },
@@ -440,11 +440,11 @@ EDMONTON = {
         "data_note": "160 L/person/day residential (EPCOR). Sector split not yet sourced.",
     },
     "egress": {
-        "treatment_type": "secondary",
+        "treatment_type": "tertiary: nutrient removal, then ultraviolet light",
         "plants": ["Gold Bar WWTP (~265 ML/day treated)"],
         "discharge_point": "North Saskatchewan River (downstream of city)",
         "cso_risk": "low_moderate",
-        "cso_note": "Older combined sewer areas in river valley neighbourhoods have CSO risk during heavy rain",
+        "cso_note": "Combined sewers are about 15% of the system and can overflow in heavy rain.",
         "data_note": None,
     },
 }
@@ -472,7 +472,7 @@ CANMORE = {
         "primary": "Rundle Forebay (surface, about half, Pumphouse 2) + two deep wells in an aquifer connected to the Bow River (groundwater, about half, Pumphouse 1)",
         "watershed_protected": False,
         "wfi_risk": "moderate",
-        "wfi_note": "Kananaskis watershed has active wildfire history",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
@@ -567,10 +567,10 @@ REGINA = {
     "source": {
         "type": "surface",
         "groundwater_pct": 0,
-        "primary": "Buffalo Pound Lake (Qu'Appelle River system, Last Mountain Lake drainage)",
+        "primary": "Buffalo Pound Lake",
         "watershed_protected": False,
         "wfi_risk": "low",
-        "wfi_note": "Prairie watershed — negligible wildfire risk",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
@@ -607,10 +607,10 @@ REGINA = {
         "hypothesized_triggers": "Regina does not have a formal staged restriction bylaw. Seasonal lawn watering advisories issued during dry periods.",
     },
     "snowpack": {
-        "pct_of_normal": 82,
-        "reference": "April 1 peak, Qu'Appelle Basin",
-        "source": "Saskatchewan Water Security Agency",
-        "note": "2026 reading — near normal",
+        "pct_of_normal": None,
+        "reference": None,
+        "source": None,
+        "note": None,
         "last_updated": "2026-05-01",
     },
     "risk": {
@@ -618,7 +618,7 @@ REGINA = {
         "infrastructure_risk": "moderate",
         "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 300,000 people). Two 57 km pipelines connect it to Regina.",
         "groundwater_dependency": False,
-        "climate_note": "Buffalo Pound Lake experiences recurring blue-green algae (cyanobacteria) blooms driven by agricultural nutrient loading from the Qu'Appelle watershed. Blooms require activated carbon treatment and can stress plant capacity.",
+        "climate_note": None,
     },
     "use": {
         "per_capita_lpd": None,
@@ -629,9 +629,9 @@ REGINA = {
         "data_note": "Sector split not yet sourced. 2025: 29.4 billion L bought from Buffalo Pound plus 714 million L of well water.",
     },
     "egress": {
-        "treatment_type": "secondary",
+        "treatment_type": "nutrient removal, then ultraviolet light",
         "plants": ["Regina WWTP"],
-        "discharge_point": "Wascana Creek / Qu'Appelle River system",
+        "discharge_point": "Wascana Creek",
         "cso_risk": "low",
         "cso_note": None,
         "data_note": None,
@@ -643,7 +643,7 @@ WINNIPEG = {
         "city": "Winnipeg",
         "province": "MB",
         "operator": "City of Winnipeg Water and Waste Department",
-        "population_served": 800000,
+        "population_served": None,
         "per_capita_lpd": 220,
         "per_capita_lpd_source": "City of Winnipeg water consumption report: 216–223 L/person/day billed use in recent years",
         "dashboard": "waterwatch.criticalto.ca/winnipeg",
@@ -661,14 +661,14 @@ WINNIPEG = {
         "primary": "Shoal Lake (Lake of the Woods), Ontario/Manitoba border — conveyed 135 km by gravity to the Deacon reservoirs via the Greater Winnipeg Water District Aqueduct",
         "watershed_protected": True,
         "wfi_risk": "low",
-        "wfi_note": "Boreal Shield source watershed; low wildfire transmission risk to intake",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
             "shoal_lake": {
                 "name": "Shoal Lake (natural lake)",
                 "max_dam3": None,
-                "data_note": "Shoal Lake is a large natural lake — capacity effectively unlimited relative to Winnipeg's demand. Real-time levels not in WSC network.",
+                "data_note": None,
             },
         },
         "per_capita_dam3": None,
@@ -680,7 +680,7 @@ WINNIPEG = {
             {"name": "Winnipeg Water Treatment Plant (Deacon)", "capacity_ml_day": 400, "process": "flocculation, dissolved air flotation, ozone, filtration, UV, chlorine, fluoride, orthophosphate; opened Dec 2009"},
         ],
         "fluoridation": True,
-        "fluoride_note": None,
+        "fluoride_note": "0.7 mg/L. Cut to 0.4 mg/L from December 8 to 16, 2026, in a national shortage.",
         "data_note": "Aqueduct built 1915–1919. UV disinfection began 2006; the water treatment plant opened Dec 9, 2009. Average production ~198 ML/day (2025).",
     },
     "restriction": {
@@ -697,10 +697,10 @@ WINNIPEG = {
         "hypothesized_triggers": "Winnipeg has a seasonal odd/even outdoor watering bylaw. Full restrictions uncommon given large source volume.",
     },
     "snowpack": {
-        "pct_of_normal": 91,
-        "reference": "April 1 peak, Lake of the Woods Basin",
-        "source": "Manitoba Hydrological Forecast Centre",
-        "note": "2026 reading — near normal",
+        "pct_of_normal": None,
+        "reference": None,
+        "source": None,
+        "note": None,
         "last_updated": "2026-05-01",
     },
     "risk": {
@@ -708,7 +708,7 @@ WINNIPEG = {
         "infrastructure_risk": "moderate",
         "single_point_of_failure": "The Greater Winnipeg Water District Aqueduct (135 km to Deacon, built 1915–1919) is the sole conveyance from Shoal Lake. Deacon reservoirs hold about 30 days of supply.",
         "groundwater_dependency": False,
-        "climate_note": "Source water security is excellent. The primary risk is the aging aqueduct and the justice implications of the Shoal Lake #40 First Nation situation.",
+        "climate_note": None,
     },
     "use": {
         "per_capita_lpd": 220,
@@ -749,7 +749,7 @@ TORONTO = {
         "primary": "Lake Ontario (sole source)",
         "watershed_protected": False,
         "wfi_risk": "negligible",
-        "wfi_note": "Great Lakes source — no wildfire interface risk",
+        "wfi_note": None,
         "lake_ontario_note": "Lake Ontario levels regulated by the IJC under Plan 2014. Daily level not yet tracked by WaterWatch.",
     },
     "storage": {
@@ -757,11 +757,11 @@ TORONTO = {
             "lake_ontario": {
                 "name": "Lake Ontario (de facto reservoir)",
                 "max_dam3": 1639000000,
-                "data_note": "Lake Ontario has ~1,639 km³ of water — effectively unlimited storage.",
+                "data_note": None,
             },
         },
         "per_capita_dam3": None,
-        "data_note": "Lake Ontario provides essentially unlimited supply. Toronto Water's constraint is treatment capacity and distribution infrastructure, not source volume.",
+        "data_note": None,
         "last_updated": None,
         "source_url": "https://ijc.org/en/loslrb/watershed/water-levels",
     },
@@ -791,9 +791,9 @@ TORONTO = {
     },
     "snowpack": {
         "pct_of_normal": None,
-        "reference": "Not applicable — Lake Ontario source",
+        "reference": None,
         "source": None,
-        "note": "Toronto's supply is from Lake Ontario, not snowmelt-dependent watersheds.",
+        "note": None,
         "last_updated": None,
     },
     "risk": {
@@ -815,7 +815,7 @@ TORONTO = {
         "treatment_type": "secondary with phosphorus removal",
         "plants": ["Humber WWTP", "Highland Creek WWTP", "North Toronto WWTP", "Ashbridges Bay WWTP"],
         "discharge_point": "Lake Ontario",
-        "cso_risk": "moderate",
+        "cso_risk": None,
         "cso_note": None,
         "data_note": "Ashbridges Bay: secondary treatment and nutrient removal (2020 annual report). North Toronto plant discharges to the Don River.",
     },
@@ -841,7 +841,7 @@ OTTAWA = {
         "primary": "Ottawa River — both plants (Britannia and Lemieux Island) draw from it",
         "watershed_protected": False,
         "wfi_risk": "low",
-        "wfi_note": "Ottawa and Rideau River watersheds have low wildfire interface risk",
+        "wfi_note": None,
     },
     "storage": {
         "reservoirs": {
@@ -878,10 +878,10 @@ OTTAWA = {
         "hypothesized_triggers": "Ottawa uses seasonal watering bylaws (odd/even). Full restrictions historically rare.",
     },
     "snowpack": {
-        "pct_of_normal": 88,
-        "reference": "April 1 peak, Ottawa River Basin",
-        "source": "Ottawa River Regulation Planning Board",
-        "note": "2026 reading — near normal",
+        "pct_of_normal": None,
+        "reference": None,
+        "source": None,
+        "note": None,
         "last_updated": "2026-05-01",
     },
     "risk": {
