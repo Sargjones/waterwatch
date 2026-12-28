@@ -87,9 +87,9 @@ VANCOUVER = {
     },
     "storage": {
         "reservoirs": {
-            "capilano":  {"name": "Capilano Reservoir",  "max_dam3": None, "pct_of_target": 68, "data_note": "Max capacity not publicly published; target % from Metro Van reports"},
-            "seymour":   {"name": "Seymour Reservoir",   "max_dam3": None, "pct_of_target": 65, "data_note": "Max capacity not publicly published"},
-            "coquitlam": {"name": "Coquitlam Reservoir", "max_dam3": None, "pct_of_target": 72, "data_note": "Max capacity not publicly published"},
+            "capilano":  {"name": "Capilano Reservoir",  "max_dam3": None, "pct_of_target": None, "data_note": None},
+            "seymour":   {"name": "Seymour Reservoir",   "max_dam3": None, "pct_of_target": None, "data_note": None},
+            "coquitlam": {"name": "Coquitlam Reservoir", "max_dam3": None, "pct_of_target": None, "data_note": None},
         },
         "per_capita_dam3": None,
         "data_note": "Metro Vancouver does not publish reservoir volumes — only % of seasonal target",
@@ -161,9 +161,9 @@ VANCOUVER = {
     },
     # Legacy
     "reservoirs": {
-        "capilano":  {"name": "Capilano",  "pct_of_target": 68, "note": "Entered May at ~68% of seasonal target"},
-        "seymour":   {"name": "Seymour",   "pct_of_target": 65, "note": "Entered May at ~65% of seasonal target"},
-        "coquitlam": {"name": "Coquitlam", "pct_of_target": 72, "note": "June 1, 2026 snapshot"},
+        "capilano":  {"name": "Capilano",  "pct_of_target": None, "note": None},
+        "seymour":   {"name": "Seymour",   "pct_of_target": None, "note": None},
+        "coquitlam": {"name": "Coquitlam", "pct_of_target": None, "note": None},
         "last_updated": "2026-06-01",
         "source": "Metro Vancouver Reservoir Levels and Water Use",
         "source_url": "https://metrovancouver.org/services/water/reservoir-levels-water-use",
@@ -229,7 +229,7 @@ VICTORIA = {
         "hypothesized_triggers": "CRD activates Stage 1 when reservoir approaches ~70% of capacity heading into summer",
     },
     "snowpack": {
-        "pct_of_normal": 58,
+        "pct_of_normal": None,
         "reference": "April 1 peak, Vancouver Island",
         "source": "BC River Forecast Centre",
         "note": "2026 reading — below average",
@@ -554,7 +554,7 @@ REGINA = {
         "province": "SK",
         "operator": "City of Regina (water bought from the Buffalo Pound Water Treatment Corporation, owned by Regina and Moose Jaw)",
         "population_served": 250000,
-        "per_capita_lpd": 330,
+        "per_capita_lpd": None,
         "per_capita_lpd_source": "Not yet sourced. Regina bought 29.4 billion L from Buffalo Pound in 2025 (~80 ML/day).",
         "dashboard": "waterwatch.criticalto.ca/regina",
     },
@@ -574,7 +574,7 @@ REGINA = {
         "reservoirs": {
             "buffalo_pound": {
                 "name": "Buffalo Pound Lake",
-                "max_dam3": 112000,
+                "max_dam3": None,
                 "data_note": "Natural lake used as source reservoir. Levels not published in WSC real-time network.",
             },
         },
@@ -619,7 +619,7 @@ REGINA = {
         "climate_note": "Buffalo Pound Lake experiences recurring blue-green algae (cyanobacteria) blooms driven by agricultural nutrient loading from the Qu'Appelle watershed. Blooms require activated carbon treatment and can stress plant capacity.",
     },
     "use": {
-        "per_capita_lpd": 330,
+        "per_capita_lpd": None,
         "residential_pct": None,
         "industrial_pct": None,
         "commercial_pct": None,
@@ -797,9 +797,9 @@ TORONTO = {
     "risk": {
         "wfi_risk": "negligible",
         "infrastructure_risk": "low_moderate",
-        "single_point_of_failure": "None at source level — Lake Ontario is effectively unlimited. Distribution network age (many pipes pre-1950) is the primary infrastructure risk.",
+        "single_point_of_failure": None,
         "groundwater_dependency": False,
-        "climate_note": "Climate risk is increasing algae and turbidity events near intakes.",
+        "climate_note": None,
     },
     "use": {
         "per_capita_lpd": 210,
@@ -814,7 +814,7 @@ TORONTO = {
         "plants": ["Humber WWTP", "Highland Creek WWTP", "North Toronto WWTP", "Ashbridges Bay WWTP"],
         "discharge_point": "Lake Ontario",
         "cso_risk": "moderate",
-        "cso_note": "Combined sewers in older (pre-1950) neighbourhoods. Wet weather flow management program ongoing.",
+        "cso_note": None,
         "data_note": "Ashbridges Bay: secondary treatment and nutrient removal (2020 annual report). North Toronto plant discharges to the Don River.",
     },
 }
@@ -1226,6 +1226,24 @@ def fetch_station_wateroffice(station_id: str) -> dict:
     return result
 
 
+def recent_readings(data_rows: list) -> list:
+    """About one reading an hour for the last two days: [time, level in m, flow in m3/s]. Drawn as the small line on each city page."""
+    out, last_hour = [], None
+    for r in data_rows:
+        hour = r[1].strip()[:13]
+        if hour == last_hour:
+            continue
+        try:
+            row = [r[1].strip(), float(r[2]) if r[2].strip() else None, float(r[6]) if r[6].strip() else None]
+        except ValueError:
+            continue
+        if row[1] is None and row[2] is None:
+            continue
+        out.append(row)
+        last_hour = hour
+    return out[-48:]
+
+
 def fetch_station(station: dict) -> dict:
     """Fetch latest hourly reading from Environment Canada Datamart (HPFX → dd fallback → WaterOffice)."""
     sid  = station["id"]
@@ -1268,6 +1286,7 @@ def fetch_station(station: dict) -> dict:
         result["timestamp"]     = latest[1].strip()
         result["level_m"]       = float(latest[2]) if latest[2].strip() else None
         result["discharge_cms"] = float(latest[6]) if latest[6].strip() else None
+        result["recent"]        = recent_readings(data_rows)
         result["status"]        = "ok"
     except urllib.error.HTTPError as e:
         if e.code == 404 and not station.get("_use_wateroffice"):
@@ -1578,7 +1597,11 @@ def build_city_payload(city_key: str, config: dict) -> dict:
     # Calgary: Glenmore reservoir
     if config.get("_fetch_glenmore"):
         print(f"    Glenmore Reservoir ({GLENMORE_STATION})...")
-        glenmore_result = fetch_glenmore()
+        # A change in the Alberta file must never take the rest of Calgary down with it.
+        try:
+            glenmore_result = fetch_glenmore()
+        except Exception as e:
+            glenmore_result = {"status": f"parse_error: {type(e).__name__}: {str(e)[:60]}"}
         payload["glenmore"] = glenmore_result
         print(f"    [Glenmore] status={glenmore_result.get('status')} pct={glenmore_result.get('pct_capacity')}")
 

@@ -128,30 +128,6 @@
       "url": "https://wateroffice.ec.gc.ca/",
       "as_of": "Live",
       "tier": "primary"
-    },
-    {
-      "figure": "Combined sewer overflow risk in older areas",
-      "value": "Moderate",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
-    },
-    {
-      "figure": "Pipe age (many mains pre-1950) as main infrastructure risk",
-      "value": "Low to moderate risk",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
-    },
-    {
-      "figure": "Algae and turbidity events near intakes increasing",
-      "value": "Climate note",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
     }
   ],
   "vancouver": [
@@ -274,14 +250,6 @@
       "url": "https://metrovancouver.org/current-conditions/water-reservoir-levels",
       "as_of": "2026",
       "tier": "primary"
-    },
-    {
-      "figure": "Reservoir % of target (Capilano 68, Seymour 65, Coquitlam 72)",
-      "value": "June 1, 2026 snapshot",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "Jun 2026",
-      "tier": "unverified"
     },
     {
       "figure": "River inflows (Capilano, Seymour, Coquitlam)",
@@ -544,14 +512,6 @@
       "tier": "primary"
     },
     {
-      "figure": "Feeder main history (2004 risk, deferred inspections)",
-      "value": "Story timeline",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
-    },
-    {
       "figure": "River flows and Glenmore level",
       "value": "Live",
       "source": "Environment Canada; Alberta Rivers",
@@ -642,14 +602,6 @@
       "tier": "primary"
     },
     {
-      "figure": "Snowpack, Vancouver Island",
-      "value": "58% of normal",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
-    },
-    {
       "figure": "River flows",
       "value": "Live",
       "source": "Environment and Climate Change Canada",
@@ -732,12 +684,12 @@
       "tier": "primary"
     },
     {
-      "figure": "Restrictions",
-      "value": "Staged; non-essential use ban June 2024",
-      "source": "CBC News",
-      "url": "https://amp.cbc.ca/news/canada/edmonton/epcor-lifts-ban-on-non-essential-water-use-in-edmonton-and-capital-region-1.7103223",
-      "as_of": "2024",
-      "tier": "reporting"
+      "figure": "Water use ban",
+      "value": "January 29 to February 2, 2024",
+      "source": "EPCOR, media release",
+      "url": "https://www.epcor.com/ca/en/news/media-releases/2024-01-29-non-essential-water-use-ban.html",
+      "as_of": "Jan 2024",
+      "tier": "primary"
     },
     {
       "figure": "Snowpack 2026",
@@ -844,14 +796,6 @@
       "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/freedom-road-shoal-lake-40-first-nation-now-completed",
       "as_of": "2019",
       "tier": "primary"
-    },
-    {
-      "figure": "Population served",
-      "value": "800,000",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
     },
     {
       "figure": "River flows",
@@ -1016,14 +960,6 @@
       "url": "https://amp.cbc.ca/news/canada/saskatchewan/regina-fluoride-water-vote-1.7525177",
       "as_of": "2025",
       "tier": "reporting"
-    },
-    {
-      "figure": "Water use per person",
-      "value": "330 L/day",
-      "source": "Not yet sourced",
-      "url": "",
-      "as_of": "",
-      "tier": "unverified"
     },
     {
       "figure": "River flows",

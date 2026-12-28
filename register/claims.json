@@ -351,78 +351,6 @@
           "checked_on": "2026-12-19",
           "checked_figure": "Metro Vancouver does not publish reservoir volumes — only % of seasonal target"
         },
-        "storage.reservoirs.capilano.pct_of_target": {
-          "value": 68,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "68"
-        },
-        "storage.reservoirs.seymour.pct_of_target": {
-          "value": 65,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "65"
-        },
-        "storage.reservoirs.coquitlam.pct_of_target": {
-          "value": 72,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "72"
-        },
-        "reservoirs.capilano.pct_of_target": {
-          "value": 68,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "68"
-        },
-        "reservoirs.seymour.pct_of_target": {
-          "value": 65,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "65"
-        },
-        "reservoirs.coquitlam.pct_of_target": {
-          "value": 72,
-          "unit": "% of seasonal target",
-          "as_of": "Jun 1, 2026",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October only. Next refresh May 2027.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "72"
-        },
         "source.type": {
           "value": "surface",
           "unit": "text",
@@ -662,78 +590,6 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "Values shown are % of seasonal storage target, not % of maximum capacity."
-        },
-        "reservoirs.capilano.note": {
-          "value": "Entered May at target %",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Entered May at ~68% of seasonal target"
-        },
-        "reservoirs.seymour.note": {
-          "value": "Entered May at target %",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "June snapshot from the old page; Metro Vancouver posts levels May–October.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Entered May at ~65% of seasonal target"
-        },
-        "reservoirs.coquitlam.note": {
-          "value": "June 1, 2026 snapshot",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Corrected",
-          "notes": "Removed unsourced \"larger volumetric capacity\" explanation.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "June 1, 2026 snapshot"
-        },
-        "storage.reservoirs.capilano.data_note": {
-          "value": "Max capacity not publicly published",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Not confirmed either way.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Max capacity not publicly published; target % from Metro Van reports"
-        },
-        "storage.reservoirs.seymour.data_note": {
-          "value": "Max capacity not publicly published",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Not confirmed either way.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Max capacity not publicly published"
-        },
-        "storage.reservoirs.coquitlam.data_note": {
-          "value": "Max capacity not publicly published",
-          "unit": "text",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Not confirmed either way.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Max capacity not publicly published"
         }
       },
       "page_only": [
@@ -749,6 +605,149 @@
           "status": "Removed",
           "notes": "No source found; removed from data file.",
           "checked_on": "2026-12-19"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › capilano › pct of target",
+          "value": 68,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › seymour › pct of target",
+          "value": 65,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › coquitlam › pct of target",
+          "value": 72,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "reservoirs › capilano › pct of target",
+          "value": 68,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "reservoirs › seymour › pct of target",
+          "value": 65,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "reservoirs › coquitlam › pct of target",
+          "value": 72,
+          "unit": "% of seasonal target",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "reservoirs › capilano › note",
+          "value": "Entered May at target %",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "reservoirs › seymour › note",
+          "value": "Entered May at target %",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › capilano › data note",
+          "value": "Max capacity not publicly published",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › seymour › data note",
+          "value": "Max capacity not publicly published",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › coquitlam › data note",
+          "value": "Max capacity not publicly published",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -934,18 +933,6 @@
           "checked_on": "2026-12-19",
           "checked_figure": "Not fluoridated"
         },
-        "snowpack.pct_of_normal": {
-          "value": 58,
-          "unit": "% of normal",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "No Vancouver Island April 1, 2026 figure found yet. Province-wide was 92%.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "58"
-        },
         "risk.single_point_of_failure": {
           "value": "Kapoor Tunnel, 8.8 km",
           "unit": "km",
@@ -1085,6 +1072,19 @@
           "status": "Verified",
           "notes": "",
           "checked_on": "2026-12-19"
+        },
+        {
+          "section": "Removed",
+          "claim": "snowpack › pct of normal",
+          "value": 58,
+          "unit": "% of normal",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -1319,9 +1319,9 @@
           "source": "None found",
           "url": "",
           "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Still on the page; needs the Independent Review Panel report.",
-          "checked_on": "2026-12-19"
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -1515,8 +1515,8 @@
           "url": "https://www.epcor.com/ca/en/ab/edmonton/conservation/water-restrictions.html",
           "rating": "Primary",
           "status": "Corrected",
-          "notes": "Was \"informal\". EPCOR publishes staged restrictions and imposed a non-essential-use ban in June 2024.",
-          "checked_on": "2026-12-19",
+          "notes": "Was \"informal\". EPCOR publishes staged restrictions. Its non-essential-use ban ran January 29 to February 2, 2024; an earlier version of this note said June 2024.",
+          "checked_on": "2026-12-27",
           "checked_figure": "formal"
         },
         "snowpack.reference": {
@@ -1604,9 +1604,35 @@
           "source": "None found",
           "url": "",
           "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Still on page (wildfire story).",
-          "checked_on": "2026-12-19"
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Page only",
+          "claim": "Non-essential water use ban",
+          "value": "January 29 to February 2, 2024",
+          "unit": "",
+          "as_of": "Jan 2024",
+          "source": "EPCOR, media release",
+          "url": "https://www.epcor.com/ca/en/news/media-releases/2024-01-29-non-essential-water-use-ban.html",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "Was June 2024.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Page only",
+          "claim": "Combined plant capacity",
+          "value": 680,
+          "unit": "ML/day",
+          "as_of": "2026",
+          "source": "EPCOR, plant pages (400 + 280)",
+          "url": "https://www.epcor.com",
+          "rating": "Primary",
+          "status": "Corrected",
+          "notes": "One card on the old page said 1,070.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -1930,42 +1956,6 @@
           "notes": "Sector split (60/20/20) removed: no source found.",
           "checked_on": "2026-12-19",
           "checked_figure": "Sector split not yet sourced. 2025: 29.4 billion L bought from Buffalo Pound plus 714 million L of well water."
-        },
-        "meta.per_capita_lpd": {
-          "value": 330,
-          "unit": "L/person/day",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "2025 purchases average ~80 ML/day; Regina population not yet sourced.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "330"
-        },
-        "use.per_capita_lpd": {
-          "value": 330,
-          "unit": "L/person/day",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "330"
-        },
-        "storage.reservoirs.buffalo_pound.max_dam3": {
-          "value": 112000,
-          "unit": "dam³",
-          "as_of": "",
-          "source": "None found",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "No longer shown on the page.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "112000"
         }
       },
       "page_only": [
@@ -2033,6 +2023,45 @@
           "status": "Removed",
           "notes": "Unsourced details removed.",
           "checked_on": "2026-12-19"
+        },
+        {
+          "section": "Removed",
+          "claim": "meta › per capita lpd",
+          "value": 330,
+          "unit": "L/person/day",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "use › per capita lpd",
+          "value": 330,
+          "unit": "L/person/day",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "storage › reservoirs › buffalo pound › max dam3",
+          "value": 112000,
+          "unit": "dam³",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -2296,9 +2325,9 @@
           "source": "None found",
           "url": "",
           "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Still on page and in data.",
-          "checked_on": "2026-12-19"
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -2484,30 +2513,6 @@
           "checked_on": "2026-12-19",
           "checked_figure": "No active restrictions"
         },
-        "risk.single_point_of_failure": {
-          "value": "Pipe age (many pre-1950) is main risk",
-          "unit": "text",
-          "as_of": "",
-          "source": "Not yet sourced",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "None at source level — Lake Ontario is effectively unlimited. Distribution network age (many pipes pre-1950) is the primary infrastructure risk."
-        },
-        "risk.climate_note": {
-          "value": "Algae and turbidity events near intakes increasing",
-          "unit": "text",
-          "as_of": "",
-          "source": "Not yet sourced",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "Removed the frozen lake level from this note.",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Climate risk is increasing algae and turbidity events near intakes."
-        },
         "use.per_capita_lpd": {
           "value": 210,
           "unit": "L/person/day",
@@ -2579,18 +2584,6 @@
           "notes": "",
           "checked_on": "2026-12-19",
           "checked_figure": "moderate"
-        },
-        "egress.cso_note": {
-          "value": "Combined sewers in older neighbourhoods",
-          "unit": "text",
-          "as_of": "",
-          "source": "Not yet sourced",
-          "url": "",
-          "rating": "Unverified",
-          "status": "Unsourced",
-          "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "Combined sewers in older (pre-1950) neighbourhoods. Wet weather flow management program ongoing."
         },
         "egress.data_note": {
           "value": "Secondary + nutrient removal; North Toronto to the Don",
@@ -2709,6 +2702,45 @@
           "status": "Verified",
           "notes": "Serves ~183,000 people.",
           "checked_on": "2026-12-19"
+        },
+        {
+          "section": "Removed",
+          "claim": "risk › single point of failure",
+          "value": "Pipe age (many pre-1950) is main risk",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "risk › climate note",
+          "value": "Algae and turbidity events near intakes increasing",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "section": "Removed",
+          "claim": "egress › cso note",
+          "value": "Combined sewers in older neighbourhoods",
+          "unit": "text",
+          "as_of": "",
+          "source": "None found",
+          "url": "",
+          "rating": "Unverified",
+          "status": "Removed",
+          "notes": "No source found. Taken off the site in the December 2026 redesign.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
