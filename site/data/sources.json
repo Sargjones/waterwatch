@@ -1093,11 +1093,11 @@
     },
     {
       "figure": "Fluoride",
-      "value": "Added at both plants",
-      "source": "City of Ottawa, Lemieux Island annual report",
-      "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_lemieux_en.pdf",
-      "as_of": "2020",
-      "tier": "primary"
+      "value": "Paused in December 2026; plants began to run out about December 16",
+      "source": "CBC News, on the City’s memo",
+      "url": "https://www.cbc.ca/lite/story/9.7451303",
+      "as_of": "Dec 7, 2026",
+      "tier": "reporting"
     },
     {
       "figure": "ROPEC",

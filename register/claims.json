@@ -3349,16 +3349,28 @@
           "checked_figure": "same process as Britannia. Draws from Ottawa River. Built 1931."
         },
         "treatment.fluoridation": {
-          "value": "Yes",
-          "unit": "yes/no",
-          "as_of": "2020",
-          "source": "City of Ottawa, Lemieux Island annual report 2020",
-          "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_lemieux_en.pdf",
-          "rating": "Primary",
+          "value": "No, paused",
+          "unit": "text",
+          "as_of": "Dec 7, 2026",
+          "source": "CBC News, reporting the City’s memo to council",
+          "url": "https://www.cbc.ca/lite/story/9.7451303",
+          "rating": "Established reporting",
+          "status": "Corrected",
+          "checked_on": "2026-12-27",
+          "notes": "Was \"Yes\". The City expected to stop on about December 16 and 24, 2026. Not yet confirmed on ottawa.ca.",
+          "checked_figure": "False"
+        },
+        "treatment.fluoride_note": {
+          "value": "Paused in December 2026 in a worldwide shortage: Lemieux Island from about December 16, Britannia from about December 24.",
+          "unit": "text",
+          "as_of": "Dec 7, 2026",
+          "source": "CBC News, reporting the City’s memo to council",
+          "url": "https://www.cbc.ca/lite/story/9.7451303",
+          "rating": "Established reporting",
           "status": "Verified",
+          "checked_on": "2026-12-27",
           "notes": "",
-          "checked_on": "2026-12-19",
-          "checked_figure": "True"
+          "checked_figure": "Paused in December 2026 in a worldwide shortage: Lemieux Island from about December 16, Britannia from about December 24."
         },
         "treatment.data_note": {
           "value": "Identical processes; blended; ~275 ML/day",

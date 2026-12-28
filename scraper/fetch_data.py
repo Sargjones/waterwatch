@@ -860,8 +860,8 @@ OTTAWA = {
             {"name": "Britannia WTP", "capacity_ml_day": 360, "process": "coagulation, sedimentation, filtration, disinfection, pH adjustment, fluoride. Draws from Ottawa River. Opened 1961."},
             {"name": "Lemieux Island WTP", "capacity_ml_day": 400, "process": "same process as Britannia. Draws from Ottawa River. Built 1931."},
         ],
-        "fluoridation": True,
-        "fluoride_note": None,
+        "fluoridation": False,
+        "fluoride_note": "Paused in December 2026 in a worldwide shortage: Lemieux Island from about December 16, Britannia from about December 24.",
         "data_note": "Both plants draw from the Ottawa River and use identical processes; their water blends in one distribution system. Average production ~275 ML/day.",
     },
     "restriction": {

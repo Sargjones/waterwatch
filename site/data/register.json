@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28",
+ "built": "2026-12-27",
  "statuses": [
   "Verified",
   "Corrected",
@@ -115,9 +115,9 @@
   {
    "city": "ottawa",
    "name": "Ottawa",
-   "claims": 33,
+   "claims": 34,
    "Verified": 8,
-   "Corrected": 15,
+   "Corrected": 16,
    "Removed": 3,
    "Unsourced": 0,
    "Assessment": 4,
@@ -4604,15 +4604,28 @@
     {
      "section": "Treatment",
      "claim": "fluoridation",
-     "value": "Yes",
-     "unit": "yes/no",
-     "as_of": "2020",
-     "source": "City of Ottawa, Lemieux Island annual report 2020",
-     "url": "https://documents.ottawa.ca/sites/default/files/2020_ann_rep_lemieux_en.pdf",
-     "rating": "Primary",
+     "value": "No, paused",
+     "unit": "text",
+     "as_of": "Dec 7, 2026",
+     "source": "CBC News, reporting the City’s memo to council",
+     "url": "https://www.cbc.ca/lite/story/9.7451303",
+     "rating": "Established reporting",
+     "status": "Corrected",
+     "notes": "Was \"Yes\". The City expected to stop on about December 16 and 24, 2026. Not yet confirmed on ottawa.ca.",
+     "checked_on": "2026-12-27"
+    },
+    {
+     "section": "Treatment",
+     "claim": "fluoride note",
+     "value": "Paused in December 2026 in a worldwide shortage: Lemieux Island from about December 16, Britannia from about December 24.",
+     "unit": "text",
+     "as_of": "Dec 7, 2026",
+     "source": "CBC News, reporting the City’s memo to council",
+     "url": "https://www.cbc.ca/lite/story/9.7451303",
+     "rating": "Established reporting",
      "status": "Verified",
      "notes": "",
-     "checked_on": "2026-12-19"
+     "checked_on": "2026-12-27"
     },
     {
      "section": "Treatment",
