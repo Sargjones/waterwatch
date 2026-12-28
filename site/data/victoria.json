@@ -7,7 +7,7 @@
     "per_capita_lpd": 340,
     "per_capita_lpd_source": "CRD Water Demand Management: ~340 L/person/day total regional demand (2023); residential ~220",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2026-12-28T01:26:19.050382+00:00",
+    "generated_utc": "2026-12-28T01:43:01.122843+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -49,16 +49,24 @@
   },
   "restriction": {
     "system": "formal",
-    "system_url": "https://www.crd.bc.ca/service/drinking-water/water-conservation/watering-restrictions",
+    "system_url": "https://www.crd.ca/environment/water-conservation/watering-schedule",
+    "season_start": "05-01",
+    "season_end": "09-30",
     "stage": 0,
-    "stage_label": "No active restrictions",
+    "stage_label": "No seasonal restrictions",
     "start_date": null,
     "end_date": null,
     "fine_cad": null,
     "prohibitions": [],
-    "permitted": [],
-    "last_verified": "2026-06-08",
-    "hypothesized_triggers": "CRD activates Stage 1 when reservoir approaches ~70% of capacity heading into summer",
+    "permitted": [
+      "all outdoor water use"
+    ],
+    "last_verified": "2026-12-27",
+    "hypothesized_triggers": "Stage 1 runs May 1 to September 30 every year under CRD Bylaw 4099",
+    "in_season": false,
+    "season_note": "Restrictions apply 05-01 to 09-30; next season starts 2027-05-01",
+    "next_season_start": "2027-05-01",
+    "days_to_season": 123,
     "days_remaining": 0
   },
   "snowpack": {
@@ -310,7 +318,7 @@
           113.0
         ]
       ],
-      "age_hours": 1.2
+      "age_hours": 1.5
     }
   }
 }

@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-28T01:26:24.589898+00:00",
+    "generated_utc": "2026-12-28T01:43:05.975514+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -60,7 +60,7 @@
     "fine_cad": null,
     "prohibitions": [],
     "permitted": [],
-    "last_verified": "2026-06-08",
+    "last_verified": "2026-11-26",
     "hypothesized_triggers": "EPCOR issues conservation advisories during low-flow events or upstream contamination. No formal staged bylaw.",
     "days_remaining": 0
   },
@@ -318,16 +318,16 @@
           null
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 1.3
     },
     "nsr_drayton": {
       "station_id": "05DC001",
       "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.78,
-      "discharge_cms": 107.0,
-      "timestamp": "2026-12-27T17:10:00-07:00",
+      "level_m": 1.765,
+      "discharge_cms": 103.0,
+      "timestamp": "2026-12-27T18:10:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -539,9 +539,14 @@
           "2026-12-27T17:00:00-07:00",
           1.782,
           108.0
+        ],
+        [
+          "2026-12-27T18:00:00-07:00",
+          1.766,
+          103.0
         ]
       ],
-      "age_hours": 1.3
+      "age_hours": 0.6
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
@@ -764,7 +769,7 @@
           null
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 1.3
     }
   }
 }

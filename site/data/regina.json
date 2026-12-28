@@ -3,11 +3,11 @@
     "city": "Regina",
     "province": "SK",
     "operator": "City of Regina (water bought from the Buffalo Pound Water Treatment Corporation, owned by Regina and Moose Jaw)",
-    "population_served": 250000,
+    "population_served": 300000,
     "per_capita_lpd": null,
     "per_capita_lpd_source": "Not yet sourced. Regina bought 29.4 billion L from Buffalo Pound in 2025 (~80 ML/day).",
     "dashboard": "waterwatch.criticalto.ca/regina",
-    "generated_utc": "2026-12-28T01:26:24.946101+00:00",
+    "generated_utc": "2026-12-28T01:43:06.640101+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -28,9 +28,9 @@
         "data_note": "Natural lake used as source reservoir. Levels not published in WSC real-time network."
       }
     },
-    "per_capita_dam3": 0.448,
-    "per_capita_dam3_note": "Lake volume / Regina population (both figures not yet sourced)",
-    "data_note": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 260,000 people). Capacity shown is total lake volume (not yet sourced).",
+    "per_capita_dam3": null,
+    "per_capita_dam3_note": null,
+    "data_note": "Buffalo Pound WTP serves Regina, Moose Jaw and nearby communities (more than 300,000 people).",
     "last_updated": null
   },
   "treatment": {
@@ -43,7 +43,7 @@
     ],
     "fluoridation": false,
     "fluoride_note": null,
-    "data_note": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it for 2026; start not yet confirmed."
+    "data_note": "Buffalo Pound WTP, commissioned 1955, is owned by Regina and Moose Jaw through the Buffalo Pound Water Treatment Corporation. Council approved fluoridation (2021) and upheld it (2025); now expected in mid to late 2027."
   },
   "restriction": {
     "system": "informal",
@@ -69,7 +69,7 @@
   "risk": {
     "wfi_risk": "low",
     "infrastructure_risk": "moderate",
-    "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 260,000 people). Two 57 km pipelines connect it to Regina.",
+    "single_point_of_failure": "Buffalo Pound WTP is the sole treatment plant for Regina and Moose Jaw (more than 300,000 people). Two 57 km pipelines connect it to Regina.",
     "groundwater_dependency": false,
     "climate_note": "Buffalo Pound Lake experiences recurring blue-green algae (cyanobacteria) blooms driven by agricultural nutrient loading from the Qu'Appelle watershed. Blooms require activated carbon treatment and can stress plant capacity."
   },
@@ -99,7 +99,7 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05HG001_hourly_hydrometric.csv",
       "level_m": 2.33,
       "discharge_cms": 221.0,
-      "timestamp": "2026-12-27T18:00:00-06:00",
+      "timestamp": "2026-12-27T19:00:00-06:00",
       "status": "ok",
       "recent": [
         [
@@ -316,9 +316,14 @@
           "2026-12-27T18:00:00-06:00",
           2.33,
           221.0
+        ],
+        [
+          "2026-12-27T19:00:00-06:00",
+          2.33,
+          221.0
         ]
       ],
-      "age_hours": 1.4
+      "age_hours": 0.7
     },
     "qu_appelle_lumsden": {
       "station_id": "05JF006",
@@ -327,7 +332,7 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/SK/hourly/SK_05JF006_hourly_hydrometric.csv",
       "level_m": 1.869,
       "discharge_cms": 0.006,
-      "timestamp": "2026-12-27T18:05:00-06:00",
+      "timestamp": "2026-12-27T19:05:00-06:00",
       "status": "ok",
       "recent": [
         [
@@ -544,9 +549,14 @@
           "2026-12-27T18:00:00-06:00",
           1.869,
           0.006
+        ],
+        [
+          "2026-12-27T19:00:00-06:00",
+          1.869,
+          0.006
         ]
       ],
-      "age_hours": 1.4
+      "age_hours": 0.6
     }
   }
 }

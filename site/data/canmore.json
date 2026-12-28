@@ -8,7 +8,7 @@
     "per_capita_lpd_source": null,
     "per_capita_lpd_data_note": "Not publicly reported by EPCOR for Canmore separately",
     "dashboard": "waterwatch.criticalto.ca/canmore",
-    "generated_utc": "2026-12-28T01:26:24.705421+00:00",
+    "generated_utc": "2026-12-28T01:43:06.194498+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -61,7 +61,7 @@
     "prohibitions": [],
     "permitted": [],
     "last_verified": "2026-06-08",
-    "note": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban in May 2023.",
+    "note": "EPCOR manages under a 10-year utility management agreement with the Town to 2030. EPCOR imposed a mandatory non-essential water use ban from June 9 to 14, 2023.",
     "days_remaining": 0
   },
   "snowpack": {
@@ -318,7 +318,7 @@
           null
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 1.3
     },
     "spray_banff": {
       "station_id": "05BC001",
@@ -541,16 +541,16 @@
           null
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 1.3
     },
     "waiparous": {
       "station_id": "05BG006",
       "station_name": "Waiparous Creek near Cochrane",
       "role": "tributary",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BG006_hourly_hydrometric.csv",
-      "level_m": 0.981,
+      "level_m": 0.977,
       "discharge_cms": null,
-      "timestamp": "2026-12-27T17:05:00-07:00",
+      "timestamp": "2026-12-27T18:05:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -762,9 +762,14 @@
           "2026-12-27T17:00:00-07:00",
           0.981,
           null
+        ],
+        [
+          "2026-12-27T18:00:00-07:00",
+          0.977,
+          null
         ]
       ],
-      "age_hours": 1.4
+      "age_hours": 0.6
     },
     "bow_cochrane": {
       "station_id": "05BH005",
