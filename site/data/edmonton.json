@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2026-12-29T01:21:06.265311+00:00",
+    "generated_utc": "2026-12-29T01:35:06.339480+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -318,16 +318,16 @@
           null
         ]
       ],
-      "age_hours": 0.9
+      "age_hours": 1.2
     },
     "nsr_drayton": {
       "station_id": "05DC001",
       "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.813,
-      "discharge_cms": 116.0,
-      "timestamp": "2026-12-28T17:10:00-07:00",
+      "level_m": 1.8,
+      "discharge_cms": 112.0,
+      "timestamp": "2026-12-28T18:10:00-07:00",
       "status": "ok",
       "recent": [
         [
@@ -539,9 +539,14 @@
           "2026-12-28T17:00:00-07:00",
           1.814,
           116.0
+        ],
+        [
+          "2026-12-28T18:00:00-07:00",
+          1.803,
+          113.0
         ]
       ],
-      "age_hours": 1.2
+      "age_hours": 0.4
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
@@ -764,7 +769,7 @@
           null
         ]
       ],
-      "age_hours": 0.9
+      "age_hours": 1.2
     }
   }
 }
