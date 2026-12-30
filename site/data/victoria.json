@@ -7,7 +7,7 @@
     "per_capita_lpd": 340,
     "per_capita_lpd_source": "CRD Water Demand Management: ~340 L/person/day total regional demand (2023); residential ~220",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2026-12-29T23:13:32.522568+00:00",
+    "generated_utc": "2026-12-30T05:28:42.049078+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -66,7 +66,7 @@
     "in_season": false,
     "season_note": "Restrictions apply 05-01 to 09-30; next season starts 2027-05-01",
     "next_season_start": "2027-05-01",
-    "days_to_season": 122,
+    "days_to_season": 121,
     "days_remaining": 0
   },
   "snowpack": {
@@ -107,56 +107,11 @@
       "station_name": "Sooke River below Millar Creek",
       "role": "watershed_inflow",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08HA010_hourly_hydrometric.csv",
-      "level_m": 3.436,
-      "discharge_cms": 91.3,
-      "timestamp": "2026-12-29T14:15:00-08:00",
+      "level_m": 3.422,
+      "discharge_cms": 89.8,
+      "timestamp": "2026-12-29T20:15:00-08:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-27T15:00:00-08:00",
-          3.62,
-          112.0
-        ],
-        [
-          "2026-12-27T16:00:00-08:00",
-          3.632,
-          113.0
-        ],
-        [
-          "2026-12-27T17:00:00-08:00",
-          3.649,
-          116.0
-        ],
-        [
-          "2026-12-27T18:00:00-08:00",
-          3.647,
-          115.0
-        ],
-        [
-          "2026-12-27T19:00:00-08:00",
-          3.624,
-          113.0
-        ],
-        [
-          "2026-12-27T20:00:00-08:00",
-          3.616,
-          112.0
-        ],
-        [
-          "2026-12-27T21:00:00-08:00",
-          3.614,
-          111.0
-        ],
-        [
-          "2026-12-27T22:00:00-08:00",
-          3.601,
-          110.0
-        ],
-        [
-          "2026-12-27T23:00:00-08:00",
-          3.589,
-          108.0
-        ],
         [
           "2026-12-28T00:00:00-08:00",
           3.568,
@@ -351,9 +306,39 @@
           "2026-12-29T14:00:00-08:00",
           3.43,
           90.7
+        ],
+        [
+          "2026-12-29T15:00:00-08:00",
+          3.414,
+          89.0
+        ],
+        [
+          "2026-12-29T16:00:00-08:00",
+          3.408,
+          88.3
+        ],
+        [
+          "2026-12-29T17:00:00-08:00",
+          3.407,
+          88.2
+        ],
+        [
+          "2026-12-29T18:00:00-08:00",
+          3.4,
+          87.5
+        ],
+        [
+          "2026-12-29T19:00:00-08:00",
+          3.385,
+          85.9
+        ],
+        [
+          "2026-12-29T20:00:00-08:00",
+          3.414,
+          89.0
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 1.2
     }
   }
 }

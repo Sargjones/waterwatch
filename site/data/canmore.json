@@ -8,7 +8,7 @@
     "per_capita_lpd_source": null,
     "per_capita_lpd_data_note": "Not publicly reported by EPCOR for Canmore separately",
     "dashboard": "waterwatch.criticalto.ca/canmore",
-    "generated_utc": "2026-12-29T23:13:37.948330+00:00",
+    "generated_utc": "2026-12-30T05:28:48.700309+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -102,51 +102,11 @@
       "station_name": "Bow River at Banff (25km upstream)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BB001_hourly_hydrometric.csv",
-      "level_m": 1.853,
+      "level_m": 1.852,
       "discharge_cms": null,
-      "timestamp": "2026-12-29T15:25:00-07:00",
+      "timestamp": "2026-12-29T21:25:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-27T16:00:00-07:00",
-          1.877,
-          null
-        ],
-        [
-          "2026-12-27T17:00:00-07:00",
-          1.879,
-          null
-        ],
-        [
-          "2026-12-27T18:00:00-07:00",
-          1.879,
-          null
-        ],
-        [
-          "2026-12-27T19:00:00-07:00",
-          1.882,
-          null
-        ],
-        [
-          "2026-12-27T20:00:00-07:00",
-          1.882,
-          null
-        ],
-        [
-          "2026-12-27T21:00:00-07:00",
-          1.885,
-          null
-        ],
-        [
-          "2026-12-27T22:00:00-07:00",
-          1.887,
-          null
-        ],
-        [
-          "2026-12-27T23:00:00-07:00",
-          1.887,
-          null
-        ],
         [
           "2026-12-28T00:00:00-07:00",
           1.89,
@@ -346,60 +306,50 @@
           "2026-12-29T15:00:00-07:00",
           1.852,
           null
+        ],
+        [
+          "2026-12-29T16:00:00-07:00",
+          1.852,
+          null
+        ],
+        [
+          "2026-12-29T17:00:00-07:00",
+          1.851,
+          null
+        ],
+        [
+          "2026-12-29T18:00:00-07:00",
+          1.851,
+          null
+        ],
+        [
+          "2026-12-29T19:00:00-07:00",
+          1.85,
+          null
+        ],
+        [
+          "2026-12-29T20:00:00-07:00",
+          1.85,
+          null
+        ],
+        [
+          "2026-12-29T21:00:00-07:00",
+          1.85,
+          null
         ]
       ],
-      "age_hours": 0.8
+      "age_hours": 1.1
     },
     "spray_banff": {
       "station_id": "05BC001",
       "station_name": "Spray River at Banff",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BC001_hourly_hydrometric.csv",
-      "level_m": 1.02,
+      "level_m": 0.999,
       "discharge_cms": null,
-      "timestamp": "2026-12-29T15:25:00-07:00",
+      "timestamp": "2026-12-29T21:25:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-27T16:00:00-07:00",
-          0.99,
-          null
-        ],
-        [
-          "2026-12-27T17:00:00-07:00",
-          0.987,
-          null
-        ],
-        [
-          "2026-12-27T18:00:00-07:00",
-          0.986,
-          null
-        ],
-        [
-          "2026-12-27T19:00:00-07:00",
-          0.988,
-          null
-        ],
-        [
-          "2026-12-27T20:00:00-07:00",
-          0.988,
-          null
-        ],
-        [
-          "2026-12-27T21:00:00-07:00",
-          0.986,
-          null
-        ],
-        [
-          "2026-12-27T22:00:00-07:00",
-          0.986,
-          null
-        ],
-        [
-          "2026-12-27T23:00:00-07:00",
-          0.985,
-          null
-        ],
         [
           "2026-12-28T00:00:00-07:00",
           0.986,
@@ -599,60 +549,50 @@
           "2026-12-29T15:00:00-07:00",
           0.997,
           null
+        ],
+        [
+          "2026-12-29T16:00:00-07:00",
+          1.002,
+          null
+        ],
+        [
+          "2026-12-29T17:00:00-07:00",
+          0.995,
+          null
+        ],
+        [
+          "2026-12-29T18:00:00-07:00",
+          0.996,
+          null
+        ],
+        [
+          "2026-12-29T19:00:00-07:00",
+          1.001,
+          null
+        ],
+        [
+          "2026-12-29T20:00:00-07:00",
+          0.996,
+          null
+        ],
+        [
+          "2026-12-29T21:00:00-07:00",
+          1.002,
+          null
         ]
       ],
-      "age_hours": 0.8
+      "age_hours": 1.1
     },
     "waiparous": {
       "station_id": "05BG006",
       "station_name": "Waiparous Creek near Cochrane",
       "role": "tributary",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05BG006_hourly_hydrometric.csv",
-      "level_m": 1.048,
+      "level_m": 1.006,
       "discharge_cms": null,
-      "timestamp": "2026-12-29T15:05:00-07:00",
+      "timestamp": "2026-12-29T21:05:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-27T16:00:00-07:00",
-          0.983,
-          null
-        ],
-        [
-          "2026-12-27T17:00:00-07:00",
-          0.981,
-          null
-        ],
-        [
-          "2026-12-27T18:00:00-07:00",
-          0.977,
-          null
-        ],
-        [
-          "2026-12-27T19:00:00-07:00",
-          0.973,
-          null
-        ],
-        [
-          "2026-12-27T20:00:00-07:00",
-          0.971,
-          null
-        ],
-        [
-          "2026-12-27T21:00:00-07:00",
-          0.973,
-          null
-        ],
-        [
-          "2026-12-27T22:00:00-07:00",
-          0.976,
-          null
-        ],
-        [
-          "2026-12-27T23:00:00-07:00",
-          0.97,
-          null
-        ],
         [
           "2026-12-28T00:00:00-07:00",
           0.968,
@@ -852,9 +792,39 @@
           "2026-12-29T15:00:00-07:00",
           1.048,
           null
+        ],
+        [
+          "2026-12-29T16:00:00-07:00",
+          1.046,
+          null
+        ],
+        [
+          "2026-12-29T17:00:00-07:00",
+          1.036,
+          null
+        ],
+        [
+          "2026-12-29T18:00:00-07:00",
+          1.017,
+          null
+        ],
+        [
+          "2026-12-29T19:00:00-07:00",
+          1.013,
+          null
+        ],
+        [
+          "2026-12-29T20:00:00-07:00",
+          1.009,
+          null
+        ],
+        [
+          "2026-12-29T21:00:00-07:00",
+          1.006,
+          null
         ]
       ],
-      "age_hours": 1.1
+      "age_hours": 1.4
     },
     "bow_cochrane": {
       "station_id": "05BH005",
