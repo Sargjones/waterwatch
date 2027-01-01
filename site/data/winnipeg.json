@@ -7,7 +7,7 @@
     "per_capita_lpd": 220,
     "per_capita_lpd_source": "City of Winnipeg water consumption report: 216\u2013223 L/person/day billed use in recent years",
     "dashboard": "waterwatch.criticalto.ca/winnipeg",
-    "generated_utc": "2027-01-01T14:40:42.241581+00:00",
+    "generated_utc": "2027-01-01T17:26:57.830059+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -98,21 +98,11 @@
       "station_name": "Red River at Emerson (US border crossing)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OG001_hourly_hydrometric.csv",
-      "level_m": 230.932,
-      "discharge_cms": 0.025,
-      "timestamp": "2027-01-01T08:05:00-06:00",
+      "level_m": 230.933,
+      "discharge_cms": 0.026,
+      "timestamp": "2027-01-01T10:05:00-06:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-06:00",
-          230.939,
-          0.031
-        ],
-        [
-          "2026-12-30T10:00:00-06:00",
-          230.94,
-          0.032
-        ],
         [
           "2026-12-30T11:00:00-06:00",
           230.939,
@@ -342,9 +332,19 @@
           "2027-01-01T08:00:00-06:00",
           230.933,
           0.026
+        ],
+        [
+          "2027-01-01T09:00:00-06:00",
+          230.933,
+          0.026
+        ],
+        [
+          "2027-01-01T10:00:00-06:00",
+          230.933,
+          0.026
         ]
       ],
-      "age_hours": 0.6
+      "age_hours": 1.4
     },
     "red_river": {
       "station_id": "05OJ015",
@@ -353,19 +353,9 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05OJ015_hourly_hydrometric.csv",
       "level_m": 222.299,
       "discharge_cms": null,
-      "timestamp": "2027-01-01T07:57:00-06:00",
+      "timestamp": "2027-01-01T09:57:00-06:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T08:02:00-06:00",
-          222.385,
-          null
-        ],
-        [
-          "2026-12-30T09:02:00-06:00",
-          222.383,
-          null
-        ],
         [
           "2026-12-30T10:02:00-06:00",
           222.382,
@@ -595,30 +585,30 @@
           "2027-01-01T07:02:00-06:00",
           222.3,
           null
+        ],
+        [
+          "2027-01-01T08:02:00-06:00",
+          222.299,
+          null
+        ],
+        [
+          "2027-01-01T09:02:00-06:00",
+          222.299,
+          null
         ]
       ],
-      "age_hours": 0.7
+      "age_hours": 1.5
     },
     "assiniboine": {
       "station_id": "05MJ001",
       "station_name": "Assiniboine River at Headingley",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/MB/hourly/MB_05MJ001_hourly_hydrometric.csv",
-      "level_m": 232.614,
-      "discharge_cms": 190.0,
-      "timestamp": "2027-01-01T08:00:00-06:00",
+      "level_m": 232.611,
+      "discharge_cms": 189.0,
+      "timestamp": "2027-01-01T10:00:00-06:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-06:00",
-          232.617,
-          190.0
-        ],
-        [
-          "2026-12-30T10:00:00-06:00",
-          232.62,
-          191.0
-        ],
         [
           "2026-12-30T11:00:00-06:00",
           232.62,
@@ -848,9 +838,19 @@
           "2027-01-01T08:00:00-06:00",
           232.614,
           190.0
+        ],
+        [
+          "2027-01-01T09:00:00-06:00",
+          232.612,
+          189.0
+        ],
+        [
+          "2027-01-01T10:00:00-06:00",
+          232.611,
+          189.0
         ]
       ],
-      "age_hours": 0.7
+      "age_hours": 1.4
     }
   }
 }

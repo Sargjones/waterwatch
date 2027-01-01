@@ -7,7 +7,7 @@
     "per_capita_lpd": 275,
     "per_capita_lpd_source": "Calculated: ~275 ML/day produced (City of Ottawa) / ~1 million people served",
     "dashboard": "waterwatch.criticalto.ca/ottawa",
-    "generated_utc": "2027-01-01T14:40:42.844482+00:00",
+    "generated_utc": "2027-01-01T17:26:59.447413+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -101,26 +101,11 @@
       "station_name": "Ottawa River at Ottawa (Britannia)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02KF005_hourly_hydrometric.csv",
-      "level_m": 58.409,
-      "discharge_cms": 1360.0,
-      "timestamp": "2027-01-01T08:35:00-05:00",
+      "level_m": 58.437,
+      "discharge_cms": 1410.0,
+      "timestamp": "2027-01-01T11:35:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-05:00",
-          58.625,
-          1690.0
-        ],
-        [
-          "2026-12-30T10:00:00-05:00",
-          58.624,
-          1690.0
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          58.609,
-          1670.0
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           58.612,
@@ -345,35 +330,35 @@
           "2027-01-01T08:00:00-05:00",
           58.42,
           1380.0
+        ],
+        [
+          "2027-01-01T09:00:00-05:00",
+          58.404,
+          1360.0
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          58.426,
+          1390.0
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          58.44,
+          1410.0
         ]
       ],
-      "age_hours": 1.1
+      "age_hours": 0.9
     },
     "rideau_river": {
       "station_id": "02LA004",
       "station_name": "Rideau River at Ottawa",
       "role": "regional_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02LA004_hourly_hydrometric.csv",
-      "level_m": 3.484,
-      "discharge_cms": 88.7,
-      "timestamp": "2027-01-01T08:40:00-05:00",
+      "level_m": 3.481,
+      "discharge_cms": 88.2,
+      "timestamp": "2027-01-01T11:40:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-05:00",
-          3.627,
-          111.0
-        ],
-        [
-          "2026-12-30T10:00:00-05:00",
-          3.626,
-          111.0
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          3.625,
-          111.0
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           3.625,
@@ -598,9 +583,24 @@
           "2027-01-01T08:00:00-05:00",
           3.485,
           88.8
+        ],
+        [
+          "2027-01-01T09:00:00-05:00",
+          3.485,
+          88.8
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          3.483,
+          88.5
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          3.482,
+          88.4
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 0.8
     }
   }
 }

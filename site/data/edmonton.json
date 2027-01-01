@@ -7,7 +7,7 @@
     "per_capita_lpd": 160,
     "per_capita_lpd_source": "EPCOR: the average Edmontonian uses 160 L/day (residential). Total production ~350 ML/day \u00f7 ~1.3M people is ~270 (calculated).",
     "dashboard": "waterwatch.criticalto.ca/edmonton",
-    "generated_utc": "2027-01-01T14:40:40.980915+00:00",
+    "generated_utc": "2027-01-01T17:26:51.562290+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -102,26 +102,11 @@
       "station_name": "North Saskatchewan R. at Whirlpool Point (headwaters)",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DA009_hourly_hydrometric.csv",
-      "level_m": 0.313,
-      "discharge_cms": 8.88,
-      "timestamp": "2027-01-01T06:25:00-07:00",
+      "level_m": 0.312,
+      "discharge_cms": 8.85,
+      "timestamp": "2027-01-01T09:25:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T07:00:00-07:00",
-          0.341,
-          null
-        ],
-        [
-          "2026-12-30T08:00:00-07:00",
-          0.341,
-          null
-        ],
-        [
-          "2026-12-30T09:00:00-07:00",
-          0.339,
-          null
-        ],
         [
           "2026-12-30T10:00:00-07:00",
           0.339,
@@ -346,30 +331,35 @@
           "2027-01-01T06:00:00-07:00",
           0.314,
           8.91
+        ],
+        [
+          "2027-01-01T07:00:00-07:00",
+          0.314,
+          8.91
+        ],
+        [
+          "2027-01-01T08:00:00-07:00",
+          0.313,
+          8.88
+        ],
+        [
+          "2027-01-01T09:00:00-07:00",
+          0.312,
+          8.85
         ]
       ],
-      "age_hours": 1.3
+      "age_hours": 1.0
     },
     "nsr_drayton": {
       "station_id": "05DC001",
       "station_name": "North Saskatchewan R. near Rocky Mountain House",
       "role": "upstream_context",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DC001_hourly_hydrometric.csv",
-      "level_m": 1.864,
-      "discharge_cms": 131.0,
-      "timestamp": "2027-01-01T07:10:00-07:00",
+      "level_m": 1.877,
+      "discharge_cms": 134.0,
+      "timestamp": "2027-01-01T09:10:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T08:00:00-07:00",
-          1.931,
-          151.0
-        ],
-        [
-          "2026-12-30T09:00:00-07:00",
-          1.953,
-          158.0
-        ],
         [
           "2026-12-30T10:00:00-07:00",
           1.947,
@@ -599,35 +589,30 @@
           "2027-01-01T07:00:00-07:00",
           1.864,
           131.0
+        ],
+        [
+          "2027-01-01T08:00:00-07:00",
+          1.858,
+          129.0
+        ],
+        [
+          "2027-01-01T09:00:00-07:00",
+          1.871,
+          133.0
         ]
       ],
-      "age_hours": 0.5
+      "age_hours": 1.3
     },
     "nsr_edmonton": {
       "station_id": "05DF001",
       "station_name": "North Saskatchewan River at Edmonton (intake)",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/AB/hourly/AB_05DF001_hourly_hydrometric.csv",
-      "level_m": 4.034,
+      "level_m": 4.047,
       "discharge_cms": null,
-      "timestamp": "2027-01-01T06:25:00-07:00",
+      "timestamp": "2027-01-01T09:25:00-07:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T07:00:00-07:00",
-          4.08,
-          null
-        ],
-        [
-          "2026-12-30T08:00:00-07:00",
-          4.085,
-          null
-        ],
-        [
-          "2026-12-30T09:00:00-07:00",
-          4.088,
-          null
-        ],
         [
           "2026-12-30T10:00:00-07:00",
           4.092,
@@ -852,9 +837,24 @@
           "2027-01-01T06:00:00-07:00",
           4.033,
           null
+        ],
+        [
+          "2027-01-01T07:00:00-07:00",
+          4.035,
+          null
+        ],
+        [
+          "2027-01-01T08:00:00-07:00",
+          4.039,
+          null
+        ],
+        [
+          "2027-01-01T09:00:00-07:00",
+          4.045,
+          null
         ]
       ],
-      "age_hours": 1.3
+      "age_hours": 1.0
     }
   }
 }

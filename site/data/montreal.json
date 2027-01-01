@@ -7,7 +7,7 @@
     "per_capita_lpd": 306,
     "per_capita_lpd_source": "Ville de Montr\u00e9al: about 306 L/person/day in homes",
     "dashboard": "waterwatch.criticalto.ca/montreal",
-    "generated_utc": "2027-01-01T14:40:43.058439+00:00",
+    "generated_utc": "2027-01-01T17:26:59.971276+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -115,21 +115,11 @@
       "station_name": "St. Lawrence River at LaSalle",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/QC/hourly/QC_02OA016_hourly_hydrometric.csv",
-      "level_m": 1.226,
-      "discharge_cms": 8730.0,
-      "timestamp": "2027-01-01T09:15:00-05:00",
+      "level_m": 1.225,
+      "discharge_cms": 8720.0,
+      "timestamp": "2027-01-01T11:45:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T10:00:00-05:00",
-          1.344,
-          9150.0
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          1.334,
-          9120.0
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           1.335,
@@ -359,30 +349,30 @@
           "2027-01-01T09:00:00-05:00",
           1.229,
           8740.0
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          1.227,
+          8730.0
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          1.223,
+          8720.0
         ]
       ],
-      "age_hours": 0.4
+      "age_hours": 0.7
     },
     "lac_st_louis": {
       "station_id": "02OA039",
       "station_name": "Lac Saint-Louis at Pointe-Claire",
       "role": "primary_source",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/QC/hourly/QC_02OA039_hourly_hydrometric.csv",
-      "level_m": 21.304,
+      "level_m": 21.293,
       "discharge_cms": null,
-      "timestamp": "2027-01-01T09:15:00-05:00",
+      "timestamp": "2027-01-01T11:45:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T10:00:00-05:00",
-          21.422,
-          null
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          21.415,
-          null
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           21.406,
@@ -612,9 +602,19 @@
           "2027-01-01T09:00:00-05:00",
           21.303,
           null
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          21.299,
+          null
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          21.297,
+          null
         ]
       ],
-      "age_hours": 0.4
+      "age_hours": 0.7
     },
     "prairies": {
       "station_id": "02OA004",

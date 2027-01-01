@@ -7,7 +7,7 @@
     "per_capita_lpd": 210,
     "per_capita_lpd_source": "City of Toronto MyWaterToronto FAQ: 630 L/day for a household of three (2020)",
     "dashboard": "waterwatch.criticalto.ca/toronto",
-    "generated_utc": "2027-01-01T14:40:42.546141+00:00",
+    "generated_utc": "2027-01-01T17:26:58.633767+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -118,24 +118,9 @@
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC009_hourly_hydrometric.csv",
       "level_m": 2.142,
       "discharge_cms": 0.72,
-      "timestamp": "2027-01-01T08:40:00-05:00",
+      "timestamp": "2027-01-01T11:40:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-05:00",
-          2.113,
-          0.576
-        ],
-        [
-          "2026-12-30T10:00:00-05:00",
-          2.101,
-          0.521
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          2.1,
-          0.517
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           2.131,
@@ -360,30 +345,35 @@
           "2027-01-01T08:00:00-05:00",
           2.144,
           0.73
+        ],
+        [
+          "2027-01-01T09:00:00-05:00",
+          2.143,
+          0.725
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          2.143,
+          0.725
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          2.143,
+          0.725
         ]
       ],
-      "age_hours": 1.0
+      "age_hours": 0.8
     },
     "don_river": {
       "station_id": "02HC003",
       "station_name": "Don River at Todmorden",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HC003_hourly_hydrometric.csv",
-      "level_m": 2.261,
-      "discharge_cms": 3.72,
-      "timestamp": "2027-01-01T09:20:00-05:00",
+      "level_m": 2.276,
+      "discharge_cms": 4.15,
+      "timestamp": "2027-01-01T11:50:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T10:00:00-05:00",
-          2.259,
-          3.66
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          2.244,
-          3.26
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           2.24,
@@ -613,30 +603,30 @@
           "2027-01-01T09:00:00-05:00",
           2.259,
           3.66
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          2.266,
+          3.86
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          2.272,
+          4.03
         ]
       ],
-      "age_hours": 0.3
+      "age_hours": 0.6
     },
     "credit_river": {
       "station_id": "02HB008",
       "station_name": "Credit River at Streetsville",
       "role": "watershed_indicator",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/ON/hourly/ON_02HB008_hourly_hydrometric.csv",
-      "level_m": 2.19,
-      "discharge_cms": 0.622,
-      "timestamp": "2027-01-01T09:25:00-05:00",
+      "level_m": 2.193,
+      "discharge_cms": 0.646,
+      "timestamp": "2027-01-01T11:50:00-05:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T10:00:00-05:00",
-          2.201,
-          0.71
-        ],
-        [
-          "2026-12-30T11:00:00-05:00",
-          2.202,
-          0.718
-        ],
         [
           "2026-12-30T12:00:00-05:00",
           2.204,
@@ -866,9 +856,19 @@
           "2027-01-01T09:00:00-05:00",
           2.19,
           0.622
+        ],
+        [
+          "2027-01-01T10:00:00-05:00",
+          2.192,
+          0.638
+        ],
+        [
+          "2027-01-01T11:00:00-05:00",
+          2.189,
+          0.615
         ]
       ],
-      "age_hours": 0.3
+      "age_hours": 0.6
     }
   }
 }
