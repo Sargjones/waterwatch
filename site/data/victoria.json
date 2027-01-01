@@ -7,7 +7,7 @@
     "per_capita_lpd": 340,
     "per_capita_lpd_source": "CRD Water Demand Management: ~340 L/person/day total regional demand (2023); residential ~220",
     "dashboard": "waterwatch.criticalto.ca/victoria",
-    "generated_utc": "2027-01-01T17:26:44.626513+00:00",
+    "generated_utc": "2027-01-01T23:21:21.463117+00:00",
     "data_licences": [
       "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
     ]
@@ -107,41 +107,11 @@
       "station_name": "Sooke River below Millar Creek",
       "role": "watershed_inflow",
       "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/BC/hourly/BC_08HA010_hourly_hydrometric.csv",
-      "level_m": 3.245,
-      "discharge_cms": 71.8,
-      "timestamp": "2027-01-01T08:15:00-08:00",
+      "level_m": 3.219,
+      "discharge_cms": 69.3,
+      "timestamp": "2027-01-01T14:15:00-08:00",
       "status": "ok",
       "recent": [
-        [
-          "2026-12-30T09:00:00-08:00",
-          3.713,
-          123.0
-        ],
-        [
-          "2026-12-30T10:00:00-08:00",
-          3.694,
-          121.0
-        ],
-        [
-          "2026-12-30T11:00:00-08:00",
-          3.645,
-          115.0
-        ],
-        [
-          "2026-12-30T12:00:00-08:00",
-          3.646,
-          115.0
-        ],
-        [
-          "2026-12-30T13:00:00-08:00",
-          3.613,
-          111.0
-        ],
-        [
-          "2026-12-30T14:00:00-08:00",
-          3.602,
-          110.0
-        ],
         [
           "2026-12-30T15:00:00-08:00",
           3.551,
@@ -351,9 +321,39 @@
           "2027-01-01T08:00:00-08:00",
           3.244,
           71.7
+        ],
+        [
+          "2027-01-01T09:00:00-08:00",
+          3.25,
+          72.3
+        ],
+        [
+          "2027-01-01T10:00:00-08:00",
+          3.242,
+          71.5
+        ],
+        [
+          "2027-01-01T11:00:00-08:00",
+          3.233,
+          70.6
+        ],
+        [
+          "2027-01-01T12:00:00-08:00",
+          3.226,
+          69.9
+        ],
+        [
+          "2027-01-01T13:00:00-08:00",
+          3.216,
+          69.0
+        ],
+        [
+          "2027-01-01T14:00:00-08:00",
+          3.215,
+          68.9
         ]
       ],
-      "age_hours": 1.2
+      "age_hours": 1.1
     }
   }
 }
