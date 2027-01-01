@@ -5,7 +5,7 @@ Water supply intelligence for Canadian cities and international comparators.
 
 ONE script. ONE workflow. All cities.
 
-Cities (10):
+Cities (12):
   vancouver    — Metro Vancouver, BC
   victoria     — Greater Victoria, BC
   calgary      — Calgary, AB
@@ -15,6 +15,8 @@ Cities (10):
   winnipeg     — Winnipeg, MB
   toronto      — Toronto, ON
   ottawa       — Ottawa, ON
+  montreal     — Montréal, QC
+  halifax      — Halifax, NS
   nyc          — New York City, NY (USA) — USGS + NYC DEP
 
 Outputs: site/data/{city_key}.json for each city
@@ -909,6 +911,140 @@ OTTAWA = {
     },
 }
 
+MONTREAL = {'meta': {'city': 'Montréal',
+          'province': 'QC',
+          'operator': 'Ville de Montréal, Service de l’eau',
+          'population_served': None,
+          'per_capita_lpd': 306,
+          'per_capita_lpd_source': 'Ville de Montréal: about 306 L/person/day in homes',
+          'dashboard': 'waterwatch.criticalto.ca/montreal'},
+ 'stations': {'lasalle': {'id': '02OA016', 'province': 'QC', 'name': 'St. Lawrence River at LaSalle', 'role': 'primary_source'},
+              'lac_st_louis': {'id': '02OA039', 'province': 'QC', 'name': 'Lac Saint-Louis at Pointe-Claire', 'role': 'primary_source'},
+              'prairies': {'id': '02OA004', 'province': 'QC', 'name': 'Rivière des Prairies at Cheval-Blanc rapids', 'role': 'primary_source'}},
+ 'source': {'type': 'surface',
+            'groundwater_pct': None,
+            'primary': 'St. Lawrence River, Lac Saint-Louis and Rivière des Prairies',
+            'watershed_protected': None,
+            'wfi_risk': None,
+            'wfi_note': None},
+ 'storage': {'reservoirs': {}, 'per_capita_dam3': None, 'data_note': None, 'last_updated': None},
+ 'treatment': {'plants': [{'name': 'Charles-J.-Des Baillets plant',
+                           'capacity_ml_day': None,
+                           'process': "makes about 730 ML/day, more than half the island's drinking water"},
+                          {'name': 'Atwater plant', 'capacity_ml_day': None, 'process': None},
+                          {'name': 'Pierrefonds plant', 'capacity_ml_day': None, 'process': None},
+                          {'name': 'Pointe-Claire plant', 'capacity_ml_day': None, 'process': None},
+                          {'name': 'Lachine plant',
+                           'capacity_ml_day': None,
+                           'process': 'its area moves to the Atwater–Des Baillets network from 2030'},
+                          {'name': 'Dorval plant', 'capacity_ml_day': None, 'process': 'its area moves to the Pointe-Claire network from 2030'}],
+               'fluoridation': False,
+               'fluoride_note': "The island's council voted on November 21, 2024 to stop adding fluoride at the Pointe-Claire and Dorval plants once "
+                                'stocks ran out. The date it ended has not been found.',
+               'data_note': 'Montréal produced 477 million m³ in 2024, about 1,300 ML/day.'},
+ 'restriction': {'system': 'formal',
+                 'system_url': 'https://montreal.ca/articles/travaux-durgence-sur-le-reseau-deau-potable-etat-de-la-situation-et-conseils-113555',
+                 'stage': 0,
+                 'stage_label': 'No active restrictions',
+                 'start_date': None,
+                 'end_date': None,
+                 'fine_cad': None,
+                 'prohibitions': [],
+                 'permitted': [],
+                 'last_verified': '2026-09-15',
+                 'hypothesized_triggers': 'A watering bylaw applies every summer. The City added an appeal to save water in 2026 during emergency '
+                                          'repairs.'},
+ 'snowpack': {'pct_of_normal': None, 'reference': None, 'source': None, 'note': None, 'last_updated': None},
+ 'risk': {'wfi_risk': None,
+          'infrastructure_risk': None,
+          'single_point_of_failure': 'Three outlet mains, 1.83 m wide, at the Atwater plant: never replaced and at the end of their life, according '
+                                     'to the City',
+          'groundwater_dependency': False,
+          'climate_note': None},
+ 'use': {'per_capita_lpd': 306,
+         'residential_pct': 65,
+         'industrial_pct': None,
+         'commercial_pct': None,
+         'major_industrial_users': None,
+         'data_note': 'Homes use 65%; businesses, industry and institutions 35%'},
+ 'egress': {'treatment_type': 'physical and chemical treatment, without disinfection until the end of 2030',
+            'plants': ['Jean-R.-Marcotte plant (2.3 million m³/day on average)'],
+            'discharge_point': 'St. Lawrence River',
+            'cso_risk': None,
+            'cso_note': None,
+            'data_note': None}}
+
+HALIFAX = {'meta': {'city': 'Halifax',
+          'province': 'NS',
+          'operator': 'Halifax Water',
+          'population_served': None,
+          'per_capita_lpd': None,
+          'per_capita_lpd_source': "Not worked out: Halifax Water's own counts of people served run from 305,000 to 381,000",
+          'dashboard': 'waterwatch.criticalto.ca/halifax'},
+ 'stations': {'sackville': {'id': '01EJ001', 'province': 'NS', 'name': 'Sackville River at Bedford', 'role': 'regional_context'},
+              'little_sackville': {'id': '01EJ004',
+                                   'province': 'NS',
+                                   'name': 'Little Sackville River at Middle Sackville',
+                                   'role': 'regional_context'},
+              'beaverbank': {'id': '01DG003', 'province': 'NS', 'name': 'Beaverbank River near Kinsac', 'role': 'regional_context'}},
+ 'source': {'type': 'surface',
+            'groundwater_pct': None,
+            'primary': 'Pockwock Lake (Halifax side) and Lake Major (Dartmouth side), together about 99% of supply; Bennery Lake and small systems '
+                       'supply the rest',
+            'watershed_protected': True,
+            'wfi_risk': None,
+            'wfi_note': None},
+ 'storage': {'reservoirs': {'pockwock': {'name': 'Pockwock Lake',
+                                         'max_dam3': None,
+                                         'data_note': 'Safe yield 145.5 ML/day. Chain Lake, its emergency backup, has a safe yield of 4.5 ML/day.'},
+                            'lake_major': {'name': 'Lake Major',
+                                           'max_dam3': None,
+                                           'data_note': 'Safe yield 65.9 ML/day. Lake Lemont, its emergency backup, has a safe yield of 4.5 '
+                                                        'ML/day.'}},
+             'per_capita_dam3': None,
+             'data_note': None,
+             'last_updated': None},
+ 'treatment': {'plants': [{'name': 'J. Douglas Kline plant (Pockwock)',
+                           'capacity_ml_day': 227,
+                           'process': 'direct filtration, manganese removal, chlorine, fluoride; opened 1977; about 94.5 ML/day on average'},
+                          {'name': 'Lake Major plant',
+                           'capacity_ml_day': 94,
+                           'process': 'upflow clarification, filtration, iron and manganese removal, chlorine; finished December 1998; about 37 '
+                                      'ML/day on average'}],
+               'fluoridation': True,
+               'fluoride_note': 'Pockwock only, since December 12, 2024. Lake Major has had none since April 2020 and is due to resume in 2027.',
+               'data_note': None},
+ 'restriction': {'system': 'formal',
+                 'system_url': 'https://www.halifaxwater.ca/mandatory-water-conservation',
+                 'stage': 0,
+                 'stage_label': 'No active restrictions',
+                 'start_date': None,
+                 'end_date': None,
+                 'fine_cad': None,
+                 'prohibitions': [],
+                 'permitted': [],
+                 'last_verified': '2026-10-23',
+                 'hypothesized_triggers': 'Halifax Water restricts Pockwock and Lake Major separately: voluntary first, then mandatory stages.'},
+ 'snowpack': {'pct_of_normal': None, 'reference': None, 'source': None, 'note': None, 'last_updated': None},
+ 'risk': {'wfi_risk': None,
+          'infrastructure_risk': None,
+          'single_point_of_failure': 'J. Douglas Kline plant: serves about 200,000 people and its emergency backup lake can give only about 5% of '
+                                     'its usual output',
+          'groundwater_dependency': False,
+          'climate_note': 'Lake Major needed mandatory restrictions from September 10 to November 12, 2025, after a dry July to November'},
+ 'use': {'per_capita_lpd': None,
+         'residential_pct': None,
+         'industrial_pct': None,
+         'commercial_pct': None,
+         'major_industrial_users': None,
+         'data_note': None},
+ 'egress': {'treatment_type': 'advanced primary with UV light (Halifax, Dartmouth, Herring Cove)',
+            'plants': ['Halifax WWTF', 'Dartmouth WWTF', 'Herring Cove WWTF'],
+            'discharge_point': 'Halifax Harbour',
+            'cso_risk': None,
+            'cso_note': 'Older areas, including the Halifax Peninsula, have combined sewers that can overflow to the harbour in heavy rain',
+            'data_note': None}}
+
 NYC = {
     "meta": {
         "city": "New York City",
@@ -1062,6 +1198,8 @@ CITIES = {
     "winnipeg":  WINNIPEG,
     "toronto":   TORONTO,
     "ottawa":    OTTAWA,
+    "montreal":  MONTREAL,
+    "halifax":   HALIFAX,
     "nyc":       NYC,
 }
 

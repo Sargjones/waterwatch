@@ -33,7 +33,8 @@ exec(compile(open(_path, encoding='utf-8').read(), _path, 'exec'), m.__dict__)
 REG = json.load(open(os.path.join(ROOT, 'register', 'claims.json'), encoding='utf-8'))
 
 TAB = {'vancouver': 'Vancouver', 'victoria': 'Victoria', 'calgary': 'Calgary', 'edmonton': 'Edmonton', 'canmore': 'Canmore',
-       'regina': 'Regina', 'winnipeg': 'Winnipeg', 'toronto': 'Toronto', 'ottawa': 'Ottawa', 'nyc': 'New York'}
+       'regina': 'Regina', 'winnipeg': 'Winnipeg', 'toronto': 'Toronto', 'ottawa': 'Ottawa', 'montreal': 'Montréal', 'halifax': 'Halifax',
+       'nyc': 'New York'}
 SKIP_KEYS = {'stations', 'dashboard', 'system_url', 'source_url', 'data_licences', 'generated_utc', 'hypothesized_triggers'}
 SECTION = {'meta': 'System', 'source': 'Source water', 'storage': 'Storage', 'treatment': 'Treatment', 'restriction': 'Restrictions',
            'snowpack': 'Snowpack', 'risk': 'Risk', 'use': 'Water use', 'egress': 'Wastewater', 'reservoirs': 'Storage'}

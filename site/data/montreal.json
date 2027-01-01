@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "city": "Montr\u00e9al",
+    "province": "QC",
+    "operator": "Ville de Montr\u00e9al, Service de l\u2019eau",
+    "population_served": null,
+    "per_capita_lpd": 306,
+    "per_capita_lpd_source": "Ville de Montr\u00e9al: about 306 L/person/day in homes",
+    "dashboard": "waterwatch.criticalto.ca/montreal",
+    "generated_utc": "2027-01-01T13:45:40.941276+00:00",
+    "data_licences": [
+      "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
+    ]
+  },
+  "source": {
+    "type": "surface",
+    "groundwater_pct": null,
+    "primary": "St. Lawrence River, Lac Saint-Louis and Rivi\u00e8re des Prairies",
+    "watershed_protected": null,
+    "wfi_risk": null,
+    "wfi_note": null
+  },
+  "storage": {
+    "reservoirs": {},
+    "per_capita_dam3": null,
+    "data_note": null,
+    "last_updated": null
+  },
+  "treatment": {
+    "plants": [
+      {
+        "name": "Charles-J.-Des Baillets plant",
+        "capacity_ml_day": null,
+        "process": "makes about 730 ML/day, more than half the island's drinking water"
+      },
+      {
+        "name": "Atwater plant",
+        "capacity_ml_day": null,
+        "process": null
+      },
+      {
+        "name": "Pierrefonds plant",
+        "capacity_ml_day": null,
+        "process": null
+      },
+      {
+        "name": "Pointe-Claire plant",
+        "capacity_ml_day": null,
+        "process": null
+      },
+      {
+        "name": "Lachine plant",
+        "capacity_ml_day": null,
+        "process": "its area moves to the Atwater\u2013Des Baillets network from 2030"
+      },
+      {
+        "name": "Dorval plant",
+        "capacity_ml_day": null,
+        "process": "its area moves to the Pointe-Claire network from 2030"
+      }
+    ],
+    "fluoridation": false,
+    "fluoride_note": "The island's council voted on November 21, 2024 to stop adding fluoride at the Pointe-Claire and Dorval plants once stocks ran out. The date it ended has not been found.",
+    "data_note": "Montr\u00e9al produced 477 million m\u00b3 in 2024, about 1,300 ML/day."
+  },
+  "restriction": {
+    "system": "formal",
+    "system_url": "https://montreal.ca/articles/travaux-durgence-sur-le-reseau-deau-potable-etat-de-la-situation-et-conseils-113555",
+    "stage": 0,
+    "stage_label": "No active restrictions",
+    "start_date": null,
+    "end_date": null,
+    "fine_cad": null,
+    "prohibitions": [],
+    "permitted": [],
+    "last_verified": "2026-09-15",
+    "hypothesized_triggers": "A watering bylaw applies every summer. The City added an appeal to save water in 2026 during emergency repairs.",
+    "days_remaining": 0
+  },
+  "snowpack": {
+    "pct_of_normal": null,
+    "reference": null,
+    "source": null,
+    "note": null,
+    "last_updated": null
+  },
+  "risk": {
+    "wfi_risk": null,
+    "infrastructure_risk": null,
+    "single_point_of_failure": "Three outlet mains, 1.83 m wide, at the Atwater plant: never replaced and at the end of their life, according to the City",
+    "groundwater_dependency": false,
+    "climate_note": null
+  },
+  "use": {
+    "per_capita_lpd": 306,
+    "residential_pct": 65,
+    "industrial_pct": null,
+    "commercial_pct": null,
+    "major_industrial_users": null,
+    "data_note": "Homes use 65%; businesses, industry and institutions 35%"
+  },
+  "egress": {
+    "treatment_type": "physical and chemical treatment, without disinfection until the end of 2030",
+    "plants": [
+      "Jean-R.-Marcotte plant (2.3 million m\u00b3/day on average)"
+    ],
+    "discharge_point": "St. Lawrence River",
+    "cso_risk": null,
+    "cso_note": null,
+    "data_note": null
+  },
+  "watershed_inflow": {
+    "lasalle": {
+      "station_id": "02OA016",
+      "station_name": "St. Lawrence River at LaSalle",
+      "role": "primary_source",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/QC/hourly/QC_02OA016_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    },
+    "lac_st_louis": {
+      "station_id": "02OA039",
+      "station_name": "Lac Saint-Louis at Pointe-Claire",
+      "role": "primary_source",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/QC/hourly/QC_02OA039_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    },
+    "prairies": {
+      "station_id": "02OA004",
+      "station_name": "Rivi\u00e8re des Prairies at Cheval-Blanc rapids",
+      "role": "primary_source",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/QC/hourly/QC_02OA004_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    }
+  }
+}

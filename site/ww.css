@@ -34,3 +34,4 @@ footer{border-top:1px solid var(--line);padding-block:1.75rem 2.75rem;font-size:
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
 /* The register on narrow screens: one card for each figure, with the column names beside the values */
 @media(max-width:1000px){.table-wrap thead{display:none}.table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap td{display:block;width:auto}.table-wrap tr{border-top:1px solid var(--line);padding-block:.875rem}.table-wrap td{border:0;padding:.1875rem 0}.table-wrap td[data-l]{display:grid;grid-template-columns:5rem minmax(0,1fr);gap:.75rem}.table-wrap td[data-l]::before{content:attr(data-l);color:var(--mute)}.table-wrap td[data-l].none{display:none}.table-wrap td.claim{font-size:1.0625rem;font-weight:500}}
+@media(min-width:1001px){.switch{flex-wrap:wrap;overflow:visible}}

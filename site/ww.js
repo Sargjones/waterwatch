@@ -18,7 +18,7 @@ document.querySelectorAll('.switch [aria-current=page]').forEach(a => { const n 
 $('foot').innerHTML = `<div class="w"><p>WaterWatch is part of CriticalTO. It is independent and is not affiliated with any city or utility. River readings: Environment and Climate Change Canada. Do not use it to decide whether water is safe to drink. Ask your city or water utility. Corrections: <a href="mailto:info@criticalto.ca">info@criticalto.ca</a></p></div>`;
 
 if (here === 'home') {
-  const K = Object.keys(WW), side = {victoria:[8,22,'start'], vancouver:[-10,-5,'end'], canmore:[-12,5,'end'], calgary:[11,8,'start'], edmonton:[0,-15,'middle'], regina:[0,-15,'middle'], winnipeg:[0,-15,'middle'], toronto:[-12,6,'end'], ottawa:[-10,-10,'end']};
+  const K = Object.keys(WW), side = {victoria:[8,22,'start'], vancouver:[-10,-5,'end'], canmore:[-12,5,'end'], calgary:[11,8,'start'], edmonton:[0,-15,'middle'], regina:[0,-15,'middle'], winnipeg:[0,-15,'middle'], toronto:[-12,6,'end'], ottawa:[-10,-10,'end'],montreal:[11,-6,'start'], halifax:[0,-15,'middle']};
   $('pins').innerHTML = K.map(k => { const [x, y] = MAP[k], s = side[k]; return `<g class="pin${WW[k].weak ? ' k' : ''}" id="p-${k}" role="button" tabindex="0" aria-label="${WW[k].name}" transform="translate(${x} ${y})"><circle r="22" fill="transparent"/><circle class="r" r="13"/><circle class="d" r="6.5"/><text x="${s[0]}" y="${s[1]}" text-anchor="${s[2]}">${WW[k].name.replace(/^(Metro|Greater) /, '')}</text></g>`; }).join('');
   const live = {};
   const show = k => { const c = WW[k]; K.forEach(x => $('p-' + x).setAttribute('aria-pressed', x === k)); const d = live[k];

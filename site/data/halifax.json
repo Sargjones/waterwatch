@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "city": "Halifax",
+    "province": "NS",
+    "operator": "Halifax Water",
+    "population_served": null,
+    "per_capita_lpd": null,
+    "per_capita_lpd_source": "Not worked out: Halifax Water's own counts of people served run from 305,000 to 381,000",
+    "dashboard": "waterwatch.criticalto.ca/halifax",
+    "generated_utc": "2027-01-01T13:45:41.986683+00:00",
+    "data_licences": [
+      "Open Government Licence \u2013 Canada (Environment and Climate Change Canada)"
+    ]
+  },
+  "source": {
+    "type": "surface",
+    "groundwater_pct": null,
+    "primary": "Pockwock Lake (Halifax side) and Lake Major (Dartmouth side), together about 99% of supply; Bennery Lake and small systems supply the rest",
+    "watershed_protected": true,
+    "wfi_risk": null,
+    "wfi_note": null
+  },
+  "storage": {
+    "reservoirs": {
+      "pockwock": {
+        "name": "Pockwock Lake",
+        "max_dam3": null,
+        "data_note": "Safe yield 145.5 ML/day. Chain Lake, its emergency backup, has a safe yield of 4.5 ML/day."
+      },
+      "lake_major": {
+        "name": "Lake Major",
+        "max_dam3": null,
+        "data_note": "Safe yield 65.9 ML/day. Lake Lemont, its emergency backup, has a safe yield of 4.5 ML/day."
+      }
+    },
+    "per_capita_dam3": null,
+    "data_note": null,
+    "last_updated": null
+  },
+  "treatment": {
+    "plants": [
+      {
+        "name": "J. Douglas Kline plant (Pockwock)",
+        "capacity_ml_day": 227,
+        "process": "direct filtration, manganese removal, chlorine, fluoride; opened 1977; about 94.5 ML/day on average"
+      },
+      {
+        "name": "Lake Major plant",
+        "capacity_ml_day": 94,
+        "process": "upflow clarification, filtration, iron and manganese removal, chlorine; finished December 1998; about 37 ML/day on average"
+      }
+    ],
+    "fluoridation": true,
+    "fluoride_note": "Pockwock only, since December 12, 2024. Lake Major has had none since April 2020 and is due to resume in 2027.",
+    "data_note": null
+  },
+  "restriction": {
+    "system": "formal",
+    "system_url": "https://www.halifaxwater.ca/mandatory-water-conservation",
+    "stage": 0,
+    "stage_label": "No active restrictions",
+    "start_date": null,
+    "end_date": null,
+    "fine_cad": null,
+    "prohibitions": [],
+    "permitted": [],
+    "last_verified": "2026-10-23",
+    "hypothesized_triggers": "Halifax Water restricts Pockwock and Lake Major separately: voluntary first, then mandatory stages.",
+    "days_remaining": 0
+  },
+  "snowpack": {
+    "pct_of_normal": null,
+    "reference": null,
+    "source": null,
+    "note": null,
+    "last_updated": null
+  },
+  "risk": {
+    "wfi_risk": null,
+    "infrastructure_risk": null,
+    "single_point_of_failure": "J. Douglas Kline plant: serves about 200,000 people and its emergency backup lake can give only about 5% of its usual output",
+    "groundwater_dependency": false,
+    "climate_note": "Lake Major needed mandatory restrictions from September 10 to November 12, 2025, after a dry July to November"
+  },
+  "use": {
+    "per_capita_lpd": null,
+    "residential_pct": null,
+    "industrial_pct": null,
+    "commercial_pct": null,
+    "major_industrial_users": null,
+    "data_note": null
+  },
+  "egress": {
+    "treatment_type": "advanced primary with UV light (Halifax, Dartmouth, Herring Cove)",
+    "plants": [
+      "Halifax WWTF",
+      "Dartmouth WWTF",
+      "Herring Cove WWTF"
+    ],
+    "discharge_point": "Halifax Harbour",
+    "cso_risk": null,
+    "cso_note": "Older areas, including the Halifax Peninsula, have combined sewers that can overflow to the harbour in heavy rain",
+    "data_note": null
+  },
+  "watershed_inflow": {
+    "sackville": {
+      "station_id": "01EJ001",
+      "station_name": "Sackville River at Bedford",
+      "role": "regional_context",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/NS/hourly/NS_01EJ001_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    },
+    "little_sackville": {
+      "station_id": "01EJ004",
+      "station_name": "Little Sackville River at Middle Sackville",
+      "role": "regional_context",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/NS/hourly/NS_01EJ004_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    },
+    "beaverbank": {
+      "station_id": "01DG003",
+      "station_name": "Beaverbank River near Kinsac",
+      "role": "regional_context",
+      "url": "https://hpfx.collab.science.gc.ca/today/hydrometric/csv/NS/hourly/NS_01DG003_hourly_hydrometric.csv",
+      "level_m": null,
+      "discharge_cms": null,
+      "timestamp": null,
+      "status": "error: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or "
+    }
+  }
+}
